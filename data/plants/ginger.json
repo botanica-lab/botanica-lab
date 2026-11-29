@@ -1,0 +1,214 @@
+{
+  "id": "ginger",
+  "name": {
+    "es": "Jengibre",
+    "en": "Ginger"
+  },
+  "scientific_name": "Zingiber officinale",
+  "kind": "spice",
+  "parts_used": ["rhizome"],
+  "compounds": ["gingerols"],
+  "unlock_order": 2,
+  "effects": [
+    {
+      "id": "ginger-nausea",
+      "type": "benefit",
+      "preparation": ["raw", "infusion"],
+      "dose": "normal",
+      "system": "digestive",
+      "variable": "nausea",
+      "direction": "down",
+      "magnitude": 2,
+      "onset": "minutes",
+      "duration": "hours",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Las náuseas disminuyen. El efecto se estudió sobre todo en náuseas del embarazo.",
+          "child": "¡La panza revuelta se calma un poco!"
+        },
+        "en": {
+          "adult": "Nausea decreases. The effect has been studied mostly in pregnancy-related nausea.",
+          "child": "The upset tummy settles down a bit!"
+        }
+      },
+      "sources": ["https://www.nccih.nih.gov/health/ginger"],
+      "notes": "Most studies tested ginger supplements rather than food or tea. Onset and duration are game values, not taken from the source."
+    },
+    {
+      "id": "ginger-menstrual-cramps",
+      "type": "benefit",
+      "preparation": ["raw", "infusion"],
+      "dose": "normal",
+      "system": "reproductive",
+      "variable": "cramps",
+      "direction": "down",
+      "magnitude": 1,
+      "onset": "hours",
+      "duration": "hours",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Los cólicos menstruales pierden intensidad.",
+          "child": "El dolor de panza de la menstruación afloja un poco."
+        },
+        "en": {
+          "adult": "Menstrual cramps become less severe.",
+          "child": "Period tummy aches ease off a little."
+        }
+      },
+      "sources": ["https://www.nccih.nih.gov/health/ginger"],
+      "notes": "Studied with dietary supplements. Onset and duration are game values."
+    },
+    {
+      "id": "ginger-knee-pain",
+      "type": "benefit",
+      "preparation": ["raw", "infusion"],
+      "dose": "normal",
+      "system": "joints",
+      "variable": "pain",
+      "direction": "down",
+      "magnitude": 1,
+      "onset": "weeks",
+      "duration": "days",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "El dolor de rodilla por artrosis baja levemente. Los estudios que lo respaldan son de baja calidad.",
+          "child": "Las rodillas doloridas se sienten un poquito mejor, aunque los científicos todavía no están seguros."
+        },
+        "en": {
+          "adult": "Knee pain from osteoarthritis drops slightly. The studies behind this are of poor quality.",
+          "child": "Sore knees feel a tiny bit better, though scientists are not sure yet."
+        }
+      },
+      "sources": ["https://www.nccih.nih.gov/health/ginger"],
+      "notes": "Studied with dietary supplements. Onset and duration are game values."
+    },
+    {
+      "id": "ginger-heartburn",
+      "type": "adverse",
+      "preparation": ["raw", "infusion"],
+      "dose": "high",
+      "system": "digestive",
+      "variable": "heartburn",
+      "direction": "up",
+      "magnitude": 1,
+      "onset": "minutes",
+      "duration": "hours",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Aparece acidez y malestar abdominal.",
+          "child": "¡Uy! Demasiado jengibre hace arder la panza."
+        },
+        "en": {
+          "adult": "Heartburn and abdominal discomfort appear.",
+          "child": "Oops! Too much ginger makes the tummy burn."
+        }
+      },
+      "sources": ["https://www.nccih.nih.gov/health/ginger"],
+      "notes": "The source lists these as side effects of oral ginger without tying them to dose. The high-dose trigger is a game rule."
+    },
+    {
+      "id": "ginger-mouth-irritation",
+      "type": "adverse",
+      "preparation": ["raw"],
+      "dose": "high",
+      "system": "digestive",
+      "variable": "mouth_irritation",
+      "direction": "up",
+      "magnitude": 1,
+      "onset": "minutes",
+      "duration": "minutes",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "La boca y la garganta se irritan.",
+          "child": "¡Pica! La boca y la garganta arden un rato."
+        },
+        "en": {
+          "adult": "The mouth and throat become irritated.",
+          "child": "Spicy! The mouth and throat sting for a while."
+        }
+      },
+      "sources": ["https://www.nccih.nih.gov/health/ginger"],
+      "notes": "Listed as a side effect of oral ginger. The high-dose trigger is a game rule."
+    }
+  ],
+  "myths": [
+    {
+      "id": "ginger-motion-sickness",
+      "claim": {
+        "es": "El jengibre sirve para el mareo por movimiento",
+        "en": "Ginger helps with motion sickness"
+      },
+      "preparation": ["raw", "infusion"],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra cambios. La mayoría de los estudios no encontró que el jengibre ayude con el mareo por movimiento.",
+          "child": "Mi scanner no ve nada distinto. Mucha gente cree que el jengibre ayuda cuando te mareás en el auto, pero los estudios no lo comprobaron."
+        },
+        "en": {
+          "adult": "The scanner registers no change. Most studies have not found ginger helpful for motion sickness.",
+          "child": "My scanner sees nothing new. Lots of people think ginger helps when you feel carsick, but studies have not shown it."
+        }
+      },
+      "sources": ["https://www.nccih.nih.gov/health/ginger"]
+    },
+    {
+      "id": "ginger-topical-knee",
+      "claim": {
+        "es": "El jengibre aplicado sobre la piel alivia el dolor de rodilla",
+        "en": "Ginger applied to the skin relieves knee pain"
+      },
+      "preparation": ["topical"],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra cambios. No se demostró que el jengibre de uso tópico alivie la artrosis de rodilla.",
+          "child": "Lo puse sobre la rodilla y mi scanner no ve cambios. Por fuera no funciona."
+        },
+        "en": {
+          "adult": "The scanner registers no change. Topical ginger has not been shown to help knee osteoarthritis.",
+          "child": "I put it on the knee and my scanner sees no change. It does not work from the outside."
+        }
+      },
+      "sources": ["https://www.nccih.nih.gov/health/ginger"]
+    }
+  ],
+  "interactions": [],
+  "cautions": [
+    {
+      "condition": "pregnancy",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "Podría ser seguro durante el embarazo, pero se recomienda consultarlo con un profesional de salud.",
+          "child": "Si alguien espera un bebé, primero tiene que preguntarle a su médico."
+        },
+        "en": {
+          "adult": "It may be safe during pregnancy, but checking with a health care provider is advised.",
+          "child": "If someone is expecting a baby, they should ask their doctor first."
+        }
+      },
+      "sources": ["https://www.nccih.nih.gov/health/ginger"]
+    },
+    {
+      "condition": "breastfeeding",
+      "severity": "unknown",
+      "texts": {
+        "es": {
+          "adult": "Se sabe poco sobre su seguridad durante la lactancia.",
+          "child": "Todavía no se sabe si es seguro para una mamá que da la teta."
+        },
+        "en": {
+          "adult": "Little is known about its safety while breastfeeding.",
+          "child": "Nobody knows yet if it is safe for a mom who is breastfeeding."
+        }
+      },
+      "sources": ["https://www.nccih.nih.gov/health/ginger"]
+    }
+  ]
+}

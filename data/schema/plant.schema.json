@@ -1,0 +1,236 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/botanica-lab/botanica-lab/data/schema/plant.schema.json",
+  "title": "Plant",
+  "description": "One species in BOTanica: The Plant Lab. Keys, ids and enum values are English. Player-facing text lives in localized objects and must include at least Spanish (es) and English (en).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "name",
+    "scientific_name",
+    "kind",
+    "parts_used",
+    "unlock_order",
+    "effects",
+    "myths",
+    "interactions",
+    "cautions"
+  ],
+  "properties": {
+    "id": {
+      "$ref": "#/$defs/slug",
+      "description": "Unique id, English, kebab-case. Must match the file name (ginger.json -> ginger)."
+    },
+    "name": {
+      "$ref": "#/$defs/localized",
+      "description": "Common name shown to the player."
+    },
+    "scientific_name": {
+      "type": "string",
+      "minLength": 3,
+      "description": "Binomial name, e.g. Zingiber officinale."
+    },
+    "kind": {
+      "enum": ["herb", "spice", "vegetable", "tree", "shrub", "succulent", "vine", "fungus"]
+    },
+    "parts_used": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "enum": ["leaf", "flower", "root", "rhizome", "bulb", "bark", "seed", "fruit", "stem", "gel", "whole_plant"]
+      }
+    },
+    "compounds": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "type": "string", "minLength": 2 },
+      "description": "Main active compounds, English names."
+    },
+    "unlock_order": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Position in the unlock sequence."
+    },
+    "effects": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/effect" }
+    },
+    "myths": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/myth" }
+    },
+    "interactions": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/interaction" }
+    },
+    "cautions": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/caution" }
+    }
+  },
+  "$defs": {
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "snake": {
+      "type": "string",
+      "pattern": "^[a-z]+(_[a-z]+)*$"
+    },
+    "text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "localized": {
+      "description": "One string per language. es and en are required; other two-letter codes are allowed.",
+      "type": "object",
+      "required": ["es", "en"],
+      "propertyNames": { "pattern": "^[a-z]{2}$" },
+      "additionalProperties": { "$ref": "#/$defs/text" }
+    },
+    "by_mode": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["adult", "child"],
+      "properties": {
+        "adult": { "$ref": "#/$defs/text" },
+        "child": { "$ref": "#/$defs/text" }
+      }
+    },
+    "localized_by_mode": {
+      "description": "One adult and one child text per language. es and en are required.",
+      "type": "object",
+      "required": ["es", "en"],
+      "propertyNames": { "pattern": "^[a-z]{2}$" },
+      "additionalProperties": { "$ref": "#/$defs/by_mode" }
+    },
+    "sources": {
+      "description": "At least one link to an accepted source. Nothing enters the game without one.",
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "type": "string", "pattern": "^https://" }
+    },
+    "preparation": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "enum": ["raw", "infusion", "topical", "essential_oil", "tincture"] }
+    },
+    "system": {
+      "enum": [
+        "digestive",
+        "nervous",
+        "cardiovascular",
+        "respiratory",
+        "skin",
+        "joints",
+        "hepatic_renal",
+        "reproductive",
+        "immune"
+      ]
+    },
+    "time_scale": {
+      "enum": ["minutes", "hours", "days", "weeks"]
+    },
+    "effect": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "preparation",
+        "dose",
+        "system",
+        "variable",
+        "direction",
+        "magnitude",
+        "evidence",
+        "texts",
+        "sources"
+      ],
+      "properties": {
+        "id": { "$ref": "#/$defs/slug" },
+        "type": { "enum": ["benefit", "adverse", "neutral"] },
+        "preparation": { "$ref": "#/$defs/preparation" },
+        "dose": {
+          "enum": ["low", "normal", "high"],
+          "description": "Abstract in-game dose. Never real quantities."
+        },
+        "system": { "$ref": "#/$defs/system" },
+        "variable": {
+          "$ref": "#/$defs/snake",
+          "description": "Body variable the effect changes, e.g. nausea, heart_rate."
+        },
+        "direction": { "enum": ["up", "down"] },
+        "magnitude": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 3,
+          "description": "Relative in-game strength. No real-world unit."
+        },
+        "onset": { "$ref": "#/$defs/time_scale" },
+        "duration": { "$ref": "#/$defs/time_scale" },
+        "evidence": { "enum": ["established", "limited", "traditional"] },
+        "texts": {
+          "$ref": "#/$defs/localized_by_mode",
+          "description": "What the scanner reports."
+        },
+        "sources": { "$ref": "#/$defs/sources" },
+        "notes": {
+          "type": "string",
+          "description": "Maintainer note in English. Not shown to the player."
+        }
+      }
+    },
+    "myth": {
+      "description": "A popular claim the evidence does not support. The scanner registers no change.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "claim", "preparation", "evidence", "texts", "sources"],
+      "properties": {
+        "id": { "$ref": "#/$defs/slug" },
+        "claim": { "$ref": "#/$defs/localized" },
+        "preparation": { "$ref": "#/$defs/preparation" },
+        "evidence": { "enum": ["not_demonstrated", "traditional"] },
+        "texts": {
+          "$ref": "#/$defs/localized_by_mode",
+          "description": "What Broti says when the myth is unlocked."
+        },
+        "sources": { "$ref": "#/$defs/sources" },
+        "notes": { "type": "string" }
+      }
+    },
+    "interaction": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["with", "outcome", "texts", "sources"],
+      "properties": {
+        "with": {
+          "$ref": "#/$defs/slug",
+          "description": "Id of another plant, or a generic drug class such as anticoagulant."
+        },
+        "outcome": { "enum": ["weakens_other", "strengthens_other", "adds_risk"] },
+        "texts": { "$ref": "#/$defs/localized_by_mode" },
+        "sources": { "$ref": "#/$defs/sources" }
+      }
+    },
+    "caution": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["condition", "severity", "texts", "sources"],
+      "properties": {
+        "condition": {
+          "$ref": "#/$defs/snake",
+          "description": "Patient condition, e.g. pregnancy, hypertension."
+        },
+        "severity": { "enum": ["unknown", "caution", "avoid"] },
+        "texts": { "$ref": "#/$defs/localized_by_mode" },
+        "sources": { "$ref": "#/$defs/sources" }
+      }
+    }
+  }
+}
