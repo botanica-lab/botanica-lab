@@ -1,8 +1,11 @@
-// The test body, drawn as an artist's lay figure: it stands in for a human
-// without being one. Art: CC BY-NC-SA 4.0 (see LICENSE-ART).
+// The test body: an anatomical plate with the organs on view. It stands in
+// for a human without being one. The zones below are drawn over the plate and
+// only show while a system is changing.
+// Art: CC BY-NC-SA 4.0 (see LICENSE-ART and body/SOURCES.md).
 
 import type { BodyChange } from "../engine/game";
 import type { BodySystem } from "../engine/types";
+import plate from "./body/test-body.webp";
 
 interface Props {
   changes: BodyChange[];
@@ -13,21 +16,55 @@ interface Props {
   title: string;
 }
 
-/** Where each system's leader line starts on the figure. */
-const ANCHOR: Record<BodySystem, [number, number]> = {
-  nervous: [118, 34],
-  immune: [108, 70],
-  respiratory: [128, 96],
-  cardiovascular: [104, 112],
-  hepatic_renal: [122, 164],
-  digestive: [110, 184],
-  metabolic: [100, 200],
-  reproductive: [112, 226],
-  skin: [158, 176],
-  joints: [118, 320],
+/** The plate is drawn at this size, in viewBox units. */
+const PLATE = { width: 200, height: 420 };
+
+/** An ellipse over one organ: centre, radii and an optional tilt in degrees. */
+type Zone = [cx: number, cy: number, rx: number, ry: number, tilt?: number];
+
+/** Where each system sits on the plate. */
+const ZONES: Record<BodySystem, Zone[]> = {
+  nervous: [[100.5, 18, 17, 12]], // brain
+  metabolic: [[100, 67, 6, 3.5]], // thyroid, at the base of the neck
+  respiratory: [
+    [82, 105, 14, 25],
+    [122, 105, 13, 25],
+  ], // lungs
+  cardiovascular: [[105, 108, 12, 16]], // heart
+  immune: [[127.5, 141.5, 4, 7]], // spleen
+  hepatic_renal: [
+    [89, 141, 19, 14],
+    [84, 162, 6, 9],
+    [120, 162, 6, 9],
+  ], // liver and both kidneys
+  digestive: [
+    [113, 142, 14, 10],
+    [100, 181, 28, 22],
+  ], // stomach and intestines
+  reproductive: [[100, 222, 14, 8]], // lower pelvis
+  skin: [[166, 181, 6, 26, -20]], // the plain forearm
+  joints: [
+    [80, 298, 9, 9],
+    [120.5, 298, 9, 9],
+    [47.5, 155, 7, 7],
+  ], // knees and elbow
 };
 
-const LABEL_X = 196;
+/** Where each system's leader line starts. */
+const ANCHOR: Record<BodySystem, [number, number]> = {
+  nervous: [112, 16],
+  metabolic: [105, 67],
+  respiratory: [128, 96],
+  cardiovascular: [110, 108],
+  immune: [129, 141],
+  hepatic_renal: [122, 160],
+  digestive: [118, 184],
+  reproductive: [110, 222],
+  skin: [169, 178],
+  joints: [126, 298],
+};
+
+const LABEL_X = 218;
 
 export function TestBody({ changes, adverseSystems, shutDown, label, title }: Props) {
   // One callout per system: when several variables change, show the largest.
@@ -38,10 +75,6 @@ export function TestBody({ changes, adverseSystems, shutDown, label, title }: Pr
       active.set(change.system, change);
     }
   }
-  const zone = (system: BodySystem) =>
-    `zone${active.has(system) ? " is-active" : ""}${
-      adverseSystems.includes(system) ? " is-adverse" : ""
-    }`;
 
   // Spread the labels evenly so two neighbouring systems never overlap.
   const labelled = (Object.keys(ANCHOR) as BodySystem[])
@@ -58,56 +91,40 @@ export function TestBody({ changes, adverseSystems, shutDown, label, title }: Pr
   return (
     <svg
       className={`test-body${shutDown ? " is-shut-down" : ""}`}
-      viewBox="0 0 340 430"
+      viewBox={`0 0 360 ${PLATE.height}`}
       role="img"
       aria-label={title}
     >
       <defs>
-        <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
-          <line x1="0" y1="0" x2="0" y2="5" className="hatch-line" />
+        <pattern id="hatch" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+          <line x1="0" y1="0" x2="0" y2="3" className="hatch-line" />
         </pattern>
-        <pattern id="cross-hatch" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
-          <line x1="0" y1="0" x2="0" y2="4" className="hatch-line" />
-          <line x1="0" y1="0" x2="4" y2="0" className="hatch-line" />
+        <pattern id="cross-hatch" width="2.6" height="2.6" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+          <line x1="0" y1="0" x2="0" y2="2.6" className="hatch-line" />
+          <line x1="0" y1="0" x2="2.6" y2="0" className="hatch-line" />
         </pattern>
       </defs>
 
-      {/* limbs sit behind the torso */}
       <g className="figure">
-        <path d="M62 92 L46 150 L42 206" />
-        <path d="M138 92 L154 150 L158 206" />
-        <path className={`skin-patch ${zone("skin")}`} d="M147 152 L165 150 L166 204 L151 206 Z" />
-        <path d="M86 246 L84 320 L84 396" />
-        <path d="M114 246 L116 320 L116 396" />
-        <path d="M70 404 C70 394 92 394 92 404 Z" />
-        <path d="M108 404 C108 394 130 394 130 404 Z" />
-        <circle cx="42" cy="212" r="7" />
-        <circle cx="158" cy="212" r="7" />
-
-        {/* torso blocks */}
-        <path className={zone("respiratory")} d="M62 82 H138 L130 150 H70 Z" />
-        <path className={zone("digestive")} d="M72 156 H128 L125 206 H75 Z" />
-        <path className={zone("reproductive")} d="M74 212 H126 L118 240 H82 Z" />
-        <path d="M92 58 H108 V82 H92 Z" />
-        <ellipse className={zone("nervous")} cx="100" cy="34" rx="22" ry="27" />
-
-        {/* organs */}
-        <circle className={zone("cardiovascular")} cx="94" cy="112" r="10" />
-        <ellipse className={zone("hepatic_renal")} cx="112" cy="166" rx="11" ry="7" />
-        <circle className={zone("metabolic")} cx="92" cy="194" r="7" />
-        <circle className={zone("immune")} cx="100" cy="70" r="5" />
-
-        {/* ball joints */}
-        <circle className="joint" cx="62" cy="90" r="7" />
-        <circle className="joint" cx="138" cy="90" r="7" />
-        <circle className="joint" cx="46" cy="150" r="6" />
-        <circle className="joint" cx="154" cy="150" r="6" />
-        <circle className="joint" cx="86" cy="246" r="7" />
-        <circle className="joint" cx="114" cy="246" r="7" />
-        <circle className={`joint ${zone("joints")}`} cx="84" cy="320" r="7" />
-        <circle className={`joint ${zone("joints")}`} cx="116" cy="320" r="7" />
+        <image href={plate} width={PLATE.width} height={PLATE.height} />
+        {labelled.map((system) => (
+          <g
+            key={system}
+            className={`zone${adverseSystems.includes(system) ? " is-adverse" : ""}`}
+          >
+            {ZONES[system].map(([cx, cy, rx, ry, tilt], index) => (
+              <ellipse
+                key={index}
+                cx={cx}
+                cy={cy}
+                rx={rx}
+                ry={ry}
+                transform={tilt ? `rotate(${tilt} ${cx} ${cy})` : undefined}
+              />
+            ))}
+          </g>
+        ))}
       </g>
-      <path className="ground" d="M40 408 H160" />
 
       {/* leader lines and labels, as on an anatomical plate */}
       {labelled.map((system) => {
