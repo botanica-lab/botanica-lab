@@ -1,0 +1,194 @@
+{
+  "id": "cinnamon",
+  "name": {
+    "es": "Canela",
+    "en": "Cinnamon"
+  },
+  "scientific_name": "Cinnamomum verum",
+  "kind": "spice",
+  "parts_used": [
+    "bark"
+  ],
+  "compounds": [
+    "cinnamaldehyde",
+    "coumarin"
+  ],
+  "unlock_order": 11,
+  "effects": [
+    {
+      "id": "cinnamon-skin-irritation",
+      "type": "adverse",
+      "preparation": [
+        "topical"
+      ],
+      "dose": "normal",
+      "system": "skin",
+      "variable": "irritation",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "topical_product",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "La piel se irrita. Se reportó dermatitis de contacto con aceite o polvo de canela.",
+          "child": "La piel se pone roja y arde donde puse la canela."
+        },
+        "en": {
+          "adult": "The skin becomes irritated. Contact dermatitis has been reported with cinnamon oil or powder.",
+          "child": "The skin turns red and stings where I put the cinnamon."
+        }
+      },
+      "sources": [
+        "https://nccih.nih.gov/health/cinnamon"
+      ],
+      "notes": "The source says some products may cause this; the game shows it on every topical use."
+    },
+    {
+      "id": "cinnamon-stomach-upset",
+      "type": "adverse",
+      "preparation": [
+        "raw",
+        "infusion"
+      ],
+      "dose": "high",
+      "system": "digestive",
+      "variable": "stomach_upset",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "supplement",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Aparecen molestias gastrointestinales. Es el efecto adverso más común cuando se usa en cantidades grandes o por mucho tiempo.",
+          "child": "¡Uy! Demasiada canela revuelve la panza."
+        },
+        "en": {
+          "adult": "Gastrointestinal problems appear. This is the most common side effect with large amounts or long use.",
+          "child": "Oops! Too much cinnamon upsets the tummy."
+        }
+      },
+      "sources": [
+        "https://nccih.nih.gov/health/cinnamon"
+      ],
+      "notes": "Reported with larger amounts or long periods of use."
+    },
+    {
+      "id": "cinnamon-cassia-liver",
+      "type": "adverse",
+      "preparation": [
+        "raw",
+        "extract"
+      ],
+      "dose": "high",
+      "system": "hepatic_renal",
+      "variable": "liver_stress",
+      "direction": "up",
+      "magnitude": 2,
+      "studied_as": "supplement",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "El hígado se resiente. La canela cassia contiene cumarina, que puede afectar al hígado; con el uso habitual en comidas no suele alcanzar para causar problemas.",
+          "child": "¡Cuidado! Un tipo de canela tiene una sustancia que en mucha cantidad lastima el hígado."
+        },
+        "en": {
+          "adult": "The liver is strained. Cassia cinnamon contains coumarin, which can affect the liver; normal use in food usually does not contain enough to cause problems.",
+          "child": "Careful! One kind of cinnamon has a substance that hurts the liver in large amounts."
+        }
+      },
+      "sources": [
+        "https://nccih.nih.gov/health/cinnamon"
+      ],
+      "notes": "Applies to cassia cinnamon (Cinnamomum cassia), the most common type in stores; Ceylon cinnamon (C. verum) has only a trace of coumarin. The plant entry uses C. verum as its scientific name. The source ties the risk to prolonged use and sensitive people."
+    }
+  ],
+  "myths": [
+    {
+      "id": "cinnamon-blood-sugar",
+      "claim": {
+        "es": "La canela baja el azúcar en sangre",
+        "en": "Cinnamon lowers blood sugar"
+      },
+      "preparation": [
+        "raw",
+        "infusion"
+      ],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra un cambio claro. Hay muchos estudios sobre canela y diabetes, pero no está claro que ayude.",
+          "child": "Mucha gente lo cree, pero mi scanner no ve que el azúcar cambie. Los estudios no lo confirmaron."
+        },
+        "en": {
+          "adult": "The scanner registers no clear change. There are many studies on cinnamon and diabetes, but it is unclear whether it helps.",
+          "child": "Lots of people believe it, but my scanner does not see the sugar change. Studies have not confirmed it."
+        }
+      },
+      "sources": [
+        "https://nccih.nih.gov/health/cinnamon"
+      ]
+    },
+    {
+      "id": "cinnamon-weight-loss",
+      "claim": {
+        "es": "La canela ayuda a bajar de peso",
+        "en": "Cinnamon helps you lose weight"
+      },
+      "preparation": [
+        "raw",
+        "infusion"
+      ],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra cambios. No está claro que la canela ayude a bajar de peso.",
+          "child": "Mi scanner no ve cambios en el peso."
+        },
+        "en": {
+          "adult": "The scanner registers no change. It is unclear whether cinnamon helps with weight loss.",
+          "child": "My scanner sees no change in weight."
+        }
+      },
+      "sources": [
+        "https://nccih.nih.gov/health/cinnamon"
+      ]
+    }
+  ],
+  "interactions": [],
+  "cautions": [
+    {
+      "condition": "liver_disease",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "El uso prolongado de canela cassia podría ser un problema para personas con enfermedad del hígado.",
+          "child": "Si alguien tiene el hígado enfermo, mucha canela por mucho tiempo le puede hacer mal."
+        },
+        "en": {
+          "adult": "Prolonged use of cassia cinnamon could be a problem for people with liver disease.",
+          "child": "If someone has a sick liver, a lot of cinnamon for a long time can be bad for them."
+        }
+      },
+      "sources": [
+        "https://nccih.nih.gov/health/cinnamon"
+      ]
+    },
+    {
+      "condition": "pregnancy",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "En las cantidades de la comida parece segura durante el embarazo; en cantidades mayores se considera insegura.",
+          "child": "Si alguien espera un bebé, un poco en la comida está bien, pero mucha no."
+        },
+        "en": {
+          "adult": "It appears safe during pregnancy in food amounts; larger amounts are considered unsafe.",
+          "child": "If someone is expecting a baby, a little in food is fine, but a lot is not."
+        }
+      },
+      "sources": [
+        "https://nccih.nih.gov/health/cinnamon"
+      ]
+    }
+  ]
+}

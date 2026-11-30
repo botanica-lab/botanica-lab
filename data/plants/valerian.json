@@ -1,0 +1,242 @@
+{
+  "id": "valerian",
+  "name": {
+    "es": "Valeriana",
+    "en": "Valerian"
+  },
+  "scientific_name": "Valeriana officinalis",
+  "kind": "herb",
+  "parts_used": [
+    "root",
+    "rhizome"
+  ],
+  "compounds": [
+    "valerenic acid"
+  ],
+  "unlock_order": 9,
+  "effects": [
+    {
+      "id": "valerian-hot-flashes",
+      "type": "benefit",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "dose": "normal",
+      "system": "reproductive",
+      "variable": "menopause_symptoms",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Los síntomas de la menopausia podrían aliviarse levemente. Son tres estudios chicos y no alcanza para estar seguros.",
+          "child": "Algunas molestias de la menopausia aflojan un poquito, aunque los científicos no están seguros."
+        },
+        "en": {
+          "adult": "Menopause symptoms might ease slightly. There are only three small studies, not enough to know for certain.",
+          "child": "Some menopause discomforts ease a tiny bit, though scientists are not sure."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/valerian"
+      ],
+      "notes": "The source does not say which form of valerian was studied."
+    },
+    {
+      "id": "valerian-mental-dullness",
+      "type": "adverse",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "dose": "normal",
+      "system": "nervous",
+      "variable": "mental_dullness",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "La mente se siente embotada.",
+          "child": "La cabeza se siente lenta, como con sueño."
+        },
+        "en": {
+          "adult": "The mind feels dull.",
+          "child": "The head feels slow, as if sleepy."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/valerian"
+      ],
+      "notes": "Listed among valerian's side effects. The game shows it on every use."
+    },
+    {
+      "id": "valerian-headache",
+      "type": "adverse",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "dose": "high",
+      "system": "nervous",
+      "variable": "headache",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Aparecen dolor de cabeza, inquietud y sueños muy vívidos.",
+          "child": "¡Uy! Duele la cabeza y los sueños se vuelven rarísimos."
+        },
+        "en": {
+          "adult": "Headache, uneasiness and vivid dreams appear.",
+          "child": "Oops! The head hurts and dreams get really weird."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/valerian"
+      ],
+      "notes": "The source lists this as a side effect without tying it to dose. The high-dose trigger is a game rule."
+    },
+    {
+      "id": "valerian-stomach-upset",
+      "type": "adverse",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "dose": "high",
+      "system": "digestive",
+      "variable": "stomach_upset",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Aparece malestar de estómago.",
+          "child": "La panza se revuelve."
+        },
+        "en": {
+          "adult": "Stomach upset appears.",
+          "child": "The tummy gets upset."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/valerian"
+      ],
+      "notes": "The source lists this as a side effect without tying it to dose. The high-dose trigger is a game rule."
+    }
+  ],
+  "myths": [
+    {
+      "id": "valerian-sleep",
+      "claim": {
+        "es": "La valeriana hace dormir mejor",
+        "en": "Valerian makes you sleep better"
+      },
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra un cambio claro en el sueño. Los estudios dieron resultados inconsistentes, y una guía médica de 2017 recomienda no usarla para el insomnio crónico.",
+          "child": "Es la planta más famosa para dormir, pero mi scanner no ve que el cuerpo duerma mejor. Los estudios no se ponen de acuerdo."
+        },
+        "en": {
+          "adult": "The scanner registers no clear change in sleep. Studies gave inconsistent results, and a 2017 medical guideline recommends against using it for chronic insomnia.",
+          "child": "It is the most famous plant for sleep, but my scanner does not see the body sleeping better. The studies do not agree."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/valerian"
+      ]
+    },
+    {
+      "id": "valerian-anxiety",
+      "claim": {
+        "es": "La valeriana calma la ansiedad",
+        "en": "Valerian calms anxiety"
+      },
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra cambios. No hay evidencia suficiente para saber si la valeriana ayuda con la ansiedad o el estrés.",
+          "child": "Mi scanner no ve que los nervios cambien. Todavía no hay estudios suficientes."
+        },
+        "en": {
+          "adult": "The scanner registers no change. There is not enough evidence to know whether valerian helps with anxiety or stress.",
+          "child": "My scanner does not see the jitters change. There are not enough studies yet."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/valerian"
+      ]
+    }
+  ],
+  "interactions": [
+    {
+      "with": "sedative",
+      "outcome": "adds_risk",
+      "texts": {
+        "es": {
+          "adult": "No debería combinarse con alcohol ni sedantes: podría sumar su efecto de sueño.",
+          "child": "Junto a un remedio para dormir, puede dar demasiado sueño."
+        },
+        "en": {
+          "adult": "It should not be combined with alcohol or sedatives: it could add its sleep-inducing effect.",
+          "child": "Together with a sleep medicine, it can make the body too sleepy."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/valerian"
+      ]
+    }
+  ],
+  "cautions": [
+    {
+      "condition": "pregnancy",
+      "severity": "unknown",
+      "texts": {
+        "es": {
+          "adult": "Se sabe poco sobre su seguridad durante el embarazo.",
+          "child": "Todavía no se sabe si es segura para alguien que espera un bebé."
+        },
+        "en": {
+          "adult": "Little is known about its safety during pregnancy.",
+          "child": "Nobody knows yet if it is safe for someone expecting a baby."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/valerian"
+      ]
+    },
+    {
+      "condition": "long_term_use",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "No se conoce su seguridad a largo plazo. Dejarla de golpe después de mucho tiempo puede causar ansiedad, irritabilidad e insomnio.",
+          "child": "Nadie sabe si es segura por mucho tiempo, y dejarla de golpe puede caer mal."
+        },
+        "en": {
+          "adult": "Its long-term safety is unknown. Stopping abruptly after chronic use may cause anxiety, irritability and insomnia.",
+          "child": "Nobody knows if it is safe for a long time, and stopping suddenly can feel bad."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/valerian"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "id": "coca",
+  "name": {
+    "es": "Coca",
+    "en": "Coca"
+  },
+  "scientific_name": "Erythroxylum coca",
+  "kind": "shrub",
+  "parts_used": [
+    "leaf"
+  ],
+  "compounds": [
+    "cocaine"
+  ],
+  "unlock_order": 15,
+  "effects": [
+    {
+      "id": "coca-energy",
+      "type": "neutral",
+      "preparation": [
+        "raw",
+        "infusion"
+      ],
+      "dose": "normal",
+      "system": "nervous",
+      "variable": "alertness",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Sube levemente la sensación de energía. Quienes mastican la hoja describen un efecto estimulante suave.",
+          "child": "El cuerpo se siente con un poco más de energía."
+        },
+        "en": {
+          "adult": "The feeling of energy rises slightly. People who chew the leaf describe a mild stimulant effect.",
+          "child": "The body feels a bit more energetic."
+        }
+      },
+      "sources": [
+        "https://cdn.who.int/media/docs/default-source/controlled-substances/48th-ecdd/48th-ecdd-annex-1.pdf?sfvrsn=cc08b634_1"
+      ],
+      "notes": "Self-reported mild psychostimulant effects of traditional chewing. The leaf contains cocaine, and the source notes plasma levels from chewing may overlap with those from other routes."
+    },
+    {
+      "id": "coca-post-meal-glucose",
+      "type": "benefit",
+      "preparation": [
+        "raw",
+        "infusion"
+      ],
+      "dose": "normal",
+      "system": "metabolic",
+      "variable": "post_meal_glucose",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "La glucosa después de comer sube menos. Es el único efecto estudiado en personas, y la evidencia es limitada.",
+          "child": "El azúcar en la sangre sube menos después de comer."
+        },
+        "en": {
+          "adult": "Glucose after a meal rises less. This is the only effect studied in people, and the evidence is limited.",
+          "child": "Blood sugar goes up less after eating."
+        }
+      },
+      "sources": [
+        "https://cdn.who.int/media/docs/default-source/controlled-substances/48th-ecdd/48th-ecdd-annex-1.pdf?sfvrsn=cc08b634_1"
+      ],
+      "notes": "Observed with chewing and tea in people without a metabolic disorder. WHO found no robust basis for therapeutic use."
+    },
+    {
+      "id": "coca-heart-rate",
+      "type": "adverse",
+      "preparation": [
+        "raw",
+        "infusion"
+      ],
+      "dose": "high",
+      "system": "cardiovascular",
+      "variable": "heart_rate",
+      "direction": "up",
+      "magnitude": 2,
+      "studied_as": "not_specified",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Suben la frecuencia cardíaca y la presión, y los vasos sanguíneos se contraen.",
+          "child": "El corazón late más rápido."
+        },
+        "en": {
+          "adult": "Heart rate and blood pressure rise, and blood vessels constrict.",
+          "child": "The heart beats faster."
+        }
+      },
+      "sources": [
+        "https://cdn.who.int/media/docs/default-source/controlled-substances/48th-ecdd/48th-ecdd-annex-1.pdf?sfvrsn=cc08b634_1"
+      ],
+      "notes": "Reported with coca leaf chewing. The high-dose trigger is a game rule."
+    }
+  ],
+  "myths": [
+    {
+      "id": "coca-altitude-sickness",
+      "claim": {
+        "es": "La coca previene el mal de altura",
+        "en": "Coca prevents altitude sickness"
+      },
+      "preparation": [
+        "raw",
+        "infusion"
+      ],
+      "evidence": "traditional",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra un cambio claro. Es un uso tradicional muy extendido en los Andes, pero la evidencia es mixta.",
+          "child": "En las montañas de los Andes se usa desde hace siglos para el apunamiento, pero mi scanner no ve un cambio claro."
+        },
+        "en": {
+          "adult": "The scanner registers no clear change. It is a widespread traditional use in the Andes, but the evidence is mixed.",
+          "child": "In the Andes mountains people have used it for centuries for altitude sickness, but my scanner sees no clear change."
+        }
+      },
+      "sources": [
+        "https://cdn.who.int/media/docs/default-source/controlled-substances/48th-ecdd/48th-ecdd-annex-1.pdf?sfvrsn=cc08b634_1"
+      ]
+    }
+  ],
+  "interactions": [],
+  "cautions": [
+    {
+      "condition": "long_term_use",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "La seguridad del uso prolongado está poco documentada. Se describieron problemas en la boca, y un estudio encontró dependencia en una pequeña parte de quienes mastican.",
+          "child": "Nadie sabe bien si es segura por mucho tiempo, y a algunas personas les cuesta dejarla."
+        },
+        "en": {
+          "adult": "The safety of long-term use is poorly documented. Oral problems have been described, and one study found dependence in a small share of chewers.",
+          "child": "Nobody really knows if it is safe for a long time, and some people find it hard to stop."
+        }
+      },
+      "sources": [
+        "https://cdn.who.int/media/docs/default-source/controlled-substances/48th-ecdd/48th-ecdd-annex-1.pdf?sfvrsn=cc08b634_1"
+      ]
+    },
+    {
+      "condition": "legal_status",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "La hoja de coca está bajo control internacional porque de ella se extrae cocaína. El marco actual permite el uso tradicional en los países donde la hoja se produce y se usa.",
+          "child": "De esta hoja se puede sacar una droga muy peligrosa, por eso en casi todos los países está prohibida. En algunos lugares de los Andes los adultos la mastican desde hace siglos."
+        },
+        "en": {
+          "adult": "Coca leaf is under international control because cocaine is extracted from it. The current framework permits traditional use in countries where the leaf is produced and used.",
+          "child": "A very dangerous drug can be made from this leaf, so it is banned in almost every country. In parts of the Andes, adults have chewed it for centuries."
+        }
+      },
+      "sources": [
+        "https://www.who.int/news/item/10-12-2025-who-expert-committee-concludes-critical-review-of-coca-leaf--recommends-maintaining-current-controls"
+      ]
+    }
+  ]
+}

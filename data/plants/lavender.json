@@ -1,0 +1,237 @@
+{
+  "id": "lavender",
+  "name": {
+    "es": "Lavanda",
+    "en": "Lavender"
+  },
+  "scientific_name": "Lavandula angustifolia",
+  "kind": "shrub",
+  "parts_used": [
+    "flower"
+  ],
+  "compounds": [
+    "linalool",
+    "linalyl acetate"
+  ],
+  "unlock_order": 8,
+  "effects": [
+    {
+      "id": "lavender-low-mood",
+      "type": "benefit",
+      "preparation": [
+        "infusion"
+      ],
+      "dose": "normal",
+      "system": "nervous",
+      "variable": "low_mood",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "beverage",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Los síntomas de ánimo bajo disminuyen levemente. Son estudios chicos y preliminares.",
+          "child": "El ánimo sube un poquito. Los científicos todavía no están seguros."
+        },
+        "en": {
+          "adult": "Symptoms of low mood decrease slightly. The studies are small and preliminary.",
+          "child": "The mood lifts a tiny bit. Scientists are not sure yet."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/lavender"
+      ],
+      "notes": "Preliminary small studies of lavender tea or oral capsules for depressive symptoms."
+    },
+    {
+      "id": "lavender-oil-anxiety",
+      "type": "benefit",
+      "preparation": [
+        "essential_oil"
+      ],
+      "dose": "normal",
+      "system": "nervous",
+      "variable": "anxiety",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "supplement",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "La ansiedad baja. Se estudió con un producto de aceite de lavanda tomado por boca.",
+          "child": "Los nervios se calman un poco."
+        },
+        "en": {
+          "adult": "Anxiety decreases. This was studied with a lavender oil product taken by mouth.",
+          "child": "The jitters calm down a little."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/lavender"
+      ],
+      "notes": "Oral lavender oil product. The source notes small samples and a lack of independent funding."
+    },
+    {
+      "id": "lavender-oral-upset",
+      "type": "adverse",
+      "preparation": [
+        "infusion",
+        "essential_oil"
+      ],
+      "dose": "high",
+      "system": "digestive",
+      "variable": "stomach_upset",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "supplement",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Aparecen náuseas, eructos y diarrea.",
+          "child": "¡Uy! Demasiada lavanda revuelve la panza."
+        },
+        "en": {
+          "adult": "Nausea, burping and diarrhea appear.",
+          "child": "Oops! Too much lavender upsets the tummy."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/lavender"
+      ],
+      "notes": "The source lists this as a side effect without tying it to dose. The high-dose trigger is a game rule."
+    },
+    {
+      "id": "lavender-skin-allergy",
+      "type": "adverse",
+      "preparation": [
+        "topical"
+      ],
+      "dose": "normal",
+      "system": "skin",
+      "variable": "allergic_reaction",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "topical_product",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "La piel reacciona con una alergia. Les pasa a algunas personas con productos de lavanda.",
+          "child": "La piel se pone roja y pica. A algunos cuerpos la lavanda les da alergia."
+        },
+        "en": {
+          "adult": "The skin has an allergic reaction. This happens to some people with lavender products.",
+          "child": "The skin turns red and itchy. Some bodies are allergic to lavender."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/lavender"
+      ],
+      "notes": "The source says this happens in some people; the game shows it on every topical use."
+    }
+  ],
+  "myths": [
+    {
+      "id": "lavender-aromatherapy-sleep",
+      "claim": {
+        "es": "Oler lavanda hace dormir mejor",
+        "en": "Smelling lavender makes you sleep better"
+      },
+      "preparation": [
+        "essential_oil"
+      ],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra cambios. No está claro que la aromaterapia con lavanda mejore el sueño, la ansiedad o el estrés.",
+          "child": "Huele muy rico, pero mi scanner no ve que el cuerpo duerma mejor."
+        },
+        "en": {
+          "adult": "The scanner registers no change. It is unclear whether lavender aromatherapy improves sleep, anxiety or stress.",
+          "child": "It smells lovely, but my scanner does not see the body sleeping any better."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/lavender"
+      ]
+    },
+    {
+      "id": "lavender-topical-mood",
+      "claim": {
+        "es": "La lavanda sobre la piel mejora el ánimo",
+        "en": "Lavender on the skin lifts the mood"
+      },
+      "preparation": [
+        "topical"
+      ],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra cambios en el ánimo. La lavanda de uso tópico no parece tener efecto sobre los síntomas de depresión.",
+          "child": "La puse sobre la piel y el ánimo sigue igual."
+        },
+        "en": {
+          "adult": "The scanner registers no change in mood. Topical lavender does not seem to affect symptoms of depression.",
+          "child": "I put it on the skin and the mood stays the same."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/lavender"
+      ]
+    }
+  ],
+  "interactions": [
+    {
+      "with": "sedative",
+      "outcome": "adds_risk",
+      "texts": {
+        "es": {
+          "adult": "En teoría podría sumarse al efecto de los sedantes.",
+          "child": "Junto a un remedio para dormir, puede dar todavía más sueño."
+        },
+        "en": {
+          "adult": "In theory it could add to the effect of sedatives.",
+          "child": "Together with a sleep medicine, it can make the body even sleepier."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/lavender"
+      ]
+    }
+  ],
+  "cautions": [
+    {
+      "condition": "pregnancy",
+      "severity": "unknown",
+      "texts": {
+        "es": {
+          "adult": "Se sabe poco sobre su seguridad durante el embarazo.",
+          "child": "Todavía no se sabe si es seguro para alguien que espera un bebé."
+        },
+        "en": {
+          "adult": "Little is known about its safety during pregnancy.",
+          "child": "Nobody knows yet if it is safe for someone expecting a baby."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/lavender"
+      ]
+    },
+    {
+      "condition": "breastfeeding",
+      "severity": "unknown",
+      "texts": {
+        "es": {
+          "adult": "Se sabe poco sobre su seguridad durante la lactancia.",
+          "child": "Todavía no se sabe si es seguro mientras se da la teta."
+        },
+        "en": {
+          "adult": "Little is known about its safety while breastfeeding.",
+          "child": "Nobody knows yet if it is safe while breastfeeding."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/lavender"
+      ]
+    }
+  ]
+}

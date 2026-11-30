@@ -13,7 +13,7 @@
   "compounds": [
     "menthol"
   ],
-  "unlock_order": 20,
+  "unlock_order": 10,
   "effects": [
     {
       "id": "peppermint-ibs-pain",

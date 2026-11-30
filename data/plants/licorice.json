@@ -1,0 +1,260 @@
+{
+  "id": "licorice",
+  "name": {
+    "es": "Regaliz",
+    "en": "Licorice"
+  },
+  "scientific_name": "Glycyrrhiza glabra",
+  "kind": "herb",
+  "parts_used": [
+    "root"
+  ],
+  "compounds": [
+    "glycyrrhizin"
+  ],
+  "unlock_order": 12,
+  "effects": [
+    {
+      "id": "licorice-sore-throat",
+      "type": "benefit",
+      "preparation": [
+        "infusion"
+      ],
+      "dose": "normal",
+      "system": "respiratory",
+      "variable": "sore_throat",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "El dolor de garganta es más leve. Se estudió con gárgaras o pastillas de regaliz antes de una cirugía con intubación.",
+          "child": "La garganta duele menos después de hacer gárgaras."
+        },
+        "en": {
+          "adult": "The sore throat is milder. This was studied with licorice gargles or lozenges before surgery with intubation.",
+          "child": "The throat hurts less after gargling."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/licoriceroot"
+      ],
+      "notes": "Studied as a gargle or lozenge to prevent post-intubation sore throat, not as a remedy for a common sore throat."
+    },
+    {
+      "id": "licorice-canker-sores",
+      "type": "benefit",
+      "preparation": [
+        "infusion",
+        "topical"
+      ],
+      "dose": "normal",
+      "system": "digestive",
+      "variable": "mouth_ulcers",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "topical_product",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Las aftas de la boca se achican. Se estudió con enjuagues y productos aplicados sobre la llaga.",
+          "child": "Las llaguitas de la boca se hacen más chicas."
+        },
+        "en": {
+          "adult": "Canker sores get smaller. This was studied with mouth rinses and products applied to the sore.",
+          "child": "The little mouth sores get smaller."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/licoriceroot"
+      ],
+      "notes": "A mouth rinse or gargle might reduce ulcer size and pain; topical licorice might reduce size only."
+    },
+    {
+      "id": "licorice-eczema",
+      "type": "benefit",
+      "preparation": [
+        "topical"
+      ],
+      "dose": "normal",
+      "system": "skin",
+      "variable": "eczema",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "topical_product",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Los síntomas del eccema mejoran levemente. La evidencia es preliminar.",
+          "child": "La piel irritada se calma un poquito."
+        },
+        "en": {
+          "adult": "Eczema symptoms improve slightly. The evidence is preliminary.",
+          "child": "The irritated skin calms down a tiny bit."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/licoriceroot"
+      ],
+      "notes": "Preliminary evidence with topical gels containing licorice root."
+    },
+    {
+      "id": "licorice-heart-rhythm",
+      "type": "adverse",
+      "preparation": [
+        "raw",
+        "infusion",
+        "extract"
+      ],
+      "dose": "high",
+      "system": "cardiovascular",
+      "variable": "irregular_heartbeat",
+      "direction": "up",
+      "magnitude": 3,
+      "studied_as": "not_specified",
+      "evidence": "established",
+      "texts": {
+        "es": {
+          "adult": "El corazón late de forma irregular. La glicirricina del regaliz puede causar efectos graves, hasta un paro cardíaco; el riesgo crece con cantidades grandes o uso prolongado.",
+          "child": "¡Alerta! Con tanto regaliz el corazón late desparejo. Es peligroso."
+        },
+        "en": {
+          "adult": "The heartbeat becomes irregular. Glycyrrhizin in licorice can cause serious effects, up to cardiac arrest; the risk grows with large amounts or long-term use.",
+          "child": "Alert! With this much licorice the heart beats unevenly. That is dangerous."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/licoriceroot"
+      ],
+      "notes": "The source also says even small amounts have been linked to severe effects in people who eat a lot of salt or have hypertension, heart or kidney conditions."
+    },
+    {
+      "id": "licorice-skin-irritation",
+      "type": "adverse",
+      "preparation": [
+        "topical"
+      ],
+      "dose": "high",
+      "system": "skin",
+      "variable": "irritation",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "topical_product",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "La piel se irrita en algunas personas.",
+          "child": "La piel se pone roja donde puse el regaliz."
+        },
+        "en": {
+          "adult": "The skin becomes irritated in some people.",
+          "child": "The skin turns red where I put the licorice."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/licoriceroot"
+      ],
+      "notes": "The source lists this as a side effect without tying it to dose. The high-dose trigger is a game rule."
+    }
+  ],
+  "myths": [
+    {
+      "id": "licorice-digestion",
+      "claim": {
+        "es": "El regaliz calma el estómago",
+        "en": "Licorice settles the stomach"
+      },
+      "preparation": [
+        "raw",
+        "infusion"
+      ],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra cambios. No está claro que los productos de regaliz solo tengan efecto sobre los síntomas digestivos.",
+          "child": "Mi scanner no ve cambios en la panza."
+        },
+        "en": {
+          "adult": "The scanner registers no change. It is unclear whether licorice-only products affect digestive symptoms.",
+          "child": "My scanner sees no change in the tummy."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/licoriceroot"
+      ]
+    }
+  ],
+  "interactions": [
+    {
+      "with": "corticosteroid",
+      "outcome": "adds_risk",
+      "texts": {
+        "es": {
+          "adult": "Se reportaron interacciones entre el regaliz y los corticoides.",
+          "child": "Con algunos remedios fuertes, el regaliz puede traer problemas."
+        },
+        "en": {
+          "adult": "Interactions between licorice and corticosteroids have been reported.",
+          "child": "With some strong medicines, licorice can cause trouble."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/licoriceroot"
+      ]
+    }
+  ],
+  "cautions": [
+    {
+      "condition": "hypertension",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "En personas con presión alta, incluso cantidades chicas de glicirricina se asociaron a efectos adversos graves.",
+          "child": "Si alguien tiene la presión alta, el regaliz le puede hacer mal aunque sea poquito."
+        },
+        "en": {
+          "adult": "In people with hypertension, even small amounts of glycyrrhizin have been linked to severe adverse effects.",
+          "child": "If someone has high blood pressure, even a little licorice can be bad for them."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/licoriceroot"
+      ]
+    },
+    {
+      "condition": "heart_or_kidney_disease",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "En personas con enfermedades del corazón o del riñón, incluso cantidades chicas se asociaron a efectos adversos graves.",
+          "child": "Si alguien tiene enfermo el corazón o los riñones, el regaliz no es para él."
+        },
+        "en": {
+          "adult": "In people with heart or kidney conditions, even small amounts have been linked to severe adverse effects.",
+          "child": "If someone has a sick heart or kidneys, licorice is not for them."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/licoriceroot"
+      ]
+    },
+    {
+      "condition": "pregnancy",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "Grandes cantidades de regaliz por boca durante el embarazo no son seguras y aumentan el riesgo de parto prematuro.",
+          "child": "Si alguien espera un bebé, mucho regaliz puede hacer que el bebé nazca antes de tiempo."
+        },
+        "en": {
+          "adult": "Large amounts of oral licorice during pregnancy are unsafe and raise the risk of early delivery.",
+          "child": "If someone is expecting a baby, a lot of licorice can make the baby come too early."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/licoriceroot"
+      ]
+    }
+  ]
+}

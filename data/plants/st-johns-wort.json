@@ -1,0 +1,395 @@
+{
+  "id": "st-johns-wort",
+  "name": {
+    "es": "Hierba de San Juan",
+    "en": "St. John's wort"
+  },
+  "scientific_name": "Hypericum perforatum",
+  "kind": "herb",
+  "parts_used": [
+    "flower",
+    "leaf"
+  ],
+  "compounds": [
+    "hypericin",
+    "hyperforin"
+  ],
+  "unlock_order": 13,
+  "effects": [
+    {
+      "id": "st-johns-wort-depression",
+      "type": "benefit",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "dose": "normal",
+      "system": "nervous",
+      "variable": "depression_symptoms",
+      "direction": "down",
+      "magnitude": 2,
+      "studied_as": "supplement",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Los síntomas de depresión leve o moderada disminuyen. Los resultados de los estudios son mixtos y no reemplaza la atención médica.",
+          "child": "El ánimo muy bajo mejora un poco. Igual, la tristeza que no se va siempre necesita un médico."
+        },
+        "en": {
+          "adult": "Symptoms of mild or moderate depression decrease. Study results are mixed and it does not replace medical care.",
+          "child": "Very low mood gets a bit better. Still, sadness that does not go away always needs a doctor."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/st-johns-wort",
+        "https://www.nccih.nih.gov/health/St-Johns-wort-and-depression-in-depth"
+      ],
+      "notes": "Studied with standardized supplements for up to 12 weeks. NCCIH states it is not consistently effective and should not replace conventional care."
+    },
+    {
+      "id": "st-johns-wort-hot-flashes",
+      "type": "benefit",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "dose": "normal",
+      "system": "reproductive",
+      "variable": "hot_flashes",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "supplement",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Los sofocos de la menopausia podrían disminuir. Son pocos estudios.",
+          "child": "Los calores de la menopausia aflojan un poquito."
+        },
+        "en": {
+          "adult": "Menopause hot flashes may decrease. There are only a few studies.",
+          "child": "Menopause hot flashes ease a tiny bit."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/st-johns-wort"
+      ]
+    },
+    {
+      "id": "st-johns-wort-photosensitivity",
+      "type": "adverse",
+      "preparation": [
+        "infusion",
+        "extract",
+        "topical"
+      ],
+      "dose": "high",
+      "system": "skin",
+      "variable": "sun_sensitivity",
+      "direction": "up",
+      "magnitude": 2,
+      "studied_as": "supplement",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "La piel reacciona con fuerza al sol. Pasa con dosis grandes por boca o aplicada sobre la piel.",
+          "child": "¡Cuidado con el sol! La piel se quema muchísimo más fácil."
+        },
+        "en": {
+          "adult": "The skin reacts severely to sunlight. This happens with large oral doses or when applied to the skin.",
+          "child": "Watch out for the sun! The skin burns much more easily."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/st-johns-wort"
+      ]
+    },
+    {
+      "id": "st-johns-wort-restlessness",
+      "type": "adverse",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "dose": "high",
+      "system": "nervous",
+      "variable": "restlessness",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "supplement",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Aparecen inquietud, mareos y dificultad para dormir.",
+          "child": "El cuerpo se pone inquieto y le cuesta dormir."
+        },
+        "en": {
+          "adult": "Restlessness, dizziness and trouble sleeping appear.",
+          "child": "The body gets restless and has trouble sleeping."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/st-johns-wort"
+      ],
+      "notes": "The source lists this as a side effect without tying it to dose. The high-dose trigger is a game rule."
+    }
+  ],
+  "myths": [
+    {
+      "id": "st-johns-wort-wound-healing",
+      "claim": {
+        "es": "La hierba de San Juan sobre la piel cura heridas",
+        "en": "St. John's wort on the skin heals wounds"
+      },
+      "preparation": [
+        "topical"
+      ],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra cambios. Hay poca investigación y no se demostró con claridad que ayude a cicatrizar heridas.",
+          "child": "La puse sobre un raspón y mi scanner no ve que cure más rápido."
+        },
+        "en": {
+          "adult": "The scanner registers no change. Research is limited and has not clearly shown that it helps wounds heal.",
+          "child": "I put it on a scrape and my scanner does not see it healing any faster."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/st-johns-wort"
+      ]
+    },
+    {
+      "id": "st-johns-wort-adhd",
+      "claim": {
+        "es": "La hierba de San Juan mejora la atención",
+        "en": "St. John's wort improves attention"
+      },
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra cambios. La investigación sobre su uso en el TDAH es limitada y no mostró un beneficio claro.",
+          "child": "Mi scanner no ve que la atención cambie."
+        },
+        "en": {
+          "adult": "The scanner registers no change. Research on its use for ADHD is limited and has not clearly shown a benefit.",
+          "child": "My scanner does not see attention change."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/st-johns-wort"
+      ]
+    }
+  ],
+  "interactions": [
+    {
+      "with": "antidepressant",
+      "outcome": "adds_risk",
+      "texts": {
+        "es": {
+          "adult": "Combinada con ciertos antidepresivos puede aumentar efectos adversos relacionados con la serotonina, que pueden ser graves. También debilita a algunos de ellos.",
+          "child": "Junto a remedios para la tristeza, puede traer problemas serios."
+        },
+        "en": {
+          "adult": "Combined with certain antidepressants it can increase serotonin-related side effects, which can be serious. It also weakens some of them.",
+          "child": "Together with medicines for sadness, it can cause serious trouble."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/st-johns-wort"
+      ]
+    },
+    {
+      "with": "oral-contraceptive",
+      "outcome": "weakens_other",
+      "texts": {
+        "es": {
+          "adult": "Puede debilitar el efecto de las pastillas anticonceptivas.",
+          "child": "Hace que otro remedio funcione menos."
+        },
+        "en": {
+          "adult": "It can weaken the effect of birth control pills.",
+          "child": "It makes another medicine work less."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/st-johns-wort"
+      ]
+    },
+    {
+      "with": "anticoagulant",
+      "outcome": "weakens_other",
+      "texts": {
+        "es": {
+          "adult": "Puede debilitar el efecto de la warfarina, un anticoagulante.",
+          "child": "Hace que un remedio para la sangre funcione menos."
+        },
+        "en": {
+          "adult": "It can weaken the effect of warfarin, an anticoagulant.",
+          "child": "It makes a blood medicine work less."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/st-johns-wort"
+      ]
+    },
+    {
+      "with": "immunosuppressant",
+      "outcome": "weakens_other",
+      "texts": {
+        "es": {
+          "adult": "Puede debilitar la ciclosporina, que evita el rechazo de órganos trasplantados.",
+          "child": "Hace que funcione menos un remedio que cuida a quien recibió un órgano nuevo."
+        },
+        "en": {
+          "adult": "It can weaken cyclosporine, which prevents rejection of transplanted organs.",
+          "child": "It makes a medicine work less, one that protects someone who got a new organ."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/st-johns-wort"
+      ]
+    },
+    {
+      "with": "anticonvulsant",
+      "outcome": "weakens_other",
+      "texts": {
+        "es": {
+          "adult": "Puede debilitar medicamentos para las convulsiones, como fenitoína y carbamazepina.",
+          "child": "Hace que funcione menos un remedio para las convulsiones."
+        },
+        "en": {
+          "adult": "It can weaken seizure medicines such as phenytoin and carbamazepine.",
+          "child": "It makes a seizure medicine work less."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/st-johns-wort"
+      ]
+    },
+    {
+      "with": "heart-medication",
+      "outcome": "weakens_other",
+      "texts": {
+        "es": {
+          "adult": "Puede debilitar medicamentos para el corazón, como digoxina e ivabradina.",
+          "child": "Hace que funcione menos un remedio para el corazón."
+        },
+        "en": {
+          "adult": "It can weaken heart medicines such as digoxin and ivabradine.",
+          "child": "It makes a heart medicine work less."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/st-johns-wort"
+      ]
+    },
+    {
+      "with": "antiretroviral",
+      "outcome": "weakens_other",
+      "texts": {
+        "es": {
+          "adult": "Puede debilitar medicamentos para el VIH, como indinavir y nevirapina.",
+          "child": "Hace que funcione menos un remedio contra un virus."
+        },
+        "en": {
+          "adult": "It can weaken HIV medicines such as indinavir and nevirapine.",
+          "child": "It makes a medicine against a virus work less."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/st-johns-wort"
+      ]
+    },
+    {
+      "with": "chemotherapy",
+      "outcome": "weakens_other",
+      "texts": {
+        "es": {
+          "adult": "Puede debilitar medicamentos contra el cáncer, como irinotecán, imatinib y docetaxel.",
+          "child": "Hace que funcione menos un remedio contra el cáncer."
+        },
+        "en": {
+          "adult": "It can weaken cancer medicines such as irinotecan, imatinib and docetaxel.",
+          "child": "It makes a cancer medicine work less."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/st-johns-wort"
+      ]
+    },
+    {
+      "with": "statin",
+      "outcome": "weakens_other",
+      "texts": {
+        "es": {
+          "adult": "Puede debilitar algunas estatinas, como la simvastatina.",
+          "child": "Hace que funcione menos un remedio para el colesterol."
+        },
+        "en": {
+          "adult": "It can weaken certain statins, such as simvastatin.",
+          "child": "It makes a cholesterol medicine work less."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/st-johns-wort"
+      ]
+    }
+  ],
+  "cautions": [
+    {
+      "condition": "pregnancy",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "Podría no ser segura durante el embarazo: podría aumentar el riesgo de defectos de nacimiento.",
+          "child": "Si alguien espera un bebé, esta planta no es para ella."
+        },
+        "en": {
+          "adult": "It may be unsafe during pregnancy: it may increase the risk of birth defects.",
+          "child": "If someone is expecting a baby, this plant is not for her."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/st-johns-wort"
+      ]
+    },
+    {
+      "condition": "breastfeeding",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "Los bebés amamantados por madres que la toman pueden tener cólicos, somnolencia y letargo.",
+          "child": "Si una mamá que da la teta la toma, el bebé puede tener cólicos y mucho sueño."
+        },
+        "en": {
+          "adult": "Breastfed infants of mothers who take it may have colic, drowsiness and lethargy.",
+          "child": "If a breastfeeding mom takes it, the baby can get colic and be very sleepy."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/st-johns-wort"
+      ]
+    },
+    {
+      "condition": "taking_any_medicine",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "Interactúa con muchísimos medicamentos: puede debilitar tratamientos vitales o causar efectos peligrosos.",
+          "child": "Esta planta se pelea con muchos remedios. Quien toma remedios tiene que preguntarle a su médico."
+        },
+        "en": {
+          "adult": "It interacts with a great many medicines: it can weaken life-saving treatments or cause dangerous effects.",
+          "child": "This plant fights with lots of medicines. Anyone taking medicine has to ask their doctor."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/st-johns-wort"
+      ]
+    }
+  ]
+}

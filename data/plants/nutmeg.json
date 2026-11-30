@@ -1,0 +1,178 @@
+{
+  "id": "nutmeg",
+  "name": {
+    "es": "Nuez moscada",
+    "en": "Nutmeg"
+  },
+  "scientific_name": "Myristica fragrans",
+  "kind": "spice",
+  "parts_used": [
+    "seed"
+  ],
+  "compounds": [
+    "myristicin",
+    "elemicin"
+  ],
+  "unlock_order": 14,
+  "effects": [
+    {
+      "id": "nutmeg-hallucinations",
+      "type": "adverse",
+      "preparation": [
+        "raw"
+      ],
+      "dose": "high",
+      "system": "nervous",
+      "variable": "hallucinations",
+      "direction": "up",
+      "magnitude": 3,
+      "onset": "hours",
+      "duration": "days",
+      "studied_as": "food",
+      "evidence": "established",
+      "texts": {
+        "es": {
+          "adult": "Aparecen alucinaciones, confusión, ansiedad y somnolencia. Es una intoxicación: los síntomas tardan horas en empezar y pueden durar de horas a días.",
+          "child": "¡Alerta! Tanta nuez moscada intoxica: el cuerpo se confunde y ve cosas que no están. Es peligroso."
+        },
+        "en": {
+          "adult": "Hallucinations, confusion, anxiety and drowsiness appear. This is poisoning: symptoms take hours to start and can last from hours to days.",
+          "child": "Alert! This much nutmeg is poisoning: the body gets confused and sees things that are not there. It is dangerous."
+        }
+      },
+      "sources": [
+        "https://medlineplus.gov/ency/article/002899.htm",
+        "https://vumc.org/poison-control/node/833"
+      ],
+      "notes": "Symptoms of myristica oil (nutmeg) poisoning. Onset and duration come from the poison center source."
+    },
+    {
+      "id": "nutmeg-rapid-heartbeat",
+      "type": "adverse",
+      "preparation": [
+        "raw"
+      ],
+      "dose": "high",
+      "system": "cardiovascular",
+      "variable": "heart_rate",
+      "direction": "up",
+      "magnitude": 2,
+      "onset": "hours",
+      "duration": "hours",
+      "studied_as": "food",
+      "evidence": "established",
+      "texts": {
+        "es": {
+          "adult": "El corazón late muy rápido y la piel se enrojece.",
+          "child": "El corazón late rapidísimo."
+        },
+        "en": {
+          "adult": "The heart beats very fast and the skin flushes.",
+          "child": "The heart beats really fast."
+        }
+      },
+      "sources": [
+        "https://medlineplus.gov/ency/article/002899.htm",
+        "https://vumc.org/poison-control/node/833"
+      ],
+      "notes": "Rapid heartbeat and flushing are listed among the symptoms of poisoning."
+    },
+    {
+      "id": "nutmeg-nausea",
+      "type": "adverse",
+      "preparation": [
+        "raw"
+      ],
+      "dose": "high",
+      "system": "digestive",
+      "variable": "nausea",
+      "direction": "up",
+      "magnitude": 2,
+      "onset": "hours",
+      "duration": "hours",
+      "studied_as": "food",
+      "evidence": "established",
+      "texts": {
+        "es": {
+          "adult": "Aparecen náuseas, dolor abdominal y boca seca.",
+          "child": "La panza duele y dan ganas de vomitar."
+        },
+        "en": {
+          "adult": "Nausea, abdominal pain and dry mouth appear.",
+          "child": "The tummy hurts and feels like throwing up."
+        }
+      },
+      "sources": [
+        "https://medlineplus.gov/ency/article/002899.htm",
+        "https://vumc.org/poison-control/node/833"
+      ],
+      "notes": "Listed among the symptoms of poisoning."
+    }
+  ],
+  "myths": [
+    {
+      "id": "nutmeg-kitchen-amounts",
+      "claim": {
+        "es": "La pizca de nuez moscada de la cocina droga",
+        "en": "The pinch of nutmeg used in cooking gets you high"
+      },
+      "preparation": [
+        "raw",
+        "infusion"
+      ],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra cambios. Los efectos psicoactivos se reportaron después de tragar cucharadas enteras, una cantidad muy desagradable de comer, y no con lo que lleva una receta.",
+          "child": "Con el poquito que lleva la comida mi scanner no ve nada. Los problemas aparecen solo con muchísima cantidad."
+        },
+        "en": {
+          "adult": "The scanner registers no change. Psychoactive effects were reported after swallowing whole spoonfuls, an amount very unpleasant to eat, not with what a recipe calls for.",
+          "child": "With the little bit that goes in food my scanner sees nothing. Trouble only comes with a huge amount."
+        }
+      },
+      "sources": [
+        "https://vumc.org/poison-control/node/833"
+      ],
+      "notes": "The source reports psychoactive effects at tablespoon amounts. It does not state a safe culinary amount; the game treats normal dose as culinary use."
+    }
+  ],
+  "interactions": [
+    {
+      "with": "serotonergic-drug",
+      "outcome": "adds_risk",
+      "texts": {
+        "es": {
+          "adult": "La miristicina puede interactuar con medicamentos que actúan sobre la serotonina.",
+          "child": "Con algunos remedios, mucha nuez moscada es todavía más peligrosa."
+        },
+        "en": {
+          "adult": "Myristicin can interact with medicines that act on serotonin.",
+          "child": "With some medicines, a lot of nutmeg is even more dangerous."
+        }
+      },
+      "sources": [
+        "https://vumc.org/poison-control/node/833"
+      ]
+    }
+  ],
+  "cautions": [
+    {
+      "condition": "recreational_use",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "Usarla para drogarse es una intoxicación: puede causar convulsiones y, muy rara vez, la muerte.",
+          "child": "La nuez moscada es para cocinar. Comer mucha a propósito es peligroso."
+        },
+        "en": {
+          "adult": "Using it to get high is poisoning: it can cause seizures and, very rarely, death.",
+          "child": "Nutmeg is for cooking. Eating a lot on purpose is dangerous."
+        }
+      },
+      "sources": [
+        "https://medlineplus.gov/ency/article/002899.htm"
+      ]
+    }
+  ]
+}
