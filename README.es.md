@@ -56,8 +56,8 @@ Todo el repositorio se escribe en inglés: código, comentarios, claves de los J
 
 | Parte | Licencia | Archivo |
 | --- | --- | --- |
-| Código (`src/`) | MIT | [LICENSE](LICENSE) |
+| Código (`src/`, salvo `src/art/`) | MIT | [LICENSE](LICENSE) |
 | Datos de plantas (`data/`) | CC BY-SA 4.0 | [LICENSE-DATA](LICENSE-DATA) |
-| Arte y el personaje Broti (`public/art/`) | CC BY-NC-SA 4.0 | [LICENSE-ART](LICENSE-ART) |
+| Arte y el personaje Broti (`public/art/`, `src/art/`) | CC BY-NC-SA 4.0 | [LICENSE-ART](LICENSE-ART) |
 
 El nombre y el logo no están cubiertos por estas licencias.

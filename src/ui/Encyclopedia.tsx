@@ -1,6 +1,7 @@
 import { progress, unlockedPlants, type GameState } from "../engine/game";
 import type { Language, Mode, Plant } from "../engine/types";
 import { t } from "../locales";
+import { roman } from "./roman";
 
 interface Props {
   plants: Plant[];
@@ -9,53 +10,61 @@ interface Props {
   mode: Mode;
 }
 
+/** The index of plates: one entry per plant, filled in as findings arrive. */
 export function Encyclopedia({ plants, game, language, mode }: Props) {
   const open = new Set(unlockedPlants(plants, game).map((plant) => plant.id));
 
   return (
-    <section>
-      <h2>{t(language, "encyclopedia_heading")}</h2>
+    <section className="encyclopedia" aria-labelledby="encyclopedia-heading">
+      <h2 id="encyclopedia-heading">{t(language, "encyclopedia_heading")}</h2>
       <ol>
-        {plants.map((plant) => {
-          if (!open.has(plant.id)) return <li key={plant.id}>{t(language, "locked_plant")}</li>;
+        {plants.map((plant, index) => {
+          const numeral = roman(index + 1);
+          if (!open.has(plant.id)) {
+            return (
+              <li key={plant.id} className="is-locked">
+                <span className="numeral">{numeral}</span>
+                <span>{t(language, "locked_plant")}</span>
+              </li>
+            );
+          }
 
           const { found, total } = progress(plant, game);
           const known = new Set(game.discovered[plant.id] ?? []);
           return (
             <li key={plant.id}>
-              <strong>{plant.name[language]}</strong> (<em>{plant.scientific_name}</em>): {found}/
-              {total} {t(language, "discovered")}
-              <ul>
-                {plant.effects
-                  .filter((effect) => known.has(effect.id))
-                  .map((effect) => (
-                    <li key={effect.id}>
-                      {effect.texts[language][mode]}{" "}
-                      <small>
-                        ({t(language, `evidence.${effect.evidence}`)}.{" "}
+              <span className="numeral">{numeral}</span>
+              <div>
+                <h3>
+                  {plant.name[language]} <em>{plant.scientific_name}</em>
+                  <span className="tally">
+                    {found}/{total} {t(language, "discovered")}
+                  </span>
+                </h3>
+                <ul>
+                  {plant.effects
+                    .filter((effect) => known.has(effect.id))
+                    .map((effect) => (
+                      <li key={effect.id}>
+                        {effect.texts[language][mode]}{" "}
                         <a href={effect.sources[0]} target="_blank" rel="noreferrer">
-                          ↗
+                          {t(language, `evidence.${effect.evidence}`)}
                         </a>
-                        )
-                      </small>
-                    </li>
-                  ))}
-                {plant.myths
-                  .filter((myth) => known.has(myth.id))
-                  .map((myth) => (
-                    <li key={myth.id}>
-                      {t(language, "myth_label")}: «{myth.claim[language]}».{" "}
-                      {myth.texts[language][mode]}{" "}
-                      <small>
-                        (
+                      </li>
+                    ))}
+                  {plant.myths
+                    .filter((myth) => known.has(myth.id))
+                    .map((myth) => (
+                      <li key={myth.id}>
+                        {t(language, "myth_label")}: «{myth.claim[language]}».{" "}
+                        {myth.texts[language][mode]}{" "}
                         <a href={myth.sources[0]} target="_blank" rel="noreferrer">
-                          ↗
+                          {t(language, `evidence.${myth.evidence}`)}
                         </a>
-                        )
-                      </small>
-                    </li>
-                  ))}
-              </ul>
+                      </li>
+                    ))}
+                </ul>
+              </div>
             </li>
           );
         })}

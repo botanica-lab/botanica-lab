@@ -1,0 +1,743 @@
+/* BOTanica: a worn herbarium sheet. Brown paper, black line, handwritten
+   labels, and one living colour, kept for Broti's sprout. */
+
+:root {
+  --paper: #e6d6b8;
+  --paper-shade: #d6c19b;
+  --ink: #15100b;
+  --umber: #4a3320;
+  --sepia: #7a5632;
+  --brass: #b08431;
+  --sprout: #5b6d2c;
+
+  /* Caslon for anything read at length; Italianno, a stretched pen script,
+     for names and labels, like the handwriting on an old plate. */
+  --text: "Libre Caslon Text", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --display: var(--text);
+  --script: "Italianno", "Snell Roundhand", "Apple Chancery", cursive;
+
+  --step--1: 0.8125rem;
+  --step-0: 1rem;
+  --step-1: 1.25rem;
+  --step-2: 1.75rem;
+  --step-3: 2.5rem;
+
+  --line: 1.5px solid var(--ink);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  /* Worn paper: fine grain, a light patch, and edges browned by age. */
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 .32 0 0 0 0 .2 0 0 0 0 .09 0 0 0 .5 -.2'/%3E%3C/filter%3E%3Crect width='260' height='260' filter='url(%23g)'/%3E%3C/svg%3E"),
+    radial-gradient(ellipse at 22% 8%, rgb(255 244 214 / 0.5), transparent 55%),
+    radial-gradient(ellipse at 96% 4%, rgb(110 70 30 / 0.22), transparent 38%),
+    radial-gradient(ellipse at 3% 97%, rgb(110 70 30 / 0.24), transparent 40%),
+    radial-gradient(ellipse at 88% 94%, rgb(96 62 28 / 0.26), transparent 48%),
+    var(--paper);
+  color: var(--ink);
+  font-family: var(--text);
+  font-size: var(--step-0);
+  line-height: 1.55;
+}
+
+h1,
+h2,
+h3,
+p,
+ol,
+ul,
+figure,
+fieldset {
+  margin: 0;
+  padding: 0;
+}
+
+ol,
+ul {
+  list-style: none;
+}
+
+fieldset {
+  border: 0;
+  min-inline-size: 0;
+}
+
+button,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--sepia);
+  outline-offset: 2px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.sheet {
+  max-width: 76rem;
+  margin: 0 auto;
+  padding: 1.5rem clamp(1rem, 4vw, 3rem) 3rem;
+}
+
+/* ---------- masthead */
+
+.masthead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 2rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 4px double var(--ink);
+}
+
+.masthead h1 {
+  font-family: var(--display);
+  font-size: clamp(1.6rem, 4vw, 2.4rem);
+  font-weight: 400;
+  line-height: 1.15;
+}
+
+.settings {
+  display: flex;
+  gap: 1.25rem;
+  font-size: var(--step--1);
+  font-style: italic;
+}
+
+.settings label {
+  display: flex;
+  align-items: baseline;
+  gap: 0.4rem;
+}
+
+select {
+  font-style: normal;
+  background: transparent;
+  border: 0;
+  border-bottom: var(--line);
+  padding: 0.1rem 0.2rem;
+  cursor: pointer;
+}
+
+/* ---------- the bench: specimen, test body, notebook */
+
+.bench {
+  display: grid;
+  grid-template-columns: minmax(17rem, 1.25fr) minmax(16rem, 1fr) minmax(17rem, 1.1fr);
+  gap: clamp(1.25rem, 3vw, 2.5rem);
+  align-items: start;
+  padding: 2rem 0 2.5rem;
+}
+
+/* plate tabs are numbered because plants unlock in sequence */
+.plate-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.plate-tabs button {
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  padding: 0 0.5rem;
+  background: transparent;
+  border: var(--line);
+  font-family: var(--display);
+  cursor: pointer;
+}
+
+.plate-tabs button[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.plate-tabs button:disabled {
+  border-style: dashed;
+  color: var(--sepia);
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.plate {
+  border: var(--line);
+  outline: 1px solid var(--ink);
+  outline-offset: 4px;
+  margin: 5px;
+  padding: 1.25rem 1rem 1rem;
+  text-align: center;
+}
+
+.vignette {
+  font-family: var(--script);
+  display: grid;
+  place-items: center;
+  aspect-ratio: 4 / 5;
+  max-height: 15rem;
+  margin: 0 auto 1rem;
+  border: 1px dashed var(--sepia);
+  border-radius: 50%;
+  color: var(--sepia);
+  font-size: 1.6rem;
+  line-height: 1.1;
+  padding: 1rem;
+}
+
+/* White in the illustration disappears into the paper, so the drawing
+   reads as printed on the sheet. */
+.specimen-art {
+  display: block;
+  width: 100%;
+  margin: 0 0 0.75rem;
+  padding: 0;
+  background: none;
+  border: 0;
+  cursor: zoom-in;
+}
+
+.specimen-art img,
+.plate-viewer img {
+  display: block;
+  width: 100%;
+  height: auto;
+  mix-blend-mode: multiply;
+}
+
+.plate-viewer {
+  width: min(92vw, 46rem);
+  max-height: 94vh;
+  padding: 1rem;
+  border: var(--line);
+  background: var(--paper);
+  color: var(--ink);
+  overflow: auto;
+}
+
+.plate-viewer::backdrop {
+  background: rgb(21 16 11 / 0.72);
+}
+
+.plate-viewer form {
+  text-align: center;
+  margin-top: 0.75rem;
+}
+
+.plate-viewer button {
+  min-height: 2.75rem;
+  padding: 0.3rem 1.5rem;
+  background: var(--ink);
+  color: var(--paper);
+  border: var(--line);
+  cursor: pointer;
+}
+
+.plate figcaption {
+  display: grid;
+  gap: 0.1rem;
+}
+
+.plate-number {
+  font-family: var(--display);
+  font-size: var(--step--1);
+  color: var(--umber);
+}
+
+.plate strong {
+  font-family: var(--script);
+  font-weight: 400;
+  font-size: 3.25rem;
+  line-height: 1;
+}
+
+.plate em {
+  color: var(--umber);
+}
+
+.tally {
+  font-size: var(--step--1);
+  font-style: italic;
+  color: var(--umber);
+}
+
+.controls {
+  display: grid;
+  gap: 0.9rem;
+  margin-top: 1.25rem;
+}
+
+.controls legend {
+  font-family: var(--script);
+  font-size: 1.6rem;
+  line-height: 1.1;
+  color: var(--umber);
+  margin-bottom: 0.3rem;
+  padding: 0;
+}
+
+.controls fieldset {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.controls fieldset legend {
+  flex-basis: 100%;
+}
+
+.controls fieldset button {
+  min-height: 2.75rem;
+  padding: 0.2rem 0.9rem;
+  background: transparent;
+  border: var(--line);
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.controls fieldset button[aria-pressed="true"] {
+  background: var(--umber);
+  border-color: var(--umber);
+  color: var(--paper);
+}
+
+.administer {
+  min-height: 3.25rem;
+  padding: 0.5rem 1rem;
+  background: var(--ink);
+  color: var(--paper);
+  border: var(--line);
+  font-size: var(--step-0);
+  cursor: pointer;
+}
+
+.administer:hover {
+  background: var(--umber);
+}
+
+/* ---------- test body */
+
+.body-plate {
+  text-align: center;
+}
+
+.body-plate figcaption {
+  display: grid;
+  font-size: var(--step--1);
+  font-style: italic;
+  color: var(--umber);
+  max-width: 22rem;
+  margin: 0.25rem auto 0;
+}
+
+.body-plate figcaption strong {
+  font-family: var(--script);
+  font-style: normal;
+  font-weight: 400;
+  font-size: 2.4rem;
+  line-height: 1.1;
+  color: var(--ink);
+}
+
+.test-body {
+  width: 100%;
+  max-width: 24rem;
+  height: auto;
+}
+
+.test-body .figure > * {
+  fill: var(--paper-shade);
+  stroke: var(--ink);
+  stroke-width: 1.6;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.test-body .figure > path:not([class]) {
+  fill: none;
+  stroke-width: 9;
+  stroke: var(--paper-shade);
+  paint-order: stroke;
+  filter: drop-shadow(0 0 0.8px var(--ink)) drop-shadow(0 0 0.8px var(--ink));
+}
+
+.test-body .figure > path[d$="Z"]:not([class]) {
+  fill: var(--paper-shade);
+  stroke: var(--ink);
+  stroke-width: 1.6;
+  filter: none;
+}
+
+.test-body .joint {
+  fill: var(--paper);
+}
+
+.test-body .ground,
+.broti .ground {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 1;
+  stroke-dasharray: 2 4;
+}
+
+.test-body .hatch-line {
+  stroke: var(--sepia);
+  stroke-width: 1.4;
+}
+
+.test-body .skin-patch:not(.is-active) {
+  display: none;
+}
+
+.test-body .zone.is-active {
+  fill: url(#hatch);
+  stroke-width: 2.4;
+}
+
+.test-body .zone.is-adverse {
+  fill: url(#cross-hatch);
+}
+
+.test-body .callout path {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 0.9;
+}
+
+.test-body .callout circle {
+  fill: var(--ink);
+}
+
+.test-body .callout text {
+  font-family: var(--script);
+  font-size: 23px;
+  fill: var(--ink);
+}
+
+.test-body .callout .callout-delta {
+  font-family: var(--text);
+  font-size: 12px;
+  fill: var(--umber);
+}
+
+.test-body.is-shut-down .figure {
+  opacity: 0.45;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .test-body .zone {
+    transition: stroke-width 300ms ease-out;
+  }
+
+  .test-body .callout {
+    animation: ink-in 450ms ease-out both;
+  }
+
+  @keyframes ink-in {
+    from {
+      opacity: 0;
+    }
+  }
+}
+
+/* ---------- Broti and the notebook */
+
+/* Broti stands on top of its note, so the note keeps the full column width. */
+.notebook {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.broti {
+  width: 7.5rem;
+  height: auto;
+  margin-left: 1.25rem;
+}
+
+.broti * {
+  stroke: var(--ink);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+}
+
+.broti .brass {
+  fill: var(--brass);
+}
+
+.broti .glass {
+  fill: rgb(255 255 255 / 0.22);
+}
+
+.broti .glint {
+  stroke-width: 1;
+  stroke: var(--paper);
+}
+
+.broti .eye {
+  fill: var(--paper);
+}
+
+.broti .pupil,
+.broti .rivet {
+  fill: var(--ink);
+  stroke: none;
+}
+
+.broti .limb {
+  stroke-width: 3;
+}
+
+.broti .sprout path {
+  stroke: var(--sprout);
+  stroke-width: 1.8;
+}
+
+.broti .sprout .leaf {
+  fill: var(--sprout);
+  stroke: var(--ink);
+  stroke-width: 1;
+}
+
+.broti .bloom circle {
+  fill: var(--paper);
+  stroke: var(--ink);
+  stroke-width: 1;
+}
+
+.broti .bloom .bloom-heart {
+  fill: var(--brass);
+}
+
+.scanner {
+  position: relative;
+  border: var(--line);
+  padding: 0.9rem 1rem 1rem;
+  background: rgb(255 255 255 / 0.18);
+}
+
+/* the note is Broti speaking: a tail points back at the robot */
+.scanner::before {
+  content: "";
+  position: absolute;
+  left: 4.25rem;
+  top: -9px;
+  width: 16px;
+  height: 16px;
+  background: #e9dcc2;
+  border-left: var(--line);
+  border-top: var(--line);
+  transform: rotate(45deg);
+}
+
+.scanner h2 {
+  font-family: var(--script);
+  font-weight: 400;
+  font-size: 2.4rem;
+  line-height: 1;
+  margin-bottom: 0.5rem;
+}
+
+.scanner .hint {
+  margin-top: 0.5rem;
+  font-style: italic;
+  color: var(--umber);
+}
+
+.notes {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.notes li {
+  padding-left: 0.8rem;
+  border-left: 3px solid var(--sepia);
+}
+
+.notes li.is-adverse {
+  border-left: 3px double var(--ink);
+}
+
+.notes li.is-myth {
+  border-left: 3px dotted var(--ink);
+}
+
+.stamp {
+  display: inline-block;
+  font-style: italic;
+  font-size: var(--step--1);
+  line-height: 1.2;
+  padding: 0 0.4rem;
+  border: 1px solid var(--ink);
+  transform: rotate(-2deg);
+  margin-bottom: 0.2rem;
+}
+
+.claim {
+  font-style: italic;
+}
+
+.provenance {
+  font-size: var(--step--1);
+  color: var(--umber);
+}
+
+.alert {
+  margin-top: 0.9rem;
+  padding: 0.5rem 0.7rem;
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.unlock {
+  margin-top: 0.9rem;
+  padding-top: 0.6rem;
+  border-top: 1px solid var(--ink);
+}
+
+.unlock strong {
+  font-family: var(--script);
+  font-weight: 400;
+  font-size: 2rem;
+  line-height: 1;
+}
+
+/* ---------- encyclopedia: the index of plates */
+
+.encyclopedia {
+  border-top: 4px double var(--ink);
+  padding-top: 1.5rem;
+}
+
+.encyclopedia h2 {
+  font-family: var(--script);
+  font-weight: 400;
+  font-size: 3.25rem;
+  line-height: 1;
+  margin-bottom: 0.75rem;
+}
+
+.encyclopedia > ol {
+  columns: 2 24rem;
+  column-gap: 3rem;
+}
+
+.encyclopedia > ol > li {
+  display: grid;
+  grid-template-columns: 2.75rem 1fr;
+  gap: 0.5rem;
+  break-inside: avoid;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--sepia);
+}
+
+.encyclopedia .numeral {
+  font-family: var(--display);
+  font-size: var(--step-1);
+  color: var(--umber);
+}
+
+.encyclopedia .is-locked {
+  color: var(--sepia);
+  font-family: var(--script);
+  font-size: 1.7rem;
+  line-height: 1.2;
+}
+
+.encyclopedia h3 {
+  font-family: var(--script);
+  font-weight: 400;
+  font-size: 2.2rem;
+  line-height: 1.05;
+}
+
+.encyclopedia h3 em {
+  font-family: var(--text);
+  font-size: var(--step-0);
+  color: var(--umber);
+}
+
+.encyclopedia h3 .tally {
+  font-family: var(--text);
+}
+
+.encyclopedia h3 .tally {
+  display: block;
+}
+
+.encyclopedia li ul {
+  margin-top: 0.4rem;
+  display: grid;
+  gap: 0.4rem;
+  font-size: var(--step--1);
+  line-height: 1.5;
+  max-width: 60ch;
+}
+
+.encyclopedia a {
+  color: var(--umber);
+  font-style: italic;
+  white-space: nowrap;
+}
+
+/* ---------- colophon */
+
+.colophon {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem 2rem;
+  margin-top: 2rem;
+  font-style: italic;
+  color: var(--umber);
+}
+
+.quiet {
+  min-height: 2.75rem;
+  background: none;
+  border: 0;
+  border-bottom: 1px solid currentcolor;
+  padding: 0 0.1rem;
+  font-style: italic;
+  cursor: pointer;
+}
+
+/* ---------- narrow screens: one column, test body first after the plate */
+
+@media (max-width: 62rem) {
+  .bench {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .notebook {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 40rem) {
+  .bench {
+    grid-template-columns: 1fr;
+  }
+
+  .vignette {
+    max-height: 9rem;
+  }
+}

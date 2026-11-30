@@ -56,8 +56,8 @@ Everything in this repository is written in English: code, comments, JSON keys, 
 
 | Part | License | File |
 | --- | --- | --- |
-| Code (`src/`) | MIT | [LICENSE](LICENSE) |
+| Code (`src/`, except `src/art/`) | MIT | [LICENSE](LICENSE) |
 | Plant data (`data/`) | CC BY-SA 4.0 | [LICENSE-DATA](LICENSE-DATA) |
-| Art and the Broti character (`public/art/`) | CC BY-NC-SA 4.0 | [LICENSE-ART](LICENSE-ART) |
+| Art and the Broti character (`public/art/`, `src/art/`) | CC BY-NC-SA 4.0 | [LICENSE-ART](LICENSE-ART) |
 
 The name and logo are not covered by these licenses.

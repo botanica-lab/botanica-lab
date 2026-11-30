@@ -57,5 +57,12 @@
   "system.hepatic_renal": "Hígado y riñones",
   "system.reproductive": "Reproductor",
   "system.metabolic": "Metabolismo",
-  "system.immune": "Inmune"
+  "system.immune": "Inmune",
+  "plate_abbr": "Lám.",
+  "figure_pending": "Ilustración pendiente",
+  "test_body": "Cuerpo de prueba",
+  "test_body_caption": "Reacciona como un cuerpo humano, pero no es una persona.",
+  "specimens_heading": "Especímenes",
+  "enlarge_plate": "Ampliar la lámina",
+  "close": "Cerrar"
 }
