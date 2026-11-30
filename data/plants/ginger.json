@@ -6,14 +6,21 @@
   },
   "scientific_name": "Zingiber officinale",
   "kind": "spice",
-  "parts_used": ["rhizome"],
-  "compounds": ["gingerols"],
+  "parts_used": [
+    "rhizome"
+  ],
+  "compounds": [
+    "gingerols"
+  ],
   "unlock_order": 2,
   "effects": [
     {
       "id": "ginger-nausea",
       "type": "benefit",
-      "preparation": ["raw", "infusion"],
+      "preparation": [
+        "raw",
+        "infusion"
+      ],
       "dose": "normal",
       "system": "digestive",
       "variable": "nausea",
@@ -21,6 +28,7 @@
       "magnitude": 2,
       "onset": "minutes",
       "duration": "hours",
+      "studied_as": "supplement",
       "evidence": "limited",
       "texts": {
         "es": {
@@ -32,13 +40,18 @@
           "child": "The upset tummy settles down a bit!"
         }
       },
-      "sources": ["https://www.nccih.nih.gov/health/ginger"],
+      "sources": [
+        "https://www.nccih.nih.gov/health/ginger"
+      ],
       "notes": "Most studies tested ginger supplements rather than food or tea. Onset and duration are game values, not taken from the source."
     },
     {
       "id": "ginger-menstrual-cramps",
       "type": "benefit",
-      "preparation": ["raw", "infusion"],
+      "preparation": [
+        "raw",
+        "infusion"
+      ],
       "dose": "normal",
       "system": "reproductive",
       "variable": "cramps",
@@ -46,6 +59,7 @@
       "magnitude": 1,
       "onset": "hours",
       "duration": "hours",
+      "studied_as": "supplement",
       "evidence": "limited",
       "texts": {
         "es": {
@@ -57,13 +71,18 @@
           "child": "Period tummy aches ease off a little."
         }
       },
-      "sources": ["https://www.nccih.nih.gov/health/ginger"],
+      "sources": [
+        "https://www.nccih.nih.gov/health/ginger"
+      ],
       "notes": "Studied with dietary supplements. Onset and duration are game values."
     },
     {
       "id": "ginger-knee-pain",
       "type": "benefit",
-      "preparation": ["raw", "infusion"],
+      "preparation": [
+        "raw",
+        "infusion"
+      ],
       "dose": "normal",
       "system": "joints",
       "variable": "pain",
@@ -71,6 +90,7 @@
       "magnitude": 1,
       "onset": "weeks",
       "duration": "days",
+      "studied_as": "supplement",
       "evidence": "limited",
       "texts": {
         "es": {
@@ -82,13 +102,18 @@
           "child": "Sore knees feel a tiny bit better, though scientists are not sure yet."
         }
       },
-      "sources": ["https://www.nccih.nih.gov/health/ginger"],
+      "sources": [
+        "https://www.nccih.nih.gov/health/ginger"
+      ],
       "notes": "Studied with dietary supplements. Onset and duration are game values."
     },
     {
       "id": "ginger-heartburn",
       "type": "adverse",
-      "preparation": ["raw", "infusion"],
+      "preparation": [
+        "raw",
+        "infusion"
+      ],
       "dose": "high",
       "system": "digestive",
       "variable": "heartburn",
@@ -96,6 +121,7 @@
       "magnitude": 1,
       "onset": "minutes",
       "duration": "hours",
+      "studied_as": "supplement",
       "evidence": "limited",
       "texts": {
         "es": {
@@ -107,13 +133,17 @@
           "child": "Oops! Too much ginger makes the tummy burn."
         }
       },
-      "sources": ["https://www.nccih.nih.gov/health/ginger"],
+      "sources": [
+        "https://www.nccih.nih.gov/health/ginger"
+      ],
       "notes": "The source lists these as side effects of oral ginger without tying them to dose. The high-dose trigger is a game rule."
     },
     {
       "id": "ginger-mouth-irritation",
       "type": "adverse",
-      "preparation": ["raw"],
+      "preparation": [
+        "raw"
+      ],
       "dose": "high",
       "system": "digestive",
       "variable": "mouth_irritation",
@@ -121,6 +151,7 @@
       "magnitude": 1,
       "onset": "minutes",
       "duration": "minutes",
+      "studied_as": "supplement",
       "evidence": "limited",
       "texts": {
         "es": {
@@ -132,7 +163,9 @@
           "child": "Spicy! The mouth and throat sting for a while."
         }
       },
-      "sources": ["https://www.nccih.nih.gov/health/ginger"],
+      "sources": [
+        "https://www.nccih.nih.gov/health/ginger"
+      ],
       "notes": "Listed as a side effect of oral ginger. The high-dose trigger is a game rule."
     }
   ],
@@ -143,7 +176,10 @@
         "es": "El jengibre sirve para el mareo por movimiento",
         "en": "Ginger helps with motion sickness"
       },
-      "preparation": ["raw", "infusion"],
+      "preparation": [
+        "raw",
+        "infusion"
+      ],
       "evidence": "not_demonstrated",
       "texts": {
         "es": {
@@ -155,7 +191,9 @@
           "child": "My scanner sees nothing new. Lots of people think ginger helps when you feel carsick, but studies have not shown it."
         }
       },
-      "sources": ["https://www.nccih.nih.gov/health/ginger"]
+      "sources": [
+        "https://www.nccih.nih.gov/health/ginger"
+      ]
     },
     {
       "id": "ginger-topical-knee",
@@ -163,7 +201,9 @@
         "es": "El jengibre aplicado sobre la piel alivia el dolor de rodilla",
         "en": "Ginger applied to the skin relieves knee pain"
       },
-      "preparation": ["topical"],
+      "preparation": [
+        "topical"
+      ],
       "evidence": "not_demonstrated",
       "texts": {
         "es": {
@@ -175,7 +215,9 @@
           "child": "I put it on the knee and my scanner sees no change. It does not work from the outside."
         }
       },
-      "sources": ["https://www.nccih.nih.gov/health/ginger"]
+      "sources": [
+        "https://www.nccih.nih.gov/health/ginger"
+      ]
     }
   ],
   "interactions": [],
@@ -193,7 +235,9 @@
           "child": "If someone is expecting a baby, they should ask their doctor first."
         }
       },
-      "sources": ["https://www.nccih.nih.gov/health/ginger"]
+      "sources": [
+        "https://www.nccih.nih.gov/health/ginger"
+      ]
     },
     {
       "condition": "breastfeeding",
@@ -208,7 +252,9 @@
           "child": "Nobody knows yet if it is safe for a mom who is breastfeeding."
         }
       },
-      "sources": ["https://www.nccih.nih.gov/health/ginger"]
+      "sources": [
+        "https://www.nccih.nih.gov/health/ginger"
+      ]
     }
   ]
 }

@@ -1,0 +1,318 @@
+{
+  "id": "garlic",
+  "name": {
+    "es": "Ajo",
+    "en": "Garlic"
+  },
+  "scientific_name": "Allium sativum",
+  "kind": "vegetable",
+  "parts_used": [
+    "bulb"
+  ],
+  "unlock_order": 4,
+  "effects": [
+    {
+      "id": "garlic-cholesterol",
+      "type": "benefit",
+      "preparation": [
+        "raw"
+      ],
+      "dose": "normal",
+      "system": "cardiovascular",
+      "variable": "cholesterol",
+      "direction": "down",
+      "magnitude": 1,
+      "onset": "weeks",
+      "duration": "weeks",
+      "studied_as": "supplement",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "El colesterol total y el LDL bajan un poco.",
+          "child": "La grasa que viaja por la sangre baja un poquito."
+        },
+        "en": {
+          "adult": "Total and LDL cholesterol drop slightly.",
+          "child": "The fat travelling in the blood goes down a tiny bit."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/garlic"
+      ],
+      "notes": "Studied mostly with garlic supplements. Onset, duration and the dose trigger are game values, not taken from the source."
+    },
+    {
+      "id": "garlic-blood-pressure",
+      "type": "benefit",
+      "preparation": [
+        "raw"
+      ],
+      "dose": "normal",
+      "system": "cardiovascular",
+      "variable": "blood_pressure",
+      "direction": "down",
+      "magnitude": 1,
+      "onset": "weeks",
+      "duration": "weeks",
+      "studied_as": "supplement",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "La presión arterial baja levemente.",
+          "child": "La presión de la sangre baja un poquito."
+        },
+        "en": {
+          "adult": "Blood pressure drops slightly.",
+          "child": "Blood pressure goes down a tiny bit."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/garlic"
+      ],
+      "notes": "The source calls the evidence limited. Studied mostly with garlic supplements. Onset, duration and the dose trigger are game values, not taken from the source."
+    },
+    {
+      "id": "garlic-blood-sugar",
+      "type": "benefit",
+      "preparation": [
+        "raw"
+      ],
+      "dose": "normal",
+      "system": "metabolic",
+      "variable": "blood_sugar",
+      "direction": "down",
+      "magnitude": 1,
+      "onset": "weeks",
+      "duration": "weeks",
+      "studied_as": "supplement",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "El azúcar en sangre baja un poco.",
+          "child": "El azúcar de la sangre baja un poquito."
+        },
+        "en": {
+          "adult": "Blood sugar drops slightly.",
+          "child": "The sugar in the blood goes down a tiny bit."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/garlic"
+      ],
+      "notes": "Studied mostly with garlic supplements. Onset, duration and the dose trigger are game values, not taken from the source."
+    },
+    {
+      "id": "garlic-odor",
+      "type": "adverse",
+      "preparation": [
+        "raw"
+      ],
+      "dose": "normal",
+      "system": "digestive",
+      "variable": "breath_and_body_odor",
+      "direction": "up",
+      "magnitude": 2,
+      "onset": "minutes",
+      "duration": "hours",
+      "studied_as": "not_specified",
+      "evidence": "established",
+      "texts": {
+        "es": {
+          "adult": "Aparece olor en el aliento y en el cuerpo.",
+          "child": "¡Puaj! El aliento y el cuerpo huelen a ajo."
+        },
+        "en": {
+          "adult": "Breath and body odor appear.",
+          "child": "Yuck! Breath and body smell of garlic."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/garlic"
+      ],
+      "notes": "Listed as a side effect of oral garlic. Onset, duration and the dose trigger are game values, not taken from the source."
+    },
+    {
+      "id": "garlic-abdominal-pain",
+      "type": "adverse",
+      "preparation": [
+        "raw"
+      ],
+      "dose": "high",
+      "system": "digestive",
+      "variable": "abdominal_pain",
+      "direction": "up",
+      "magnitude": 1,
+      "onset": "minutes",
+      "duration": "hours",
+      "studied_as": "not_specified",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Aparecen dolor abdominal, gases y náuseas.",
+          "child": "Duele la panza y aparecen gases."
+        },
+        "en": {
+          "adult": "Abdominal pain, flatulence and nausea appear.",
+          "child": "The tummy hurts and gets gassy."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/garlic"
+      ],
+      "notes": "Listed as side effects of oral garlic without tying them to dose. Onset, duration and the dose trigger are game values, not taken from the source."
+    },
+    {
+      "id": "garlic-skin-burn",
+      "type": "adverse",
+      "preparation": [
+        "topical"
+      ],
+      "dose": "normal",
+      "system": "skin",
+      "variable": "burn",
+      "direction": "up",
+      "magnitude": 3,
+      "onset": "minutes",
+      "duration": "days",
+      "studied_as": "topical_product",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "El ajo crudo fresco sobre la piel causa irritación grave y quemaduras químicas.",
+          "child": "¡Cuidado! El ajo crudo sobre la piel la quema."
+        },
+        "en": {
+          "adult": "Fresh raw garlic on the skin causes severe irritation and chemical burns.",
+          "child": "Careful! Raw garlic on the skin burns it."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/garlic"
+      ],
+      "notes": "The source says fresh raw garlic may not be safe topically. Onset, duration and the dose trigger are game values, not taken from the source."
+    }
+  ],
+  "myths": [
+    {
+      "id": "garlic-colds",
+      "claim": {
+        "es": "El ajo previene los resfríos",
+        "en": "Garlic prevents colds"
+      },
+      "preparation": [
+        "raw"
+      ],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra cambios. Hay muy poca investigación: solo dos estudios chicos y con limitaciones sugieren un posible beneficio.",
+          "child": "Mi scanner no ve cambios. Casi no hay estudios, y los que hay son muy chiquitos."
+        },
+        "en": {
+          "adult": "The scanner registers no change. There is very little research: only two small, limited studies suggest a possible benefit.",
+          "child": "My scanner sees no change. There are hardly any studies, and the ones that exist are tiny."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/garlic"
+      ],
+      "notes": "The source reports very little research rather than a clear negative result."
+    },
+    {
+      "id": "garlic-stomach-cancer",
+      "claim": {
+        "es": "Comer ajo previene el cáncer de estómago",
+        "en": "Eating garlic prevents stomach cancer"
+      },
+      "preparation": [
+        "raw"
+      ],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra cambios. Comer ajo no parece reducir el riesgo de cáncer de estómago.",
+          "child": "Mi scanner no ve cambios. Comer ajo no evita esa enfermedad."
+        },
+        "en": {
+          "adult": "The scanner registers no change. Eating garlic does not seem to reduce the risk of stomach cancer.",
+          "child": "My scanner sees no change. Eating garlic does not stop that illness."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/garlic"
+      ]
+    }
+  ],
+  "interactions": [
+    {
+      "with": "anticoagulant",
+      "outcome": "adds_risk",
+      "texts": {
+        "es": {
+          "adult": "Los suplementos de ajo pueden aumentar el riesgo de sangrado.",
+          "child": "Junto a un remedio para la sangre, el cuerpo puede sangrar más fácil."
+        },
+        "en": {
+          "adult": "Garlic supplements may increase the risk of bleeding.",
+          "child": "Together with a blood medicine, the body can bleed more easily."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/garlic"
+      ]
+    }
+  ],
+  "cautions": [
+    {
+      "condition": "surgery",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "Los suplementos pueden aumentar el riesgo de sangrado; hay que avisar al equipo médico antes de una cirugía.",
+          "child": "Antes de una operación, hay que contarle al médico."
+        },
+        "en": {
+          "adult": "Supplements may increase bleeding risk; health care providers should be told before surgery.",
+          "child": "Before an operation, the doctor has to be told."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/garlic"
+      ]
+    },
+    {
+      "condition": "pregnancy",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "En cantidades mayores a las de los alimentos podría no ser seguro.",
+          "child": "En la comida está bien. En cantidades grandes, puede no ser seguro."
+        },
+        "en": {
+          "adult": "Amounts greater than those found in food may not be safe.",
+          "child": "In food it is fine. In large amounts, it may not be safe."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/garlic"
+      ]
+    },
+    {
+      "condition": "breastfeeding",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "En cantidades mayores a las de los alimentos podría no ser seguro.",
+          "child": "En la comida está bien. En cantidades grandes, puede no ser seguro."
+        },
+        "en": {
+          "adult": "Amounts greater than those found in food may not be safe.",
+          "child": "In food it is fine. In large amounts, it may not be safe."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/garlic"
+      ]
+    }
+  ]
+}

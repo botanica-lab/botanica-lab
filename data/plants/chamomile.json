@@ -1,0 +1,207 @@
+{
+  "id": "chamomile",
+  "name": {
+    "es": "Manzanilla",
+    "en": "Chamomile"
+  },
+  "scientific_name": "Matricaria chamomilla",
+  "kind": "herb",
+  "parts_used": [
+    "flower"
+  ],
+  "unlock_order": 3,
+  "effects": [
+    {
+      "id": "chamomile-anxiety",
+      "type": "benefit",
+      "preparation": [
+        "infusion"
+      ],
+      "dose": "normal",
+      "system": "nervous",
+      "variable": "anxiety",
+      "direction": "down",
+      "magnitude": 1,
+      "onset": "hours",
+      "duration": "hours",
+      "studied_as": "supplement",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "La ansiedad podría bajar levemente. Los estudios son preliminares.",
+          "child": "Los nervios se calman un poquito, aunque los científicos todavía lo están estudiando."
+        },
+        "en": {
+          "adult": "Anxiety might drop slightly. The studies are preliminary.",
+          "child": "The nerves settle a tiny bit, though scientists are still studying it."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/chamomile"
+      ],
+      "notes": "Preliminary studies used an oral chamomile supplement in generalized anxiety disorder, not tea. Onset, duration and the dose trigger are game values, not taken from the source."
+    },
+    {
+      "id": "chamomile-nausea",
+      "type": "adverse",
+      "preparation": [
+        "infusion"
+      ],
+      "dose": "high",
+      "system": "digestive",
+      "variable": "nausea",
+      "direction": "up",
+      "magnitude": 1,
+      "onset": "minutes",
+      "duration": "hours",
+      "studied_as": "not_specified",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Aparecen náuseas y mareo. Es poco frecuente.",
+          "child": "La panza se revuelve y la cabeza da vueltas. Pasa muy pocas veces."
+        },
+        "en": {
+          "adult": "Nausea and dizziness appear. This is uncommon.",
+          "child": "The tummy turns and the head spins. It rarely happens."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/chamomile"
+      ],
+      "notes": "The source lists nausea and dizziness as uncommon side effects without tying them to dose. Onset, duration and the dose trigger are game values, not taken from the source."
+    }
+  ],
+  "myths": [
+    {
+      "id": "chamomile-sleep",
+      "claim": {
+        "es": "El té de manzanilla ayuda a dormir",
+        "en": "Chamomile tea helps you sleep"
+      },
+      "preparation": [
+        "infusion"
+      ],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra cambios en el sueño. Hay muy poca información, y el único estudio revisado no encontró beneficio para el insomnio.",
+          "child": "Mi scanner no ve que el cuerpo duerma mejor. El único estudio que se hizo no encontró que ayude."
+        },
+        "en": {
+          "adult": "The scanner registers no change in sleep. There is very little information, and the one study reviewed found no benefit for insomnia.",
+          "child": "My scanner does not see the body sleeping better. The one study done did not find that it helps."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/chamomile"
+      ]
+    }
+  ],
+  "interactions": [
+    {
+      "with": "anticoagulant",
+      "outcome": "adds_risk",
+      "texts": {
+        "es": {
+          "adult": "Se reportaron interacciones con la warfarina, un anticoagulante.",
+          "child": "Esta mezcla no se lleva bien con un remedio para la sangre."
+        },
+        "en": {
+          "adult": "Interactions with warfarin, a blood thinner, have been reported.",
+          "child": "This mix does not get along with a blood medicine."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/chamomile"
+      ]
+    },
+    {
+      "with": "contraceptive",
+      "outcome": "weakens_other",
+      "texts": {
+        "es": {
+          "adult": "Estudios preliminares sugieren que podría reducir el efecto de las pastillas anticonceptivas.",
+          "child": "Puede hacer que otro remedio funcione menos."
+        },
+        "en": {
+          "adult": "Preliminary studies suggest it might reduce the effect of birth control pills.",
+          "child": "It can make another medicine work less well."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/chamomile"
+      ]
+    }
+  ],
+  "cautions": [
+    {
+      "condition": "ragweed_family_allergy",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "Mayor riesgo de reacción alérgica, a veces grave, en personas alérgicas a plantas emparentadas como la ambrosía, los crisantemos, las caléndulas y las margaritas.",
+          "child": "Si alguien es alérgico a las margaritas, la manzanilla también le puede hacer mal."
+        },
+        "en": {
+          "adult": "Higher risk of allergic reaction, sometimes severe, in people allergic to related plants such as ragweed, chrysanthemums, marigolds and daisies.",
+          "child": "If someone is allergic to daisies, chamomile can make them ill too."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/chamomile"
+      ]
+    },
+    {
+      "condition": "estrogen_sensitive_condition",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "Podría empeorar afecciones sensibles al estrógeno.",
+          "child": "Con algunas enfermedades, hay que preguntarle primero al médico."
+        },
+        "en": {
+          "adult": "It might worsen estrogen-sensitive conditions.",
+          "child": "With some illnesses, the doctor has to be asked first."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/chamomile"
+      ]
+    },
+    {
+      "condition": "pregnancy",
+      "severity": "unknown",
+      "texts": {
+        "es": {
+          "adult": "Se sabe poco sobre su seguridad durante el embarazo.",
+          "child": "Todavía no se sabe si es segura para quien espera un bebé."
+        },
+        "en": {
+          "adult": "Little is known about its safety during pregnancy.",
+          "child": "Nobody knows yet if it is safe for someone expecting a baby."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/chamomile"
+      ]
+    },
+    {
+      "condition": "breastfeeding",
+      "severity": "unknown",
+      "texts": {
+        "es": {
+          "adult": "Se sabe poco sobre su seguridad durante la lactancia.",
+          "child": "Todavía no se sabe si es segura para una mamá que da la teta."
+        },
+        "en": {
+          "adult": "Little is known about its safety while breastfeeding.",
+          "child": "Nobody knows yet if it is safe for a mom who is breastfeeding."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/chamomile"
+      ]
+    }
+  ]
+}

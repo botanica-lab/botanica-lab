@@ -1,0 +1,240 @@
+{
+  "id": "green-tea",
+  "name": {
+    "es": "Té verde",
+    "en": "Green tea"
+  },
+  "scientific_name": "Camellia sinensis",
+  "kind": "shrub",
+  "parts_used": [
+    "leaf"
+  ],
+  "compounds": [
+    "caffeine",
+    "catechins"
+  ],
+  "unlock_order": 5,
+  "effects": [
+    {
+      "id": "green-tea-cholesterol",
+      "type": "benefit",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "dose": "normal",
+      "system": "cardiovascular",
+      "variable": "cholesterol",
+      "direction": "down",
+      "magnitude": 1,
+      "onset": "weeks",
+      "duration": "weeks",
+      "studied_as": "supplement",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "El colesterol total y el LDL bajan levemente.",
+          "child": "La grasa que viaja por la sangre baja un poquito."
+        },
+        "en": {
+          "adult": "Total and LDL cholesterol drop slightly.",
+          "child": "The fat travelling in the blood goes down a tiny bit."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/green-tea"
+      ],
+      "notes": "Most trials tested green tea extract supplements rather than the beverage. No effect on HDL cholesterol or triglycerides. Onset, duration and the dose trigger are game values, not taken from the source."
+    },
+    {
+      "id": "green-tea-body-weight",
+      "type": "benefit",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "dose": "normal",
+      "system": "metabolic",
+      "variable": "body_weight",
+      "direction": "down",
+      "magnitude": 1,
+      "onset": "weeks",
+      "duration": "weeks",
+      "studied_as": "supplement",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Las catequinas y la cafeína podrían tener un efecto modesto sobre el peso. Los resultados varían según el producto y la actividad física.",
+          "child": "El peso podría bajar apenas, pero no siempre pasa."
+        },
+        "en": {
+          "adult": "Catechins and caffeine may have a modest effect on body weight. Results vary with the product and physical activity.",
+          "child": "Weight might drop just a little, but it does not always happen."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/green-tea"
+      ],
+      "notes": "Other NCCIH pages describe green tea as unlikely to contribute to meaningful weight loss, so keep the magnitude at 1. Onset, duration and the dose trigger are game values, not taken from the source."
+    },
+    {
+      "id": "green-tea-extract-liver",
+      "type": "adverse",
+      "preparation": [
+        "extract"
+      ],
+      "dose": "high",
+      "system": "hepatic_renal",
+      "variable": "liver_load",
+      "direction": "up",
+      "magnitude": 3,
+      "onset": "weeks",
+      "duration": "weeks",
+      "studied_as": "supplement",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "El extracto concentrado puede dañar el hígado. Es poco frecuente y algunas personas son más susceptibles por una variante genética.",
+          "child": "El té concentrado en pastillas puede lastimar el hígado. Pasa pocas veces."
+        },
+        "en": {
+          "adult": "Concentrated extract can injure the liver. This is uncommon, and some people are more susceptible because of a gene variant.",
+          "child": "Tea squeezed into pills can hurt the liver. It rarely happens."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/green-tea"
+      ],
+      "notes": "Reported mainly with tablet or capsule extracts. No safety concerns are reported for the beverage in adults. Onset, duration and the dose trigger are game values, not taken from the source."
+    },
+    {
+      "id": "green-tea-extract-blood-pressure",
+      "type": "adverse",
+      "preparation": [
+        "extract"
+      ],
+      "dose": "high",
+      "system": "cardiovascular",
+      "variable": "blood_pressure",
+      "direction": "up",
+      "magnitude": 1,
+      "onset": "hours",
+      "duration": "hours",
+      "studied_as": "supplement",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "El extracto puede subir la presión arterial y causar náuseas y malestar abdominal.",
+          "child": "El té en pastillas puede subir la presión y revolver la panza."
+        },
+        "en": {
+          "adult": "The extract can raise blood pressure and cause nausea and abdominal discomfort.",
+          "child": "Tea in pills can raise blood pressure and upset the tummy."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/green-tea"
+      ],
+      "notes": "Listed as side effects of extract supplements. Onset, duration and the dose trigger are game values, not taken from the source."
+    }
+  ],
+  "myths": [
+    {
+      "id": "green-tea-cancer",
+      "claim": {
+        "es": "El té verde previene el cáncer",
+        "en": "Green tea prevents cancer"
+      },
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra cambios. Los estudios sobre consumo de té verde y riesgo de cáncer dieron resultados inconsistentes.",
+          "child": "Mi scanner no ve cambios. Los estudios no se ponen de acuerdo."
+        },
+        "en": {
+          "adult": "The scanner registers no change. Studies on green tea consumption and cancer risk have had inconsistent results.",
+          "child": "My scanner sees no change. The studies do not agree with each other."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/green-tea"
+      ]
+    }
+  ],
+  "interactions": [
+    {
+      "with": "beta-blocker",
+      "outcome": "weakens_other",
+      "texts": {
+        "es": {
+          "adult": "En dosis altas reduce el nivel en sangre y la eficacia del nadolol, un betabloqueante.",
+          "child": "Mucho té verde hace que un remedio para el corazón funcione menos."
+        },
+        "en": {
+          "adult": "At high doses it lowers blood levels and effectiveness of nadolol, a beta-blocker.",
+          "child": "Lots of green tea makes a heart medicine work less well."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/green-tea"
+      ]
+    },
+    {
+      "with": "statin",
+      "outcome": "weakens_other",
+      "texts": {
+        "es": {
+          "adult": "El extracto puede reducir el nivel en sangre de la atorvastatina, un medicamento para el colesterol.",
+          "child": "El té en pastillas hace que un remedio para el colesterol funcione menos."
+        },
+        "en": {
+          "adult": "The extract can lower blood levels of atorvastatin, a cholesterol medicine.",
+          "child": "Tea in pills makes a cholesterol medicine work less well."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/green-tea"
+      ]
+    }
+  ],
+  "cautions": [
+    {
+      "condition": "pregnancy",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "Contiene cafeína, y durante el embarazo conviene mantenerla en niveles moderados.",
+          "child": "Tiene cafeína, y quien espera un bebé tiene que tomar poca."
+        },
+        "en": {
+          "adult": "It contains caffeine, which should be kept to moderate levels during pregnancy.",
+          "child": "It has caffeine, and someone expecting a baby should have only a little."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/green-tea"
+      ]
+    },
+    {
+      "condition": "breastfeeding",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "La cafeína pasa a la leche materna; un consumo alto puede causar irritabilidad y mal sueño en el bebé.",
+          "child": "La cafeína le llega al bebé por la leche y puede no dejarlo dormir."
+        },
+        "en": {
+          "adult": "Caffeine passes into breast milk; high intake can cause fussiness and poor sleep in the infant.",
+          "child": "Caffeine reaches the baby through the milk and can keep them awake."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/green-tea"
+      ]
+    }
+  ]
+}

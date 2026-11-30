@@ -1,0 +1,279 @@
+{
+  "id": "aloe-vera",
+  "name": {
+    "es": "Aloe vera",
+    "en": "Aloe vera"
+  },
+  "scientific_name": "Aloe vera",
+  "kind": "succulent",
+  "parts_used": [
+    "gel",
+    "leaf"
+  ],
+  "unlock_order": 6,
+  "effects": [
+    {
+      "id": "aloe-vera-burn-healing",
+      "type": "benefit",
+      "preparation": [
+        "topical"
+      ],
+      "dose": "normal",
+      "system": "skin",
+      "variable": "burn",
+      "direction": "down",
+      "magnitude": 2,
+      "onset": "days",
+      "duration": "days",
+      "studied_as": "topical_product",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "La quemadura cicatriza más rápido y duele menos.",
+          "child": "La quemadura se cura más rápido y duele menos."
+        },
+        "en": {
+          "adult": "The burn heals faster and hurts less.",
+          "child": "The burn heals faster and hurts less."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/aloe-vera"
+      ],
+      "notes": "Clinical research on topical aloe gel suggests faster healing and less burn-related pain. Onset, duration and the dose trigger are game values, not taken from the source."
+    },
+    {
+      "id": "aloe-vera-acne",
+      "type": "benefit",
+      "preparation": [
+        "topical"
+      ],
+      "dose": "normal",
+      "system": "skin",
+      "variable": "acne",
+      "direction": "down",
+      "magnitude": 1,
+      "onset": "weeks",
+      "duration": "weeks",
+      "studied_as": "topical_product",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "El acné podría mejorar levemente, combinado con otros tratamientos.",
+          "child": "Los granitos mejoran un poquito, si se usa junto con otros cuidados."
+        },
+        "en": {
+          "adult": "Acne might improve slightly, combined with other treatments.",
+          "child": "Pimples get a tiny bit better, when used along with other care."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/aloe-vera"
+      ],
+      "notes": "Two small studies of topical gel used alongside other treatments. Onset, duration and the dose trigger are game values, not taken from the source."
+    },
+    {
+      "id": "aloe-vera-skin-reaction",
+      "type": "adverse",
+      "preparation": [
+        "topical"
+      ],
+      "dose": "high",
+      "system": "skin",
+      "variable": "irritation",
+      "direction": "up",
+      "magnitude": 1,
+      "onset": "minutes",
+      "duration": "hours",
+      "studied_as": "topical_product",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "En ocasiones aparecen ardor, picazón o sarpullido.",
+          "child": "A veces la piel arde o pica."
+        },
+        "en": {
+          "adult": "Occasionally burning, itching or a rash appear.",
+          "child": "Sometimes the skin burns or itches."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/aloe-vera"
+      ],
+      "notes": "Topical gel is generally well tolerated; these are occasional reports. Onset, duration and the dose trigger are game values, not taken from the source."
+    },
+    {
+      "id": "aloe-vera-blood-sugar",
+      "type": "benefit",
+      "preparation": [
+        "raw"
+      ],
+      "dose": "normal",
+      "system": "metabolic",
+      "variable": "blood_sugar",
+      "direction": "down",
+      "magnitude": 1,
+      "onset": "weeks",
+      "duration": "weeks",
+      "studied_as": "supplement",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "El azúcar en sangre podría bajar un poco en personas con diabetes.",
+          "child": "El azúcar de la sangre podría bajar un poquito."
+        },
+        "en": {
+          "adult": "Blood sugar might drop slightly in people with diabetes.",
+          "child": "The sugar in the blood might go down a tiny bit."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/aloe-vera"
+      ],
+      "notes": "Small amounts of research on oral aloe gel in people with diabetes. In the game, the raw preparation stands for the inner gel taken by mouth. Onset, duration and the dose trigger are game values, not taken from the source."
+    },
+    {
+      "id": "aloe-vera-latex-cramps",
+      "type": "adverse",
+      "preparation": [
+        "raw"
+      ],
+      "dose": "high",
+      "system": "digestive",
+      "variable": "abdominal_pain",
+      "direction": "up",
+      "magnitude": 2,
+      "onset": "hours",
+      "duration": "hours",
+      "studied_as": "supplement",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "El látex de la capa externa de la hoja causa dolor abdominal, cólicos y diarrea.",
+          "child": "La parte de afuera de la hoja hace doler la panza y da diarrea."
+        },
+        "en": {
+          "adult": "Latex from the outer layer of the leaf causes abdominal pain, cramps and diarrhea.",
+          "child": "The outer part of the leaf gives tummy aches and diarrhea."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/aloe-vera"
+      ],
+      "notes": "Refers to oral aloe latex, which regulators had removed from over-the-counter laxatives in 2002 for lack of safety data. Onset, duration and the dose trigger are game values, not taken from the source."
+    },
+    {
+      "id": "aloe-vera-leaf-extract-liver",
+      "type": "adverse",
+      "preparation": [
+        "extract"
+      ],
+      "dose": "high",
+      "system": "hepatic_renal",
+      "variable": "liver_load",
+      "direction": "up",
+      "magnitude": 3,
+      "onset": "weeks",
+      "duration": "weeks",
+      "studied_as": "supplement",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "El extracto de hoja por vía oral se asoció a casos de hepatitis aguda.",
+          "child": "El extracto de la hoja entera puede lastimar el hígado."
+        },
+        "en": {
+          "adult": "Oral leaf extract has been linked to cases of acute hepatitis.",
+          "child": "Extract from the whole leaf can hurt the liver."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/aloe-vera"
+      ],
+      "notes": "Case reports with use ranging from weeks to years. Non-decolorized whole leaf extract is also classified as a possible human carcinogen. Onset, duration and the dose trigger are game values, not taken from the source."
+    }
+  ],
+  "myths": [
+    {
+      "id": "aloe-vera-irritable-bowel",
+      "claim": {
+        "es": "Tomar aloe vera alivia el colon irritable",
+        "en": "Drinking aloe vera relieves irritable bowel syndrome"
+      },
+      "preparation": [
+        "raw",
+        "extract"
+      ],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra cambios. No hay información confiable suficiente para saber si ayuda con el colon irritable.",
+          "child": "Mi scanner no ve cambios. Todavía no hay estudios suficientes para saberlo."
+        },
+        "en": {
+          "adult": "The scanner registers no change. There is not enough reliable information to know whether it helps irritable bowel syndrome.",
+          "child": "My scanner sees no change. There are not enough studies yet to know."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/aloe-vera"
+      ],
+      "notes": "The source reports insufficient reliable information rather than a clear negative result."
+    }
+  ],
+  "interactions": [
+    {
+      "with": "cardiac-glycoside",
+      "outcome": "adds_risk",
+      "texts": {
+        "es": {
+          "adult": "El uso excesivo de látex de aloe puede aumentar los efectos adversos de glucósidos cardíacos como la digoxina.",
+          "child": "Demasiado aloe por boca vuelve más peligroso un remedio para el corazón."
+        },
+        "en": {
+          "adult": "Overuse of aloe latex may increase adverse effects of cardiac glycosides such as digoxin.",
+          "child": "Too much aloe by mouth makes a heart medicine more dangerous."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/aloe-vera"
+      ]
+    }
+  ],
+  "cautions": [
+    {
+      "condition": "pregnancy",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "Por vía oral podría no ser seguro durante el embarazo.",
+          "child": "Quien espera un bebé no debe tomarlo sin preguntar al médico."
+        },
+        "en": {
+          "adult": "Taken by mouth, it may be unsafe during pregnancy.",
+          "child": "Someone expecting a baby should not take it without asking the doctor."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/aloe-vera"
+      ]
+    },
+    {
+      "condition": "breastfeeding",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "Por vía oral podría no ser seguro durante la lactancia.",
+          "child": "Una mamá que da la teta no debe tomarlo sin preguntar al médico."
+        },
+        "en": {
+          "adult": "Taken by mouth, it may be unsafe while breastfeeding.",
+          "child": "A mom who is breastfeeding should not take it without asking the doctor."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/aloe-vera"
+      ]
+    }
+  ]
+}

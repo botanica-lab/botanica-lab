@@ -7,7 +7,22 @@ export type Mode = "adult" | "child";
 export type Localized = Record<Language, string>;
 export type LocalizedByMode = Record<Language, Record<Mode, string>>;
 
-export type Preparation = "raw" | "infusion" | "topical" | "essential_oil" | "tincture";
+export type Preparation =
+  | "raw"
+  | "infusion"
+  | "topical"
+  | "essential_oil"
+  | "extract"
+  | "tincture";
+
+/** Form the source studied, shown so supplement results are not presented as proven for food or tea. */
+export type StudiedAs =
+  | "food"
+  | "beverage"
+  | "supplement"
+  | "topical_product"
+  | "inhaled"
+  | "not_specified";
 export type Dose = "low" | "normal" | "high";
 export type TimeScale = "minutes" | "hours" | "days" | "weeks";
 export type Evidence = "established" | "limited" | "traditional";
@@ -22,6 +37,7 @@ export type BodySystem =
   | "joints"
   | "hepatic_renal"
   | "reproductive"
+  | "metabolic"
   | "immune";
 
 export interface Effect {
@@ -35,6 +51,7 @@ export interface Effect {
   magnitude: 1 | 2 | 3;
   onset?: TimeScale;
   duration?: TimeScale;
+  studied_as: StudiedAs;
   evidence: Evidence;
   texts: LocalizedByMode;
   sources: string[];

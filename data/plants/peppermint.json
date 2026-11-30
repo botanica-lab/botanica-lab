@@ -1,0 +1,204 @@
+{
+  "id": "peppermint",
+  "name": {
+    "es": "Menta",
+    "en": "Peppermint"
+  },
+  "scientific_name": "Mentha × piperita",
+  "kind": "herb",
+  "parts_used": [
+    "leaf",
+    "flower"
+  ],
+  "compounds": [
+    "menthol"
+  ],
+  "unlock_order": 20,
+  "effects": [
+    {
+      "id": "peppermint-ibs-pain",
+      "type": "benefit",
+      "preparation": [
+        "essential_oil"
+      ],
+      "dose": "normal",
+      "system": "digestive",
+      "variable": "abdominal_pain",
+      "direction": "down",
+      "magnitude": 2,
+      "onset": "hours",
+      "duration": "hours",
+      "studied_as": "supplement",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "El dolor abdominal del colon irritable disminuye.",
+          "child": "El dolor de panza se calma."
+        },
+        "en": {
+          "adult": "Abdominal pain from irritable bowel syndrome decreases.",
+          "child": "The tummy ache calms down."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/peppermint-oil"
+      ],
+      "notes": "Studied as enteric-coated peppermint oil capsules, which a 2021 gastroenterology guideline recommends for overall IBS symptoms. Onset, duration and the dose trigger are game values, not taken from the source."
+    },
+    {
+      "id": "peppermint-oil-heartburn",
+      "type": "adverse",
+      "preparation": [
+        "essential_oil"
+      ],
+      "dose": "normal",
+      "system": "digestive",
+      "variable": "heartburn",
+      "direction": "up",
+      "magnitude": 1,
+      "onset": "minutes",
+      "duration": "hours",
+      "studied_as": "supplement",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Aparece acidez leve.",
+          "child": "La panza arde un poquito."
+        },
+        "en": {
+          "adult": "Mild heartburn appears.",
+          "child": "The tummy burns a little."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/peppermint-oil"
+      ],
+      "notes": "Reported as the most common side effect of oral peppermint oil. Onset, duration and the dose trigger are game values, not taken from the source."
+    },
+    {
+      "id": "peppermint-tension-headache",
+      "type": "benefit",
+      "preparation": [
+        "topical"
+      ],
+      "dose": "normal",
+      "system": "nervous",
+      "variable": "headache",
+      "direction": "down",
+      "magnitude": 1,
+      "onset": "minutes",
+      "duration": "hours",
+      "studied_as": "topical_product",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "El dolor de cabeza tensional podría aliviarse levemente.",
+          "child": "El dolor de cabeza afloja un poquito."
+        },
+        "en": {
+          "adult": "Tension headache might ease slightly.",
+          "child": "The headache eases off a tiny bit."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/peppermint-oil"
+      ],
+      "notes": "The source calls the evidence limited. Studied as peppermint oil applied to the skin. Onset, duration and the dose trigger are game values, not taken from the source."
+    },
+    {
+      "id": "peppermint-skin-irritation",
+      "type": "adverse",
+      "preparation": [
+        "topical"
+      ],
+      "dose": "high",
+      "system": "skin",
+      "variable": "irritation",
+      "direction": "up",
+      "magnitude": 1,
+      "onset": "minutes",
+      "duration": "hours",
+      "studied_as": "topical_product",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "La piel se irrita y aparece sarpullido.",
+          "child": "La piel se pone roja y pica."
+        },
+        "en": {
+          "adult": "The skin becomes irritated and a rash appears.",
+          "child": "The skin turns red and itchy."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/peppermint-oil"
+      ],
+      "notes": "Listed as a side effect of topical peppermint oil. Onset, duration and the dose trigger are game values, not taken from the source."
+    }
+  ],
+  "myths": [
+    {
+      "id": "peppermint-tea-indigestion",
+      "claim": {
+        "es": "El té de menta alivia la indigestión",
+        "en": "Peppermint tea relieves indigestion"
+      },
+      "preparation": [
+        "raw",
+        "infusion"
+      ],
+      "evidence": "traditional",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra cambios. La menta se usa para la digestión desde la antigüedad, pero hay muy poca investigación sobre la hoja y no alcanza para afirmar que ayude.",
+          "child": "Mi scanner no ve cambios. La gente toma té de menta hace miles de años, pero casi nadie lo estudió todavía."
+        },
+        "en": {
+          "adult": "The scanner registers no change. Mint has been used for digestion since ancient times, but there is very little research on the leaf and not enough to say it helps.",
+          "child": "My scanner sees no change. People have had mint tea for thousands of years, but hardly anyone has studied it yet."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/peppermint-oil"
+      ],
+      "notes": "The source says peppermint tea appears safe and that some combination products containing the leaf may help indigestion."
+    }
+  ],
+  "interactions": [],
+  "cautions": [
+    {
+      "condition": "infants_and_young_children",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "El aceite no debe aplicarse en la cara ni ser inhalado por bebés o niños pequeños: el mentol puede afectar la respiración.",
+          "child": "El aceite de menta nunca va cerca de la cara de un bebé: le puede costar respirar."
+        },
+        "en": {
+          "adult": "The oil must not be applied to the face of, or inhaled by, infants or small children: menthol may affect breathing.",
+          "child": "Peppermint oil never goes near a baby's face: it can make breathing hard."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/peppermint-oil"
+      ]
+    },
+    {
+      "condition": "pregnancy",
+      "severity": "unknown",
+      "texts": {
+        "es": {
+          "adult": "En las cantidades de los alimentos probablemente es segura. Se sabe poco sobre cantidades medicinales.",
+          "child": "En la comida está bien. En cantidades grandes, todavía no se sabe."
+        },
+        "en": {
+          "adult": "Amounts found in food are likely safe. Little is known about medicinal amounts.",
+          "child": "In food it is fine. In large amounts, nobody knows yet."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/peppermint-oil"
+      ]
+    }
+  ]
+}
