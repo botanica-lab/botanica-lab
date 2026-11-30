@@ -1,0 +1,28 @@
+{
+  "name": "botanica-lab",
+  "private": true,
+  "version": "0.0.0",
+  "description": "BOTanica: The Plant Lab — an open-source browser game about what plants do to the human body.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "validate": "node scripts/validate-plants.mjs",
+    "check": "npm run validate && npm run typecheck"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "ajv": "^8.20.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  }
+}

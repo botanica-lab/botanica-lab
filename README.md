@@ -10,7 +10,7 @@ You play as **Broti**, a small botanist robot with a sprout growing on its head.
 
 ## Status
 
-Early design. There is no playable build yet. The repository currently holds the data format and the first plant file.
+Early development. There is no playable game yet: the repository holds the data format, the first plant file and a placeholder screen that lists the plants.
 
 ## How it works
 
@@ -26,8 +26,23 @@ Early design. There is no playable build yet. The repository currently holds the
 data/
   plants/     one JSON file per species
   schema/     plant.schema.json, the format every plant file must follow
-src/          game code (not started)
+src/
+  engine/     game logic, no UI
+  ui/         React components
+  locales/    interface texts, one file per language
+scripts/      validate-plants.mjs
 public/art/   illustrations
+```
+
+## Run it locally
+
+You need Node.js 22 or newer.
+
+```
+npm install
+npm run dev        # start the game at http://localhost:5173
+npm run validate   # check every plant file against the schema
+npm run build      # type-check and build for production
 ```
 
 ## Contributing

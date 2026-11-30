@@ -12,7 +12,7 @@ Write everything in English: code, comments, identifiers, file names, JSON keys 
 2. Fill in every field described in `data/schema/plant.schema.json`.
 3. Give each effect, myth, interaction and caution at least one link in `sources`.
 4. Write every player-facing text in both `es` and `en`, each with an `adult` and a `child` version.
-5. Validate the file against the schema before opening a pull request.
+5. Run `npm run validate` and fix anything it reports. The same check runs on every pull request.
 6. In the pull request, quote the sentence from each source that supports each claim.
 
 ## Correct a fact

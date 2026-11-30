@@ -10,7 +10,7 @@ Jugás como **Broti**, un pequeño robot botánico con un brote creciendo en la 
 
 ## Estado
 
-Diseño inicial. Todavía no hay una versión jugable. Por ahora el repositorio tiene el formato de datos y la primera ficha de planta.
+Desarrollo inicial. Todavía no hay un juego jugable: el repositorio tiene el formato de datos, la primera ficha de planta y una pantalla provisoria que lista las plantas.
 
 ## Cómo funciona
 
@@ -26,8 +26,23 @@ Diseño inicial. Todavía no hay una versión jugable. Por ahora el repositorio 
 data/
   plants/     un archivo JSON por especie
   schema/     plant.schema.json, el formato que toda ficha debe cumplir
-src/          código del juego (sin empezar)
+src/
+  engine/     lógica del juego, sin interfaz
+  ui/         componentes de React
+  locales/    textos de la interfaz, un archivo por idioma
+scripts/      validate-plants.mjs
 public/art/   ilustraciones
+```
+
+## Correrlo en tu máquina
+
+Necesitás Node.js 22 o más nuevo.
+
+```
+npm install
+npm run dev        # abre el juego en http://localhost:5173
+npm run validate   # revisa cada ficha de planta contra el esquema
+npm run build      # chequea tipos y arma la versión de producción
 ```
 
 ## Cómo contribuir

@@ -1,0 +1,74 @@
+// Validates every file in data/plants/ against data/schema/plant.schema.json
+// and runs the checks a JSON Schema cannot express.
+// Usage: npm run validate
+
+import { readdirSync, readFileSync } from "node:fs";
+import { basename, dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+import Ajv2020 from "ajv/dist/2020.js";
+
+const root = join(dirname(fileURLToPath(import.meta.url)), "..");
+const plantsDir = join(root, "data", "plants");
+const schemaPath = join(root, "data", "schema", "plant.schema.json");
+
+const readJson = (path) => JSON.parse(readFileSync(path, "utf8"));
+
+const ajv = new Ajv2020({ allErrors: true });
+const validate = ajv.compile(readJson(schemaPath));
+
+const files = readdirSync(plantsDir).filter((name) => name.endsWith(".json")).sort();
+const problems = [];
+const seenEntryIds = new Map();
+const seenUnlockOrders = new Map();
+
+for (const file of files) {
+  const report = (message) => problems.push(`${file}: ${message}`);
+
+  let plant;
+  try {
+    plant = readJson(join(plantsDir, file));
+  } catch (error) {
+    report(`not valid JSON (${error.message})`);
+    continue;
+  }
+
+  if (!validate(plant)) {
+    for (const error of validate.errors) {
+      report(`${error.instancePath || "/"} ${error.message}`);
+    }
+    continue;
+  }
+
+  if (plant.id !== basename(file, ".json")) {
+    report(`id "${plant.id}" must match the file name`);
+  }
+
+  const previous = seenUnlockOrders.get(plant.unlock_order);
+  if (previous) {
+    report(`unlock_order ${plant.unlock_order} is already used by ${previous}`);
+  }
+  seenUnlockOrders.set(plant.unlock_order, file);
+
+  for (const entry of [...plant.effects, ...plant.myths]) {
+    if (!entry.id.startsWith(`${plant.id}-`)) {
+      report(`entry id "${entry.id}" must start with "${plant.id}-"`);
+    }
+    const owner = seenEntryIds.get(entry.id);
+    if (owner) {
+      report(`entry id "${entry.id}" is already used in ${owner}`);
+    }
+    seenEntryIds.set(entry.id, file);
+  }
+}
+
+if (files.length === 0) {
+  problems.push("data/plants/ has no plant files");
+}
+
+if (problems.length > 0) {
+  console.error(`Plant validation failed (${problems.length} problem(s)):\n`);
+  for (const problem of problems) console.error(`  - ${problem}`);
+  process.exit(1);
+}
+
+console.log(`${files.length} plant file(s) valid.`);
