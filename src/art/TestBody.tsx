@@ -50,7 +50,7 @@ export function TestBody({ changes, adverseSystems, shutDown, label, title }: Pr
   const labelY = new Map<BodySystem, number>();
   let previous = -Infinity;
   for (const system of labelled) {
-    const y = Math.max(ANCHOR[system][1], previous + 30);
+    const y = Math.max(ANCHOR[system][1], previous + 40);
     labelY.set(system, y);
     previous = y;
   }
@@ -118,10 +118,10 @@ export function TestBody({ changes, adverseSystems, shutDown, label, title }: Pr
           <g key={system} className="callout">
             <path d={`M${x} ${y} L${LABEL_X - 8} ${ly} H${LABEL_X - 2}`} />
             <circle cx={x} cy={y} r="1.8" />
-            <text x={LABEL_X} y={ly + 4}>
+            <text x={LABEL_X} y={ly + 6}>
               {label(system)}
             </text>
-            <text className="callout-delta" x={LABEL_X} y={ly + 20}>
+            <text className="callout-delta" x={LABEL_X} y={ly + 25}>
               {change.delta > 0 ? "▲" : "▼"} {Math.abs(change.delta)}
             </text>
           </g>

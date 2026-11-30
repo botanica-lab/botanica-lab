@@ -1,6 +1,6 @@
-import "@fontsource/im-fell-english/400.css";
-import "@fontsource/im-fell-english/400-italic.css";
-import "@fontsource/im-fell-english-sc/400.css";
+import "@fontsource/libre-caslon-text/400.css";
+import "@fontsource/libre-caslon-text/400-italic.css";
+import "@fontsource/italianno/400.css";
 import "./ui/styles.css";
 
 import { StrictMode } from "react";

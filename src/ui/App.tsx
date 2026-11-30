@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { Broti } from "../art/Broti";
+import type { BrotiMood } from "../art/broti/index";
 import { TestBody } from "../art/TestBody";
 import {
   administer,
@@ -32,6 +33,15 @@ function growthStage(game: GameState): 0 | 1 | 2 | 3 {
   if (found === 0 || total === 0) return 0;
   const share = found / total;
   return share >= 0.6 ? 3 : share >= 0.25 ? 2 : 1;
+}
+
+/** How Broti reacts to the last experiment. */
+function brotiMood(result: Extract<ExperimentResult, { ok: true }> | null): BrotiMood | undefined {
+  if (!result) return undefined;
+  if (result.bodyShutDown) return "worried";
+  if (result.newTools.length > 0) return "happy";
+  if (result.newlyDiscovered.length > 0) return "surprised";
+  return undefined;
 }
 
 export function App() {
@@ -193,7 +203,7 @@ export function App() {
         </figure>
 
         <section className="notebook">
-          <Broti growth={growthStage(game)} title="Broti" />
+          <Broti growth={growthStage(game)} mood={brotiMood(done)} title="Broti" />
           <Scanner result={result} language={language} mode={mode} />
         </section>
       </main>

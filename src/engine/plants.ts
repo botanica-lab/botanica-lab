@@ -15,3 +15,4 @@ export const plants: Plant[] = Object.values(modules).sort(
 export function discoverableCount(plant: Plant): number {
   return plant.effects.length + plant.myths.length;
 }
+

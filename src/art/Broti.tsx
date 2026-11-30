@@ -1,12 +1,22 @@
 // Broti, the botanist robot. Art: CC BY-NC-SA 4.0 (see LICENSE-ART).
 
+import { brotiArt, type BrotiMood } from "./broti/index";
+
 interface Props {
   /** 0 to 3. The sprout in the dome grows as the encyclopedia fills. */
   growth: 0 | 1 | 2 | 3;
+  mood?: BrotiMood;
   title: string;
 }
 
-export function Broti({ growth, title }: Props) {
+export function Broti({ growth, mood, title }: Props) {
+  const url = brotiArt(growth, mood);
+  if (url) return <img className="broti" src={url} alt={title} />;
+  return <BrotiSketch growth={growth} title={title} />;
+}
+
+/** Line-drawn stand-in, used only if no illustration is available. */
+function BrotiSketch({ growth, title }: { growth: 0 | 1 | 2 | 3; title: string }) {
   return (
     <svg className="broti" viewBox="0 -8 120 178" role="img" aria-label={title}>
       {/* glass dome */}

@@ -465,9 +465,15 @@ select {
 }
 
 .broti {
-  width: 7.5rem;
+  display: block;
+  width: 11rem;
   height: auto;
-  margin-left: 1.25rem;
+  margin-left: 0.5rem;
+}
+
+/* White in the illustration disappears into the paper. */
+img.broti {
+  mix-blend-mode: multiply;
 }
 
 .broti * {
@@ -537,7 +543,7 @@ select {
 .scanner::before {
   content: "";
   position: absolute;
-  left: 4.25rem;
+  left: 5.5rem;
   top: -9px;
   width: 16px;
   height: 16px;
