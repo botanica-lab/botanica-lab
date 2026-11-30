@@ -8,4 +8,4 @@ Broti is an original character for BOTanica. The images are generated with AI fr
 | `broti-0.webp`, `broti-2.webp`, `broti-3.webp` | Sprout stages: just sprouting, four leaves, in flower | Nano Banana (Google), November 2026 | Edits of `broti-1`, changing only the plant in the dome. |
 | `broti-surprised.webp`, `broti-worried.webp`, `broti-happy.webp` | Expressions | Nano Banana (Google), November 2026 | Edits of `broti-1`. The sprout stays at the two-leaf stage in all three. |
 
-All seven files share the same crop, so the character stays in place when the game swaps one for another.
+All seven files share the same crop, so the character stays in place when the game swaps one for another. The white ground was removed by code and the drawing tinted to the paper colour, so Broti can float over other parts of the page.

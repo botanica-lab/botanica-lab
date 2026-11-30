@@ -59,6 +59,9 @@ export function App() {
     document.title = t(language, "title");
   }, [language]);
 
+  // Broti's note floats over the bench; clicking Broti folds it away.
+  const [notesOpen, setNotesOpen] = useState(true);
+
   const openPlants = unlockedPlants(plants, game);
   const openIds = new Set(openPlants.map((plant) => plant.id));
   const selected = openPlants.find((plant) => plant.id === plantId) ?? openPlants[0];
@@ -76,6 +79,7 @@ export function App() {
     const outcome = administer(game, plants, selected.id, preparation, dose);
     setResult(outcome);
     if (outcome.ok) setGame(outcome.state);
+    setNotesOpen(true);
   }
 
   function reset() {
@@ -203,8 +207,19 @@ export function App() {
         </figure>
 
         <section className="notebook">
-          <Broti growth={growthStage(game)} mood={brotiMood(done)} title="Broti" />
-          <Scanner result={result} language={language} mode={mode} />
+          <button
+            type="button"
+            className="broti-toggle"
+            aria-expanded={notesOpen}
+            aria-controls="broti-note"
+            aria-label={t(language, notesOpen ? "notes_hide" : "notes_show")}
+            onClick={() => setNotesOpen(!notesOpen)}
+          >
+            <Broti growth={growthStage(game)} mood={brotiMood(done)} title="" />
+          </button>
+          <div className="note" id="broti-note" hidden={!notesOpen}>
+            <Scanner result={result} language={language} mode={mode} />
+          </div>
         </section>
       </main>
 

@@ -10,6 +10,8 @@
   "preparation": "Preparation",
   "dose": "Dose",
   "administer": "Give it to the test body",
+  "notes_show": "Show Broti's notes",
+  "notes_hide": "Hide Broti's notes",
   "scanner_heading": "Scanner",
   "scanner_idle": "Pick a plant and a preparation, then run the experiment.",
   "scanner_nothing": "The scanner registers no change. Try another preparation.",

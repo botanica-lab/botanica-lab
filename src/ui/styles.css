@@ -34,18 +34,21 @@
 body {
   margin: 0;
   min-height: 100vh;
-  /* Worn paper: fine grain, a light patch, and edges browned by age. */
-  background:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 .32 0 0 0 0 .2 0 0 0 0 .09 0 0 0 .5 -.2'/%3E%3C/filter%3E%3Crect width='260' height='260' filter='url(%23g)'/%3E%3C/svg%3E"),
-    radial-gradient(ellipse at 22% 8%, rgb(255 244 214 / 0.5), transparent 55%),
-    radial-gradient(ellipse at 96% 4%, rgb(110 70 30 / 0.22), transparent 38%),
-    radial-gradient(ellipse at 3% 97%, rgb(110 70 30 / 0.24), transparent 40%),
-    radial-gradient(ellipse at 88% 94%, rgb(96 62 28 / 0.26), transparent 48%),
-    var(--paper);
+  background: var(--paper);
   color: var(--ink);
   font-family: var(--text);
   font-size: var(--step-0);
   line-height: 1.55;
+}
+
+/* The worn sheet stays put while the page scrolls over it. A fixed layer is
+   used instead of background-attachment, which misbehaves on phones. */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: url("../art/paper.webp") center / cover no-repeat;
 }
 
 h1,
@@ -141,7 +144,7 @@ select {
 
 .bench {
   display: grid;
-  grid-template-columns: minmax(17rem, 1.25fr) minmax(16rem, 1fr) minmax(17rem, 1.1fr);
+  grid-template-columns: minmax(17rem, 24rem) 1fr;
   gap: clamp(1.25rem, 3vw, 2.5rem);
   align-items: start;
   padding: 2rem 0 2.5rem;
@@ -335,6 +338,10 @@ select {
 
 .body-plate {
   text-align: center;
+  justify-self: start;
+  /* As large as the column allows, but never taller than the window. */
+  width: min(100%, 44rem, (100vh - 13rem) * 360 / 420);
+  min-width: min(100%, 20rem);
 }
 
 .body-plate figcaption {
@@ -357,7 +364,6 @@ select {
 
 .test-body {
   width: 100%;
-  max-width: 26rem;
   height: auto;
   /* The plate has a white ground: multiply prints it onto the paper. */
   mix-blend-mode: multiply;
@@ -433,22 +439,61 @@ select {
 
 /* ---------- Broti and the notebook */
 
-/* Broti stands on top of its note, so the note keeps the full column width. */
+/* Broti and its note float over the bench, in the corner of the window, so
+   the test body can use the rest of the sheet. Clicking Broti folds the note. */
 .notebook {
-  display: grid;
+  position: fixed;
+  right: 1rem;
+  bottom: 0.75rem;
+  z-index: 20;
+  width: min(19rem, 100vw - 2rem);
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: flex-end;
   gap: 0.9rem;
+  pointer-events: none;
+}
+
+.notebook > * {
+  pointer-events: auto;
+}
+
+.broti-toggle {
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.broti-toggle:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 4px;
+}
+
+.note {
+  position: relative;
+  width: 100%;
+  filter: drop-shadow(0 6px 14px rgb(40 24 8 / 0.35));
+}
+
+/* the note is Broti speaking: a tail points down at the robot */
+.note::after {
+  content: "";
+  position: absolute;
+  right: 3.4rem;
+  bottom: -8px;
+  width: 16px;
+  height: 16px;
+  background: #e9dcc2;
+  border-right: var(--line);
+  border-bottom: var(--line);
+  transform: rotate(45deg);
 }
 
 .broti {
   display: block;
-  width: 11rem;
+  width: 8.5rem;
   height: auto;
-  margin-left: 0.5rem;
-}
-
-/* White in the illustration disappears into the paper. */
-img.broti {
-  mix-blend-mode: multiply;
 }
 
 .broti * {
@@ -508,24 +553,11 @@ img.broti {
 }
 
 .scanner {
-  position: relative;
   border: var(--line);
   padding: 0.9rem 1rem 1rem;
-  background: rgb(255 255 255 / 0.18);
-}
-
-/* the note is Broti speaking: a tail points back at the robot */
-.scanner::before {
-  content: "";
-  position: absolute;
-  left: 5.5rem;
-  top: -9px;
-  width: 16px;
-  height: 16px;
   background: #e9dcc2;
-  border-left: var(--line);
-  border-top: var(--line);
-  transform: rotate(45deg);
+  max-height: max(12rem, 100vh - 20.5rem);
+  overflow-y: auto;
 }
 
 .scanner h2 {
@@ -680,6 +712,11 @@ img.broti {
 
 /* ---------- colophon */
 
+/* room for Broti, so it never sits on the last line of the page */
+.sheet {
+  padding-bottom: 10rem;
+}
+
 .colophon {
   display: flex;
   flex-wrap: wrap;
@@ -708,8 +745,39 @@ img.broti {
     grid-template-columns: 1fr 1fr;
   }
 
+  /* No room to float: Broti and the note go back into the page. */
   .notebook {
+    position: static;
     grid-column: 1 / -1;
+    width: auto;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .note {
+    filter: none;
+  }
+
+  .note::after {
+    right: auto;
+    left: 3.4rem;
+    bottom: auto;
+    top: -9px;
+    border: 0;
+    border-left: var(--line);
+    border-top: var(--line);
+  }
+
+  .scanner {
+    max-height: none;
+  }
+
+  .body-plate {
+    justify-self: center;
+  }
+
+  .sheet {
+    padding-bottom: 3rem;
   }
 }
 

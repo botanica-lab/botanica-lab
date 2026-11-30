@@ -10,6 +10,8 @@
   "preparation": "Preparación",
   "dose": "Dosis",
   "administer": "Dársela al cuerpo de prueba",
+  "notes_show": "Mostrar las notas de Broti",
+  "notes_hide": "Ocultar las notas de Broti",
   "scanner_heading": "Scanner",
   "scanner_idle": "Elegí una planta y una preparación, y hacé el experimento.",
   "scanner_nothing": "El scanner no registra cambios. Probá con otra preparación.",
