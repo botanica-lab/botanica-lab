@@ -1,6 +1,6 @@
 // Broti, the botanist robot. Art: CC BY-NC-SA 4.0 (see LICENSE-ART).
 
-import { brotiArt, type BrotiMood } from "./broti/index";
+import { brotiArt, type BrotiMood } from "./broti-art";
 
 interface Props {
   /** 0 to 3. The sprout in the dome grows as the encyclopedia fills. */

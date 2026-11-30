@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Broti } from "../art/Broti";
-import type { BrotiMood } from "../art/broti/index";
+import type { BrotiMood } from "../art/broti-art";
 import { TestBody } from "../art/TestBody";
 import {
   administer,
