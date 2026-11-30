@@ -100,6 +100,91 @@
         "https://cdn.who.int/media/docs/default-source/controlled-substances/48th-ecdd/48th-ecdd-annex-1.pdf?sfvrsn=cc08b634_1"
       ],
       "notes": "Reported with coca leaf chewing. The high-dose trigger is a game rule."
+    },
+    {
+      "id": "coca-extract-stimulation",
+      "type": "adverse",
+      "preparation": [
+        "extract"
+      ],
+      "dose": "normal",
+      "system": "nervous",
+      "variable": "agitation",
+      "direction": "up",
+      "magnitude": 2,
+      "studied_as": "not_specified",
+      "evidence": "established",
+      "texts": {
+        "es": {
+          "adult": "El extracto concentra la cocaína de la hoja. Da una sensación intensa de energía y alerta, y también inquietud, irritabilidad, ansiedad y paranoia. El efecto aparece casi de inmediato y se va en menos de una hora.",
+          "child": "¡Esto ya no es la hoja! El extracto es una droga muy fuerte: el cuerpo se acelera, se pone nervioso y se asusta."
+        },
+        "en": {
+          "adult": "The extract concentrates the cocaine in the leaf. It gives an intense feeling of energy and alertness, along with restlessness, irritability, anxiety and paranoia. The effect appears almost at once and fades within an hour.",
+          "child": "This is not the leaf any more! The extract is a very strong drug: the body speeds up, gets jumpy and scared."
+        }
+      },
+      "sources": [
+        "https://medlineplus.gov/cocaine.html"
+      ],
+      "notes": "In the game, the extract of coca leaf stands for cocaine, the alkaloid extracted from it. The sources describe cocaine as a drug, not a preparation made at home."
+    },
+    {
+      "id": "coca-extract-heart",
+      "type": "adverse",
+      "preparation": [
+        "extract"
+      ],
+      "dose": "normal",
+      "system": "cardiovascular",
+      "variable": "heart_rate",
+      "direction": "up",
+      "magnitude": 2,
+      "studied_as": "not_specified",
+      "evidence": "established",
+      "texts": {
+        "es": {
+          "adult": "El corazón late rápido y sube la presión. En algunos casos la cocaína causa un infarto o un accidente cerebrovascular.",
+          "child": "El corazón late rapidísimo. Esta droga puede lastimarlo de verdad."
+        },
+        "en": {
+          "adult": "The heart beats fast and blood pressure rises. In some cases cocaine causes a heart attack or a stroke.",
+          "child": "The heart beats really fast. This drug can truly hurt it."
+        }
+      },
+      "sources": [
+        "https://medlineplus.gov/cocaine.html",
+        "https://medlineplus.gov/ency/patientinstructions/000793.htm"
+      ],
+      "notes": "In the game, the extract of coca leaf stands for cocaine, the alkaloid extracted from it. The sources describe cocaine as a drug, not a preparation made at home."
+    },
+    {
+      "id": "coca-extract-overdose",
+      "type": "adverse",
+      "preparation": [
+        "extract"
+      ],
+      "dose": "high",
+      "system": "nervous",
+      "variable": "seizures",
+      "direction": "up",
+      "magnitude": 3,
+      "studied_as": "not_specified",
+      "evidence": "established",
+      "texts": {
+        "es": {
+          "adult": "Aparecen convulsiones, temperatura corporal muy alta y ritmo cardíaco irregular. Es una sobredosis y puede causar la muerte.",
+          "child": "¡Alerta máxima! Con tanta cantidad el cuerpo convulsiona y se apaga. Esta droga puede matar."
+        },
+        "en": {
+          "adult": "Seizures, very high body temperature and an irregular heart rhythm appear. This is an overdose and can cause death.",
+          "child": "Red alert! With this much the body has seizures and shuts down. This drug can kill."
+        }
+      },
+      "sources": [
+        "https://medlineplus.gov/ency/article/000946.htm"
+      ],
+      "notes": "In the game, the extract of coca leaf stands for cocaine, the alkaloid extracted from it. The sources describe cocaine as a drug, not a preparation made at home."
     }
   ],
   "myths": [
@@ -163,6 +248,23 @@
       },
       "sources": [
         "https://www.who.int/news/item/10-12-2025-who-expert-committee-concludes-critical-review-of-coca-leaf--recommends-maintaining-current-controls"
+      ]
+    },
+    {
+      "condition": "addiction",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "El uso repetido de cocaína puede llevar a la adicción, un trastorno crónico del cerebro, y a necesitar cada vez más para sentir lo mismo.",
+          "child": "Esta droga atrapa: quien la usa muchas veces después no puede dejarla."
+        },
+        "en": {
+          "adult": "Repeated use of cocaine can lead to addiction, a chronic brain disorder, and to needing more and more for the same effect.",
+          "child": "This drug traps people: someone who uses it many times cannot stop afterwards."
+        }
+      },
+      "sources": [
+        "https://medlineplus.gov/cocaine.html"
       ]
     }
   ]

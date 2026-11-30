@@ -44,7 +44,7 @@
   "studied_as.supplement": "a supplement",
   "studied_as.topical_product": "a product for the skin",
   "studied_as.inhaled": "an inhaled product",
-  "studied_as.not_specified": "not specified",
+  "studied_as_unknown": "The source does not say in what form it was studied.",
   "tool.mortar": "Mortar",
   "tool.doser": "Doser",
   "tool.extractor": "Extractor and still",

@@ -44,7 +44,7 @@
   "studied_as.supplement": "suplemento",
   "studied_as.topical_product": "producto para la piel",
   "studied_as.inhaled": "producto inhalado",
-  "studied_as.not_specified": "no especificado",
+  "studied_as_unknown": "La fuente no aclara en qué forma se estudió.",
   "tool.mortar": "Mortero",
   "tool.doser": "Dosificador",
   "tool.extractor": "Extractor y destilador",

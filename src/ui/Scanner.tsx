@@ -37,7 +37,9 @@ export function Scanner({ result, plant, language, mode }: Props) {
               <p className="provenance">
                 {t(language, `system.${effect.system}`)} {effect.direction === "up" ? "▲" : "▼"}{" "}
                 {effect.magnitude}. {t(language, `evidence.${effect.evidence}`)}.{" "}
-                {t(language, "studied_as_label")} {t(language, `studied_as.${effect.studied_as}`)}.
+                {effect.studied_as === "not_specified"
+                  ? t(language, "studied_as_unknown")
+                  : `${t(language, "studied_as_label")} ${t(language, `studied_as.${effect.studied_as}`)}.`}
                 {(effect.part || plant) && (
                   <>
                     {" "}

@@ -445,6 +445,35 @@ select {
       opacity: 0;
     }
   }
+
+  /* The body flickers like a failing lamp before it goes grey. */
+  .test-body.is-shut-down .figure {
+    animation: power-down 1200ms ease-out both;
+  }
+
+  @keyframes power-down {
+    0% {
+      opacity: 1;
+      filter: grayscale(0);
+    }
+    18% {
+      opacity: 0.55;
+    }
+    30% {
+      opacity: 1;
+    }
+    46% {
+      opacity: 0.5;
+      filter: grayscale(0.4);
+    }
+    58% {
+      opacity: 0.9;
+    }
+    100% {
+      opacity: 0.45;
+      filter: grayscale(1);
+    }
+  }
 }
 
 /* ---------- Broti and the notebook */
