@@ -280,6 +280,16 @@ select {
   color: var(--umber);
 }
 
+.facts {
+  display: block;
+  font-size: var(--step--1);
+  color: var(--umber);
+}
+
+.plate .facts {
+  margin-top: 0.35rem;
+}
+
 .controls {
   display: grid;
   gap: 0.9rem;

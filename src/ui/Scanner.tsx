@@ -1,15 +1,18 @@
 import type { ExperimentResult } from "../engine/game";
-import type { Language, Mode } from "../engine/types";
+import type { Language, Mode, Plant } from "../engine/types";
 import { t } from "../locales";
+import { partNames } from "./facts";
 
 interface Props {
   result: ExperimentResult | null;
+  /** The plant that was tested, so each note can say which part acted. */
+  plant?: Plant;
   language: Language;
   mode: Mode;
 }
 
 /** Broti's notes: what the scanner saw in the last experiment. */
-export function Scanner({ result, language, mode }: Props) {
+export function Scanner({ result, plant, language, mode }: Props) {
   const done = result?.ok ? result : null;
   const empty = done && done.effects.length === 0 && done.myths.length === 0;
 
@@ -35,6 +38,13 @@ export function Scanner({ result, language, mode }: Props) {
                 {t(language, `system.${effect.system}`)} {effect.direction === "up" ? "▲" : "▼"}{" "}
                 {effect.magnitude}. {t(language, `evidence.${effect.evidence}`)}.{" "}
                 {t(language, "studied_as_label")} {t(language, `studied_as.${effect.studied_as}`)}.
+                {(effect.part || plant) && (
+                  <>
+                    {" "}
+                    {t(language, "part_label")}:{" "}
+                    {partNames(language, effect.part ? [effect.part] : plant!.parts_used)}.
+                  </>
+                )}
               </p>
             </li>
           ))}

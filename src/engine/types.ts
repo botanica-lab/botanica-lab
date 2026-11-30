@@ -40,10 +40,26 @@ export type BodySystem =
   | "metabolic"
   | "immune";
 
+export type PlantPart =
+  | "leaf"
+  | "flower"
+  | "root"
+  | "rhizome"
+  | "bulb"
+  | "bark"
+  | "seed"
+  | "fruit"
+  | "stem"
+  | "gel"
+  | "latex"
+  | "whole_plant";
+
 export interface Effect {
   id: string;
   type: "benefit" | "adverse" | "neutral";
   preparation: Preparation[];
+  /** Set when the plant has several parts that act differently. */
+  part?: PlantPart;
   dose: Dose;
   system: BodySystem;
   variable: string;
@@ -87,7 +103,7 @@ export interface Plant {
   name: Localized;
   scientific_name: string;
   kind: string;
-  parts_used: string[];
+  parts_used: PlantPart[];
   compounds?: string[];
   unlock_order: number;
   effects: Effect[];

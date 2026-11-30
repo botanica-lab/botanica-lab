@@ -18,6 +18,7 @@ import type { Dose, Language, Mode, Preparation } from "../engine/types";
 import { detectLanguage, t } from "../locales";
 import { Encyclopedia } from "./Encyclopedia";
 import { roman } from "./roman";
+import { PlantFacts } from "./facts";
 import { Scanner } from "./Scanner";
 import { SpecimenArt } from "./SpecimenArt";
 
@@ -147,6 +148,7 @@ export function App() {
                 </span>
                 <strong>{selected.name[language]}</strong>
                 <em>{selected.scientific_name}</em>
+                <PlantFacts plant={selected} language={language} />
                 <span className="tally">
                   {progress(selected, game).found}/{progress(selected, game).total}{" "}
                   {t(language, "discovered")}
@@ -218,7 +220,7 @@ export function App() {
             <Broti growth={growthStage(game)} mood={brotiMood(done)} title="" />
           </button>
           <div className="note" id="broti-note" hidden={!notesOpen}>
-            <Scanner result={result} language={language} mode={mode} />
+            <Scanner result={result} plant={selected} language={language} mode={mode} />
           </div>
         </section>
       </main>

@@ -48,19 +48,7 @@
       "minItems": 1,
       "uniqueItems": true,
       "items": {
-        "enum": [
-          "leaf",
-          "flower",
-          "root",
-          "rhizome",
-          "bulb",
-          "bark",
-          "seed",
-          "fruit",
-          "stem",
-          "gel",
-          "whole_plant"
-        ]
+        "$ref": "#/$defs/part"
       }
     },
     "compounds": {
@@ -299,6 +287,10 @@
             "not_specified"
           ],
           "description": "Form the source studied. The game shows it so that an effect measured with supplements is not presented as proven for food or tea."
+        },
+        "part": {
+          "$ref": "#/$defs/part",
+          "description": "Part of the plant this effect comes from. Set it when the plant has several parts that act differently (aloe gel vs. aloe latex). When omitted, the effect applies to parts_used as a whole."
         }
       }
     },
@@ -399,6 +391,23 @@
           "$ref": "#/$defs/sources"
         }
       }
+    },
+    "part": {
+      "enum": [
+        "leaf",
+        "flower",
+        "root",
+        "rhizome",
+        "bulb",
+        "bark",
+        "seed",
+        "fruit",
+        "stem",
+        "gel",
+        "latex",
+        "whole_plant"
+      ],
+      "description": "A part of the plant."
     }
   }
 }

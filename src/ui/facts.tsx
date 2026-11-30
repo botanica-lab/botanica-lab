@@ -1,0 +1,39 @@
+import type { Language, Plant, PlantPart } from "../engine/types";
+import { t, type UiKey } from "../locales";
+
+function list(language: Language, items: string[]): string {
+  return new Intl.ListFormat(language, { type: "conjunction" }).format(items);
+}
+
+/** "leaf and flower", in the player's language. */
+export function partNames(language: Language, parts: PlantPart[]): string {
+  return list(
+    language,
+    parts.map((part) => t(language, `part.${part}`)),
+  );
+}
+
+/** Compound names are English in the data; untranslated ones are shown as they are. */
+function compoundNames(language: Language, compounds: string[]): string {
+  return list(
+    language,
+    compounds.map(
+      (name) => t(language, `compound.${name.replaceAll(" ", "_")}` as UiKey) ?? name,
+    ),
+  );
+}
+
+/** Which part of the plant is used and what it contains. */
+export function PlantFacts({ plant, language }: { plant: Plant; language: Language }) {
+  return (
+    <span className="facts">
+      {t(language, "used_part_label")}: {partNames(language, plant.parts_used)}.
+      {plant.compounds && plant.compounds.length > 0 && (
+        <>
+          {" "}
+          {t(language, "contains_label")}: {compoundNames(language, plant.compounds)}.
+        </>
+      )}
+    </span>
+  );
+}

@@ -49,6 +49,12 @@ for (const file of files) {
   }
   seenUnlockOrders.set(plant.unlock_order, file);
 
+  for (const effect of plant.effects) {
+    if (effect.part && !plant.parts_used.includes(effect.part)) {
+      report(`effect "${effect.id}" uses part "${effect.part}", which is not in parts_used`);
+    }
+  }
+
   for (const entry of [...plant.effects, ...plant.myths]) {
     if (!entry.id.startsWith(`${plant.id}-`)) {
       report(`entry id "${entry.id}" must start with "${plant.id}-"`);

@@ -1,6 +1,7 @@
 import { progress, unlockedPlants, type GameState } from "../engine/game";
 import type { Language, Mode, Plant } from "../engine/types";
 import { t } from "../locales";
+import { PlantFacts } from "./facts";
 import { roman } from "./roman";
 
 interface Props {
@@ -41,6 +42,7 @@ export function Encyclopedia({ plants, game, language, mode }: Props) {
                     {found}/{total} {t(language, "discovered")}
                   </span>
                 </h3>
+                <PlantFacts plant={plant} language={language} />
                 <ul>
                   {plant.effects
                     .filter((effect) => known.has(effect.id))
