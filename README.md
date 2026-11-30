@@ -10,7 +10,7 @@ You play as **Broti**, a small botanist robot with a sprout growing on its head.
 
 ## Status
 
-Early development. There is no playable game yet: the repository holds the data format, the first plant file and a placeholder screen that lists the plants.
+Early development. There is no playable game yet: the repository holds the data format, the first plant file and a plain lab screen where the discovery loop already works.
 
 ## How it works
 
@@ -42,6 +42,7 @@ You need Node.js 22 or newer.
 npm install
 npm run dev        # start the game at http://localhost:5173
 npm run validate   # check every plant file against the schema
+npm test           # run the engine tests
 npm run build      # type-check and build for production
 ```
 

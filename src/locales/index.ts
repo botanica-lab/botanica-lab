@@ -12,5 +12,6 @@ export function t(language: Language, key: UiKey): string {
 }
 
 export function detectLanguage(): Language {
-  return navigator.language.toLowerCase().startsWith("es") ? "es" : "en";
+  const browserLanguage = globalThis.navigator?.language ?? "en";
+  return browserLanguage.toLowerCase().startsWith("es") ? "es" : "en";
 }

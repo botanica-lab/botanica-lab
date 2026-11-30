@@ -10,7 +10,7 @@ Jugás como **Broti**, un pequeño robot botánico con un brote creciendo en la 
 
 ## Estado
 
-Desarrollo inicial. Todavía no hay un juego jugable: el repositorio tiene el formato de datos, la primera ficha de planta y una pantalla provisoria que lista las plantas.
+Desarrollo inicial. Todavía no hay un juego jugable: el repositorio tiene el formato de datos, la primera ficha de planta y una pantalla de laboratorio sin diseño donde el loop de descubrimiento ya funciona.
 
 ## Cómo funciona
 
@@ -42,6 +42,7 @@ Necesitás Node.js 22 o más nuevo.
 npm install
 npm run dev        # abre el juego en http://localhost:5173
 npm run validate   # revisa cada ficha de planta contra el esquema
+npm test           # corre los tests del motor
 npm run build      # chequea tipos y arma la versión de producción
 ```
 
