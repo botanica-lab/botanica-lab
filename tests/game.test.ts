@@ -7,10 +7,16 @@ import {
   companionsFor,
   discoveredSpeciesCount,
   drugClasses,
+  isComplete,
   newGame,
+  nextTool,
+  overallProgress,
+  plantHoldingTheNext,
   progress,
   unlockedPlants,
   unlockedTools,
+  usedDoses,
+  usedPreparations,
   type GameState,
 } from "../src/engine/game";
 import { deserialize, serialize } from "../src/engine/storage";
@@ -309,5 +315,58 @@ describe("saves from older versions", () => {
       discovered: { ginger: ["ginger-nausea"] },
       interactions: {},
     });
+  });
+});
+
+describe("what the player is working towards", () => {
+  it("names the next tool and how far away it is", () => {
+    expect(nextTool(newGame())).toEqual({ tool: "mortar", needed: 5, have: 0 });
+    expect(nextTool(discoverFiveSpecies())).toEqual({ tool: "doser", needed: 10, have: 5 });
+    expect(nextTool(everySpeciesDiscovered())).toBeNull();
+  });
+
+  it("names the plant that holds the next plate", () => {
+    expect(plantHoldingTheNext(plants, newGame())?.id).toBe("yerba-mate");
+    expect(plantHoldingTheNext(plants, everySpeciesDiscovered())).toBeNull();
+  });
+
+  it("offers no preparation or dose that every plant file ignores", () => {
+    const preparations = usedPreparations(plants);
+    const doses = usedDoses(plants);
+    for (const plant of plants) {
+      for (const entry of [...plant.effects, ...plant.myths]) {
+        for (const preparation of entry.preparation) expect(preparations.has(preparation)).toBe(true);
+      }
+      for (const effect of plant.effects) expect(doses.has(effect.dose)).toBe(true);
+    }
+    expect(doses.has("normal")).toBe(true);
+  });
+
+  it("can be completed: every finding and interaction on file is reachable", () => {
+    let state = everySpeciesDiscovered();
+    expect(isComplete(plants, state)).toBe(false);
+
+    // Try every plant with every preparation, dose and companion until nothing new turns up.
+    let progressed = true;
+    while (progressed) {
+      progressed = false;
+      for (const plant of plants) {
+        for (const preparation of usedPreparations(plants)) {
+          for (const dose of usedDoses(plants)) {
+            const companions = [undefined, ...plant.interactions.map((entry) => entry.with)];
+            for (const companion of companions) {
+              const result = administer(state, plants, plant.id, preparation, dose, companion);
+              if (!result.ok) throw new Error(`${plant.id}: ${result.reason}`);
+              if (result.newlyDiscovered.length > 0 || result.mix?.isNew) progressed = true;
+              state = result.state;
+            }
+          }
+        }
+      }
+    }
+    const overall = overallProgress(plants, state);
+    expect(overall.found).toBe(overall.total);
+    expect(overall.mixed).toBe(overall.mixable);
+    expect(isComplete(plants, state)).toBe(true);
   });
 });

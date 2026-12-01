@@ -1,4 +1,12 @@
-import { progress, unlockedPlants, type GameState } from "../engine/game";
+import {
+  canMix,
+  isComplete,
+  overallProgress,
+  plantHoldingTheNext,
+  progress,
+  unlockedPlants,
+  type GameState,
+} from "../engine/game";
 import type { Language, Mode, Plant } from "../engine/types";
 import { t } from "../locales";
 import { companionName, conditionName, PlantFacts } from "./facts";
@@ -14,10 +22,19 @@ interface Props {
 /** The index of plates: one entry per plant, filled in as findings arrive. */
 export function Encyclopedia({ plants, game, language, mode }: Props) {
   const open = new Set(unlockedPlants(plants, game).map((plant) => plant.id));
+  const overall = overallProgress(plants, game);
+  const holding = plantHoldingTheNext(plants, game);
+  const fill = (text: string, values: Record<string, string | number>) =>
+    text.replace(/\{(\w+)\}/g, (_, key: string) => String(values[key] ?? ""));
 
   return (
     <section className="encyclopedia" aria-labelledby="encyclopedia-heading">
       <h2 id="encyclopedia-heading">{t(language, "encyclopedia_heading")}</h2>
+      <p className="overall">
+        {fill(t(language, "overall_findings"), overall)}
+        {canMix(game) && <>. {fill(t(language, "overall_interactions"), overall)}</>}.
+        {isComplete(plants, game) && <strong> {t(language, "complete")}</strong>}
+      </p>
       <ol>
         {plants.map((plant, index) => {
           const numeral = roman(index + 1);
@@ -25,7 +42,16 @@ export function Encyclopedia({ plants, game, language, mode }: Props) {
             return (
               <li key={plant.id} className="is-locked">
                 <span className="numeral">{numeral}</span>
-                <span>{t(language, "locked_plant")}</span>
+                <span>
+                  {t(language, "locked_plant")}
+                  {/* Only the next plate says how it opens; the rest would repeat it. */}
+                  {holding && index === open.size && (
+                    <>
+                      .{" "}
+                      {fill(t(language, "locked_plant_hint"), { plant: holding.name[language] })}
+                    </>
+                  )}
+                </span>
               </li>
             );
           }

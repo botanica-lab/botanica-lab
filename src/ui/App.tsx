@@ -9,8 +9,12 @@ import {
   canMix,
   companionsFor,
   newGame,
+  nextTool,
+  plantHoldingTheNext,
   progress,
   unlockedPlants,
+  usedDoses,
+  usedPreparations,
   type ExperimentResult,
   type GameState,
 } from "../engine/game";
@@ -70,8 +74,15 @@ export function App() {
   const openPlants = unlockedPlants(plants, game);
   const openIds = new Set(openPlants.map((plant) => plant.id));
   const selected = openPlants.find((plant) => plant.id === plantId) ?? openPlants[0];
-  const preparations = availablePreparations(game);
-  const doses = availableDoses(game);
+  // Preparations and doses no plant file uses are left out: they would always find nothing.
+  const preparations = availablePreparations(game).filter((option) =>
+    usedPreparations(plants).has(option),
+  );
+  const doses = availableDoses(game).filter((option) => usedDoses(plants).has(option));
+  const holding = plantHoldingTheNext(plants, game);
+  const upcomingTool = nextTool(game);
+  const fill = (text: string, values: Record<string, string | number>) =>
+    text.replace(/\{(\w+)\}/g, (_, key: string) => String(values[key] ?? ""));
   const mixing = canMix(game);
   // Only companions with an interaction on file; medicines first, then plants.
   const companions = (selected ? companionsFor(plants, game, selected.id) : [])
@@ -238,6 +249,24 @@ export function App() {
             <button type="button" className="administer" onClick={runExperiment}>
               {t(language, "administer")}
             </button>
+            {(holding || upcomingTool) && (
+              <p className="goals">
+                {holding && (
+                  <span>
+                    {fill(t(language, "goal_next_plant"), { plant: holding.name[language] })}
+                  </span>
+                )}
+                {upcomingTool && (
+                  <span>
+                    {fill(t(language, "goal_next_tool"), {
+                      tool: t(language, `tool.${upcomingTool.tool}`),
+                      needed: upcomingTool.needed,
+                      have: upcomingTool.have,
+                    })}
+                  </span>
+                )}
+              </p>
+            )}
           </div>
         </section>
 
@@ -273,6 +302,7 @@ export function App() {
               result={result}
               plant={selected}
               plants={plants}
+              firstVisit={Object.keys(game.discovered).length === 0}
               language={language}
               mode={mode}
             />

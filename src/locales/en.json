@@ -1,5 +1,11 @@
 {
   "title": "BOTanica: The Plant Lab",
+  "intro_adult_1": "I'm Broti, the botanist of this lab. I study what plants do to the body.",
+  "intro_adult_2": "That is the test body. It reacts like a human body, but it is not a person: we can give it plants without hurting anyone.",
+  "intro_adult_3": "Pick a preparation and run the experiment. What we find goes into the encyclopedia, and each finding opens new plants and tools.",
+  "intro_child_1": "Hi! I'm Broti, a robot botanist. I want to know what plants do to the body.",
+  "intro_child_2": "That is the test body. It reacts like a person's body, but it is not a person, so nobody gets hurt.",
+  "intro_child_3": "Choose how to prepare the plant and press the button. Let's fill the encyclopedia!",
   "broti_greeting": "Hi, I'm Broti. I can't taste anything, so let's find out together what these plants do.",
   "language": "Language",
   "mode": "Mode",
@@ -144,5 +150,11 @@
   "condition.heavy_long_term_use": "Heavy long-term use",
   "condition.recreational_use": "Use to get high",
   "condition.addiction": "Repeated use",
-  "condition.legal_status": "Legal status"
+  "condition.legal_status": "Legal status",
+  "goal_next_plant": "Next plate: opens with a finding in {plant}.",
+  "goal_next_tool": "Next tool: {tool}, at {needed} species with findings (you have {have}).",
+  "locked_plant_hint": "Opens with a finding in {plant}.",
+  "overall_findings": "{found} of {total} findings",
+  "overall_interactions": "{mixed} of {mixable} interactions",
+  "complete": "Encyclopedia complete. Broti is in bloom."
 }

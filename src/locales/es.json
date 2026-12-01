@@ -1,5 +1,11 @@
 {
   "title": "BOTanica: laboratorio de plantas",
+  "intro_adult_1": "Soy Broti, el botánico de este laboratorio. Investigo qué les hacen las plantas al cuerpo.",
+  "intro_adult_2": "Ese es el cuerpo de prueba. Reacciona como un cuerpo humano, pero no es una persona: podemos darle plantas sin lastimar a nadie.",
+  "intro_adult_3": "Elegí una preparación y hacé el experimento. Lo que descubramos queda en la enciclopedia, y cada hallazgo abre plantas y herramientas nuevas.",
+  "intro_child_1": "¡Hola! Soy Broti, un robot botánico. Quiero saber qué le hacen las plantas al cuerpo.",
+  "intro_child_2": "Ese es el cuerpo de prueba. Reacciona como el de una persona, pero no es una persona, así que nadie sale lastimado.",
+  "intro_child_3": "Elegí cómo preparar la planta y tocá el botón. ¡Vamos a llenar la enciclopedia!",
   "broti_greeting": "Hola, soy Broti. No puedo probar nada, así que descubramos juntos qué hacen estas plantas.",
   "language": "Idioma",
   "mode": "Modo",
@@ -144,5 +150,11 @@
   "condition.heavy_long_term_use": "Uso intenso y prolongado",
   "condition.recreational_use": "Uso para drogarse",
   "condition.addiction": "Uso repetido",
-  "condition.legal_status": "Situación legal"
+  "condition.legal_status": "Situación legal",
+  "goal_next_plant": "Próxima lámina: se abre con un hallazgo en {plant}.",
+  "goal_next_tool": "Próxima herramienta: {tool}, con {needed} especies con hallazgos (llevás {have}).",
+  "locked_plant_hint": "Se abre con un hallazgo en {plant}.",
+  "overall_findings": "{found} de {total} hallazgos",
+  "overall_interactions": "{mixed} de {mixable} interacciones",
+  "complete": "Enciclopedia completa. Broti floreció."
 }

@@ -9,12 +9,21 @@ interface Props {
   plant?: Plant;
   /** Every plant, to name a companion that is itself a plant. */
   plants?: Plant[];
+  /** True while the encyclopedia is still empty: Broti introduces the lab. */
+  firstVisit?: boolean;
   language: Language;
   mode: Mode;
 }
 
 /** Broti's notes: what the scanner saw in the last experiment. */
-export function Scanner({ result, plant, plants = [], language, mode }: Props) {
+export function Scanner({
+  result,
+  plant,
+  plants = [],
+  firstVisit = false,
+  language,
+  mode,
+}: Props) {
   const done = result?.ok ? result : null;
   const empty = done && done.effects.length === 0 && done.myths.length === 0;
   const mix = done?.mix ?? null;
@@ -29,7 +38,14 @@ export function Scanner({ result, plant, plants = [], language, mode }: Props) {
           {t(language, "caution_summary")}: {cautions}. {t(language, "caution_summary_more")}
         </p>
       )}
-      {!done && (
+      {!done && firstVisit && (
+        <>
+          <p>{t(language, `intro_${mode}_1`)}</p>
+          <p>{t(language, `intro_${mode}_2`)}</p>
+          <p>{t(language, `intro_${mode}_3`)}</p>
+        </>
+      )}
+      {!done && !firstVisit && (
         <>
           <p>{t(language, "broti_greeting")}</p>
           <p className="hint">{t(language, "scanner_idle")}</p>

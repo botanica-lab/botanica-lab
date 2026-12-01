@@ -329,6 +329,26 @@ select {
   gap: 0.3rem;
 }
 
+/* what the player is working towards */
+.controls .goals {
+  display: grid;
+  gap: 0.2rem;
+  font-size: var(--step--1);
+  font-style: italic;
+  color: var(--umber);
+}
+
+.encyclopedia .overall {
+  margin-bottom: 0.8rem;
+  font-style: italic;
+  color: var(--umber);
+}
+
+.encyclopedia .overall strong {
+  font-style: normal;
+  color: var(--ink);
+}
+
 .controls .companion-empty {
   font-size: var(--step--1);
   font-style: italic;
@@ -681,6 +701,11 @@ select {
 .provenance {
   font-size: var(--step--1);
   color: var(--umber);
+}
+
+/* Broti's notes read as separate thoughts */
+.scanner > p + p {
+  margin-top: 0.6rem;
 }
 
 /* who should take care with the plant, in one line */

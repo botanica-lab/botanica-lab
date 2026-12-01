@@ -90,6 +90,64 @@ export function availableDoses(state: GameState): Dose[] {
   return unlockedTools(state).includes("doser") ? ["low", "normal", "high"] : ["normal"];
 }
 
+/** The next tool to unlock and how far away it is, or `null` once all are open. */
+export function nextTool(state: GameState): { tool: Tool; needed: number; have: number } | null {
+  const have = discoveredSpeciesCount(state);
+  const pending = (Object.keys(TOOL_THRESHOLDS) as Tool[])
+    .filter((tool) => TOOL_THRESHOLDS[tool] > have)
+    .sort((a, b) => TOOL_THRESHOLDS[a] - TOOL_THRESHOLDS[b]);
+  return pending.length > 0 ? { tool: pending[0], needed: TOOL_THRESHOLDS[pending[0]], have } : null;
+}
+
+/** The open plant that still needs a finding before the next plate opens, if any is locked. */
+export function plantHoldingTheNext(plants: Plant[], state: GameState): Plant | null {
+  const open = unlockedPlants(plants, state);
+  return open.length < plants.length ? open[open.length - 1] : null;
+}
+
+/** Findings and interactions across every plant. */
+export function overallProgress(
+  plants: Plant[],
+  state: GameState,
+): { found: number; total: number; mixed: number; mixable: number } {
+  let found = 0;
+  let total = 0;
+  let mixed = 0;
+  let mixable = 0;
+  for (const plant of plants) {
+    const own = progress(plant, state);
+    found += own.found;
+    total += own.total;
+    mixed += (state.interactions[plant.id] ?? []).length;
+    mixable += plant.interactions.length;
+  }
+  return { found, total, mixed, mixable };
+}
+
+/** True once every finding and every interaction on file is in the encyclopedia. */
+export function isComplete(plants: Plant[], state: GameState): boolean {
+  const { found, total, mixed, mixable } = overallProgress(plants, state);
+  return total > 0 && found === total && mixed === mixable;
+}
+
+/** Preparations that at least one plant file uses, so no button leads nowhere. */
+export function usedPreparations(plants: Plant[]): Set<Preparation> {
+  const used = new Set<Preparation>();
+  for (const plant of plants) {
+    for (const entry of [...plant.effects, ...plant.myths]) {
+      for (const preparation of entry.preparation) used.add(preparation);
+    }
+  }
+  return used;
+}
+
+/** Doses that matter: `normal`, plus any dose an effect on file asks for. */
+export function usedDoses(plants: Plant[]): Set<Dose> {
+  const used = new Set<Dose>(["normal"]);
+  for (const plant of plants) for (const effect of plant.effects) used.add(effect.dose);
+  return used;
+}
+
 export function canMix(state: GameState): boolean {
   return unlockedTools(state).includes("mixer");
 }
