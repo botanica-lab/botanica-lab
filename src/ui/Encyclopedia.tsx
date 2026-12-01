@@ -1,7 +1,7 @@
 import { progress, unlockedPlants, type GameState } from "../engine/game";
 import type { Language, Mode, Plant } from "../engine/types";
 import { t } from "../locales";
-import { companionName, PlantFacts } from "./facts";
+import { companionName, conditionName, PlantFacts } from "./facts";
 import { roman } from "./roman";
 
 interface Props {
@@ -78,6 +78,17 @@ export function Encyclopedia({ plants, game, language, mode }: Props) {
                         </a>
                       </li>
                     ))}
+                  {/* Cautions are not something to discover: they show as soon as the plant is open. */}
+                  {plant.cautions.map((caution) => (
+                    <li key={caution.condition} className="caution">
+                      {t(language, "caution_label")} (
+                      {conditionName(language, caution.condition).toLowerCase()}):{" "}
+                      {caution.texts[language][mode]}{" "}
+                      <a href={caution.sources[0]} target="_blank" rel="noreferrer">
+                        {t(language, `severity.${caution.severity}`)}
+                      </a>
+                    </li>
+                  ))}
                 </ul>
               </div>
             </li>

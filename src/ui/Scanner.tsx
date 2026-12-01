@@ -1,7 +1,7 @@
 import type { ExperimentResult } from "../engine/game";
 import type { Language, Mode, Plant } from "../engine/types";
 import { t } from "../locales";
-import { companionName, partNames } from "./facts";
+import { cautionSummary, companionName, partNames } from "./facts";
 
 interface Props {
   result: ExperimentResult | null;
@@ -19,10 +19,16 @@ export function Scanner({ result, plant, plants = [], language, mode }: Props) {
   const empty = done && done.effects.length === 0 && done.myths.length === 0;
   const mix = done?.mix ?? null;
   const mixedWith = mix ? companionName(language, mix.companion, plants) : "";
+  const cautions = done && plant ? cautionSummary(language, plant) : "";
 
   return (
     <div className="scanner" aria-live="polite">
       <h2>{t(language, "scanner_heading")}</h2>
+      {cautions !== "" && (
+        <p className="caution-summary">
+          {t(language, "caution_summary")}: {cautions}. {t(language, "caution_summary_more")}
+        </p>
+      )}
       {!done && (
         <>
           <p>{t(language, "broti_greeting")}</p>

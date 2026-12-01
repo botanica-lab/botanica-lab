@@ -2,7 +2,7 @@ import type { Dose, Preparation } from "./types";
 
 // Tunable progression rules. Change numbers here, not in the engine.
 
-export type Tool = "mortar" | "doser" | "extractor" | "mixer" | "patients";
+export type Tool = "mortar" | "doser" | "extractor" | "mixer";
 
 /** Number of discovered species needed to unlock each tool. */
 export const TOOL_THRESHOLDS: Record<Tool, number> = {
@@ -10,7 +10,6 @@ export const TOOL_THRESHOLDS: Record<Tool, number> = {
   doser: 10,
   extractor: 12,
   mixer: 15,
-  patients: 25,
 };
 
 /** Tool a preparation needs. `null` means available from the start. */
@@ -31,3 +30,10 @@ export const SHUTDOWN_MAGNITUDE = 3;
 
 /** Myths revealed per experiment, so they surface one at a time. */
 export const MYTHS_PER_EXPERIMENT = 1;
+
+/**
+ * Cautions that describe the plant itself, not a situation of the person
+ * taking it. The scanner leaves them out of its one-line summary; the
+ * encyclopedia shows them like any other caution.
+ */
+export const PLANT_NOTICES: readonly string[] = ["legal_status"];

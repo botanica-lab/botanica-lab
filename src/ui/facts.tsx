@@ -1,4 +1,5 @@
 import type { Language, Plant, PlantPart } from "../engine/types";
+import { PLANT_NOTICES } from "../engine/rules";
 import { t, type UiKey } from "../locales";
 
 function list(language: Language, items: string[]): string {
@@ -43,4 +44,16 @@ export function companionName(language: Language, companion: string, plants: Pla
   const plant = plants.find((candidate) => candidate.id === companion);
   if (plant) return plant.name[language];
   return t(language, `companion.${companion}` as UiKey) ?? companion;
+}
+
+export function conditionName(language: Language, condition: string): string {
+  return t(language, `condition.${condition}` as UiKey) ?? condition;
+}
+
+/** "pregnancy, breastfeeding and high blood pressure": who should take care with this plant. */
+export function cautionSummary(language: Language, plant: Plant): string {
+  const conditions = plant.cautions
+    .filter((caution) => !PLANT_NOTICES.includes(caution.condition))
+    .map((caution) => conditionName(language, caution.condition).toLowerCase());
+  return list(language, conditions);
 }

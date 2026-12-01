@@ -30,7 +30,12 @@ export function deserialize(text: string | null): GameState {
   try {
     const parsed: unknown = JSON.parse(text);
     if (!isSavedGame(parsed)) return newGame();
-    return { ...parsed, interactions: parsed.interactions ?? {} };
+    // Copy field by field: a save may carry tables from features that were removed.
+    return {
+      version: 1,
+      discovered: parsed.discovered,
+      interactions: parsed.interactions ?? {},
+    };
   } catch {
     return newGame();
   }

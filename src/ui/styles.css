@@ -683,6 +683,16 @@ select {
   color: var(--umber);
 }
 
+/* who should take care with the plant, in one line */
+.caution-summary {
+  margin-bottom: 0.8rem;
+  padding-bottom: 0.6rem;
+  border-bottom: var(--line);
+  font-size: var(--step--1);
+  font-style: italic;
+  color: var(--umber);
+}
+
 /* what the mixer found, set apart from the plant's own effects */
 .mix {
   margin-bottom: 0.9rem;

@@ -299,3 +299,15 @@ describe("the mixer", () => {
     });
   });
 });
+
+describe("saves from older versions", () => {
+  it("drop tables from features that no longer exist", () => {
+    const old =
+      '{"version":1,"discovered":{"ginger":["ginger-nausea"]},"interactions":{},"cautions":{"licorice":["hypertension"]}}';
+    expect(deserialize(old)).toEqual({
+      version: 1,
+      discovered: { ginger: ["ginger-nausea"] },
+      interactions: {},
+    });
+  });
+});

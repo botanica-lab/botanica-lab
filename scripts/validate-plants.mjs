@@ -73,6 +73,15 @@ for (const file of files) {
     }
   }
 
+  // The encyclopedia names each caution's condition, so it needs a text in every language.
+  for (const caution of plant.cautions) {
+    for (const [language, table] of Object.entries(locales)) {
+      if (!table[`condition.${caution.condition}`]) {
+        report(`caution "${caution.condition}" has no "condition.${caution.condition}" text in ${language}.json`);
+      }
+    }
+  }
+
   for (const entry of [...plant.effects, ...plant.myths]) {
     if (!entry.id.startsWith(`${plant.id}-`)) {
       report(`entry id "${entry.id}" must start with "${plant.id}-"`);
