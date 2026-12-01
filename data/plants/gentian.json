@@ -1,0 +1,93 @@
+{
+  "id": "gentian",
+  "name": {
+    "es": "Genciana",
+    "en": "Gentian"
+  },
+  "scientific_name": "Gentiana lutea",
+  "kind": "herb",
+  "parts_used": [
+    "root"
+  ],
+  "unlock_order": 59,
+  "effects": [
+    {
+      "id": "gentian-appetite",
+      "type": "benefit",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "dose": "normal",
+      "system": "digestive",
+      "variable": "appetite",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "traditional",
+      "texts": {
+        "es": {
+          "adult": "El apetito vuelve cuando se había perdido por un tiempo. Es un uso tradicional: faltan ensayos clínicos que lo confirmen.",
+          "child": "Vuelven las ganas de comer. Se usa así hace muchísimos años, pero faltan estudios."
+        },
+        "en": {
+          "adult": "Appetite returns after a temporary loss. This is a traditional use: clinical trials to confirm it are lacking.",
+          "child": "The wish to eat comes back. It has been used this way for a very long time, but studies are missing."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/gentianae-radix"
+      ]
+    },
+    {
+      "id": "gentian-indigestion",
+      "type": "benefit",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "dose": "normal",
+      "system": "digestive",
+      "variable": "indigestion",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "traditional",
+      "texts": {
+        "es": {
+          "adult": "Las molestias leves de estómago e intestino, como la mala digestión, se alivian. Es un uso tradicional: faltan ensayos clínicos que lo confirmen.",
+          "child": "La panza pesada se siente mejor. Se usa así hace muchísimos años, pero faltan estudios."
+        },
+        "en": {
+          "adult": "Mild stomach and gut complaints such as indigestion ease. This is a traditional use: clinical trials to confirm it are lacking.",
+          "child": "The heavy tummy feels better. It has been used this way for a very long time, but studies are missing."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/gentianae-radix"
+      ],
+      "notes": "An observational study of 205 patients had no comparison group."
+    }
+  ],
+  "myths": [],
+  "interactions": [],
+  "cautions": [
+    {
+      "condition": "children",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "La monografía europea lo contempla solo para adultos.",
+          "child": "No es para los más chicos."
+        },
+        "en": {
+          "adult": "The European monograph covers it only for adults.",
+          "child": "It is not for the youngest ones."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/gentianae-radix"
+      ]
+    }
+  ]
+}

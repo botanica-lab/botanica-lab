@@ -1,0 +1,83 @@
+{
+  "id": "olive",
+  "name": {
+    "es": "Olivo",
+    "en": "Olive"
+  },
+  "scientific_name": "Olea europaea",
+  "kind": "tree",
+  "parts_used": [
+    "leaf"
+  ],
+  "unlock_order": 60,
+  "effects": [
+    {
+      "id": "olive-water-retention",
+      "type": "benefit",
+      "preparation": [
+        "infusion",
+        "raw"
+      ],
+      "part": "leaf",
+      "dose": "normal",
+      "system": "hepatic_renal",
+      "variable": "urine_output",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "traditional",
+      "texts": {
+        "es": {
+          "adult": "Los riñones eliminan más agua en casos leves de retención de líquido. Antes un médico tiene que descartar algo serio. Es un uso tradicional: faltan ensayos clínicos que lo confirmen.",
+          "child": "El cuerpo hace más pis y se deshincha un poco. Antes hay que ir al médico. Se usa así hace muchísimos años, pero faltan estudios."
+        },
+        "en": {
+          "adult": "The kidneys eliminate more water in mild cases of water retention. A doctor should first rule out serious conditions. This is a traditional use: clinical trials to confirm it are lacking.",
+          "child": "The body makes more pee and the swelling goes down a little. A doctor needs to check first. It has been used this way for a very long time, but studies are missing."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/oleae-folium"
+      ],
+      "notes": "Studies showing increased urine volume were considered, but the data were limited."
+    }
+  ],
+  "myths": [],
+  "interactions": [],
+  "cautions": [
+    {
+      "condition": "heart_or_kidney_disease",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "No debe usarse cuando una enfermedad obliga a tomar menos líquido, como una enfermedad grave del corazón o de los riñones.",
+          "child": "Si el corazón o los riñones están muy enfermos, no hay que usarlo."
+        },
+        "en": {
+          "adult": "It must not be used when a condition calls for reduced fluid intake, such as severe heart or kidney disease.",
+          "child": "If the heart or the kidneys are very sick, it should not be used."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/oleae-folium"
+      ]
+    },
+    {
+      "condition": "children",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "La monografía europea lo contempla solo para adultos.",
+          "child": "No es para los más chicos."
+        },
+        "en": {
+          "adult": "The European monograph covers it only for adults.",
+          "child": "It is not for the youngest ones."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/oleae-folium"
+      ]
+    }
+  ]
+}

@@ -22,7 +22,12 @@ Open an issue or pull request that names the plant, the field, what is wrong, an
 ## Accepted sources
 
 - Public health bodies: NCCIH, MedlinePlus, EMA and WHO herbal monographs, ANMAT.
+- Other NIH references: the Office of Dietary Supplements fact sheets, LiverTox for liver injury, LactMed for breastfeeding.
+- Official pharmacopoeias and their herbal formularies, such as the Farmacopea Argentina and the Farmacopeia Brasileira.
+- Poison control centers, for toxic and psychoactive plants.
 - Systematic reviews and clinical practice guidelines.
+
+An EMA monograph says whether a use is well established or traditional. Use `established` for the first and `traditional` for the second.
 
 Not accepted: blogs, supplement shops, "natural medicine" sites, or a single small study.
 

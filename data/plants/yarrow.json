@@ -1,0 +1,194 @@
+{
+  "id": "yarrow",
+  "name": {
+    "es": "Milenrama",
+    "en": "Yarrow"
+  },
+  "scientific_name": "Achillea millefolium",
+  "kind": "herb",
+  "parts_used": [
+    "leaf",
+    "flower",
+    "stem"
+  ],
+  "unlock_order": 58,
+  "effects": [
+    {
+      "id": "yarrow-appetite",
+      "type": "benefit",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "dose": "normal",
+      "system": "digestive",
+      "variable": "appetite",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "traditional",
+      "texts": {
+        "es": {
+          "adult": "El apetito vuelve cuando se había perdido por un tiempo. Es un uso tradicional: faltan ensayos clínicos que lo confirmen.",
+          "child": "Vuelven las ganas de comer. Se usa así hace muchísimos años, pero faltan estudios."
+        },
+        "en": {
+          "adult": "Appetite returns after a temporary loss. This is a traditional use: clinical trials to confirm it are lacking.",
+          "child": "The wish to eat comes back. It has been used this way for a very long time, but studies are missing."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/millefolii-herba"
+      ]
+    },
+    {
+      "id": "yarrow-bloating",
+      "type": "benefit",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "dose": "normal",
+      "system": "digestive",
+      "variable": "bloating",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "traditional",
+      "texts": {
+        "es": {
+          "adult": "Los problemas digestivos leves, como hinchazón y gases, se alivian. Es un uso tradicional: faltan ensayos clínicos que lo confirmen.",
+          "child": "La panza hinchada se afloja. Se usa así hace muchísimos años, pero faltan estudios."
+        },
+        "en": {
+          "adult": "Mild digestive problems such as bloating and flatulence ease. This is a traditional use: clinical trials to confirm it are lacking.",
+          "child": "The bloated tummy settles. It has been used this way for a very long time, but studies are missing."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/millefolii-herba"
+      ]
+    },
+    {
+      "id": "yarrow-cramps",
+      "type": "benefit",
+      "preparation": [
+        "infusion"
+      ],
+      "dose": "normal",
+      "system": "reproductive",
+      "variable": "cramps",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "traditional",
+      "texts": {
+        "es": {
+          "adult": "Los cólicos leves de la menstruación se alivian. Es un uso tradicional: faltan ensayos clínicos que lo confirmen.",
+          "child": "Los dolores de panza de esos días aflojan. Se usa así hace muchísimos años, pero faltan estudios."
+        },
+        "en": {
+          "adult": "Minor menstrual cramps ease. This is a traditional use: clinical trials to confirm it are lacking.",
+          "child": "The tummy aches of those days loosen. It has been used this way for a very long time, but studies are missing."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/millefolii-herba"
+      ]
+    },
+    {
+      "id": "yarrow-wounds",
+      "type": "benefit",
+      "preparation": [
+        "topical"
+      ],
+      "dose": "normal",
+      "system": "skin",
+      "variable": "wound_healing",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "topical_product",
+      "evidence": "traditional",
+      "texts": {
+        "es": {
+          "adult": "Las heridas pequeñas y superficiales cicatrizan mejor. Es un uso tradicional: faltan ensayos clínicos que lo confirmen.",
+          "child": "Los raspones chiquitos se curan mejor. Se usa así hace muchísimos años, pero faltan estudios."
+        },
+        "en": {
+          "adult": "Small superficial wounds heal better. This is a traditional use: clinical trials to confirm it are lacking.",
+          "child": "Little scrapes heal better. It has been used this way for a very long time, but studies are missing."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/millefolii-herba"
+      ],
+      "notes": "An infusion applied to the skin with a dressing."
+    },
+    {
+      "id": "yarrow-skin-allergy",
+      "type": "adverse",
+      "preparation": [
+        "topical"
+      ],
+      "dose": "high",
+      "system": "skin",
+      "variable": "allergic_reaction",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "topical_product",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "La piel reacciona con una alergia.",
+          "child": "La piel se pone roja y pica."
+        },
+        "en": {
+          "adult": "The skin has an allergic reaction.",
+          "child": "The skin turns red and itchy."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/millefolii-herba"
+      ],
+      "notes": "The source lists this without a frequency. The high-dose trigger is a game rule."
+    }
+  ],
+  "myths": [],
+  "interactions": [],
+  "cautions": [
+    {
+      "condition": "ragweed_family_allergy",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "No deben usarlo las personas alérgicas a la milenrama u otras plantas de la familia de las asteráceas.",
+          "child": "Si el cuerpo es alérgico a plantas parecidas, no hay que usarlo."
+        },
+        "en": {
+          "adult": "People allergic to yarrow or other plants of the Asteraceae family should not use it.",
+          "child": "If the body is allergic to similar plants, it should not be used."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/millefolii-herba"
+      ]
+    },
+    {
+      "condition": "children",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "La monografía europea lo contempla solo para adultos y mayores de 12 años.",
+          "child": "No es para los más chicos."
+        },
+        "en": {
+          "adult": "The European monograph covers it only for adults and adolescents over 12.",
+          "child": "It is not for the youngest ones."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/millefolii-herba"
+      ]
+    }
+  ]
+}

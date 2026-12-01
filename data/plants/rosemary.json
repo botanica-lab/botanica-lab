@@ -1,0 +1,232 @@
+{
+  "id": "rosemary",
+  "name": {
+    "es": "Romero",
+    "en": "Rosemary"
+  },
+  "scientific_name": "Rosmarinus officinalis",
+  "kind": "shrub",
+  "parts_used": [
+    "leaf"
+  ],
+  "unlock_order": 42,
+  "effects": [
+    {
+      "id": "rosemary-indigestion",
+      "type": "benefit",
+      "preparation": [
+        "infusion"
+      ],
+      "dose": "normal",
+      "system": "digestive",
+      "variable": "indigestion",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "beverage",
+      "evidence": "traditional",
+      "texts": {
+        "es": {
+          "adult": "La mala digestión y los espasmos leves del intestino se alivian. Es un uso tradicional: faltan ensayos clínicos que lo confirmen.",
+          "child": "La panza pesada se siente mejor. Se usa así hace muchísimos años, pero faltan estudios."
+        },
+        "en": {
+          "adult": "Indigestion and mild gut spasms ease. This is a traditional use: clinical trials to confirm it are lacking.",
+          "child": "The heavy tummy feels better. It has been used this way for a very long time, but studies are missing."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/rosmarini-folium"
+      ]
+    },
+    {
+      "id": "rosemary-muscle-pain",
+      "type": "benefit",
+      "preparation": [
+        "topical"
+      ],
+      "dose": "normal",
+      "system": "joints",
+      "variable": "pain",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "topical_product",
+      "evidence": "traditional",
+      "texts": {
+        "es": {
+          "adult": "Los dolores leves de músculos y articulaciones se alivian. Se usa agregado al agua del baño. Es un uso tradicional: faltan ensayos clínicos que lo confirmen.",
+          "child": "Los músculos cansados duelen menos después de un baño con romero. Se usa así hace muchísimos años, pero faltan estudios."
+        },
+        "en": {
+          "adult": "Minor muscle and joint pain eases. It is used as a bath additive. This is a traditional use: clinical trials to confirm it are lacking.",
+          "child": "Tired muscles hurt less after a rosemary bath. It has been used this way for a very long time, but studies are missing."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/rosmarini-folium"
+      ],
+      "notes": "Bath additive. The game maps it to the topical preparation."
+    },
+    {
+      "id": "rosemary-circulation",
+      "type": "benefit",
+      "preparation": [
+        "topical"
+      ],
+      "dose": "normal",
+      "system": "cardiovascular",
+      "variable": "peripheral_circulation",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "topical_product",
+      "evidence": "traditional",
+      "texts": {
+        "es": {
+          "adult": "Los trastornos leves de la circulación en brazos y piernas mejoran. Se usa agregado al agua del baño. Es un uso tradicional: faltan ensayos clínicos que lo confirmen.",
+          "child": "La sangre circula un poco mejor por brazos y piernas. Se usa así hace muchísimos años, pero faltan estudios."
+        },
+        "en": {
+          "adult": "Minor circulation problems in the limbs improve. It is used as a bath additive. This is a traditional use: clinical trials to confirm it are lacking.",
+          "child": "Blood flows a little better through arms and legs. It has been used this way for a very long time, but studies are missing."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/rosmarini-folium"
+      ],
+      "notes": "Bath additive. The game maps it to the topical preparation."
+    },
+    {
+      "id": "rosemary-dermatitis",
+      "type": "adverse",
+      "preparation": [
+        "topical"
+      ],
+      "dose": "high",
+      "system": "skin",
+      "variable": "allergic_reaction",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "topical_product",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "La piel reacciona con una dermatitis de contacto.",
+          "child": "La piel se pone roja y pica."
+        },
+        "en": {
+          "adult": "The skin reacts with contact dermatitis.",
+          "child": "The skin turns red and itchy."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/rosmarini-folium"
+      ],
+      "notes": "The source lists this without a frequency. The high-dose trigger is a game rule."
+    }
+  ],
+  "myths": [],
+  "interactions": [],
+  "cautions": [
+    {
+      "condition": "pregnancy",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "No se recomienda durante el embarazo.",
+          "child": "Si alguien espera un bebé, no hay que usarlo."
+        },
+        "en": {
+          "adult": "It is not recommended during pregnancy.",
+          "child": "If someone is expecting a baby, it should not be used."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/rosmarini-folium"
+      ]
+    },
+    {
+      "condition": "breastfeeding",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "No se recomienda durante la lactancia.",
+          "child": "Mientras se da la teta, no hay que usarlo."
+        },
+        "en": {
+          "adult": "It is not recommended while breastfeeding.",
+          "child": "It should not be used while breastfeeding a baby."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/rosmarini-folium"
+      ]
+    },
+    {
+      "condition": "children",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "La monografía europea lo contempla solo para adultos y mayores de 12 años.",
+          "child": "No es para los más chicos."
+        },
+        "en": {
+          "adult": "The European monograph covers it only for adults and adolescents over 12.",
+          "child": "It is not for the youngest ones."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/rosmarini-folium"
+      ]
+    },
+    {
+      "condition": "bile_duct_disorder",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "No debe usarse con obstrucción de las vías biliares, cálculos u otros trastornos de la vesícula.",
+          "child": "Si la vesícula anda mal o tiene piedritas, no hay que usarlo."
+        },
+        "en": {
+          "adult": "It must not be used with bile duct obstruction, gallstones or other gallbladder disorders.",
+          "child": "If the gallbladder is not working well or has little stones, it should not be used."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/rosmarini-folium"
+      ]
+    },
+    {
+      "condition": "liver_disease",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "No debe usarse con enfermedades del hígado.",
+          "child": "Si el hígado está enfermo, no hay que usarlo."
+        },
+        "en": {
+          "adult": "It must not be used with liver disease.",
+          "child": "If the liver is sick, it should not be used."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/rosmarini-folium"
+      ]
+    },
+    {
+      "condition": "broken_skin",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "No debe aplicarse sobre piel lastimada o irritada.",
+          "child": "Sobre piel lastimada no se pone."
+        },
+        "en": {
+          "adult": "It must not be applied to broken or irritated skin.",
+          "child": "It does not go on hurt skin."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/rosmarini-folium"
+      ]
+    }
+  ]
+}

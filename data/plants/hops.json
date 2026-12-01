@@ -1,0 +1,93 @@
+{
+  "id": "hops",
+  "name": {
+    "es": "Lúpulo",
+    "en": "Hops"
+  },
+  "scientific_name": "Humulus lupulus",
+  "kind": "vine",
+  "parts_used": [
+    "flower"
+  ],
+  "unlock_order": 49,
+  "effects": [
+    {
+      "id": "hops-stress",
+      "type": "benefit",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "dose": "normal",
+      "system": "nervous",
+      "variable": "stress",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "traditional",
+      "texts": {
+        "es": {
+          "adult": "Los síntomas leves de estrés mental se alivian. Es un uso tradicional: faltan ensayos clínicos que lo confirmen.",
+          "child": "El cuerpo se relaja un poco. Se usa así hace muchísimos años, pero faltan estudios."
+        },
+        "en": {
+          "adult": "Mild symptoms of mental stress ease. This is a traditional use: clinical trials to confirm it are lacking.",
+          "child": "The body relaxes a little. It has been used this way for a very long time, but studies are missing."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/lupuli-flos"
+      ]
+    },
+    {
+      "id": "hops-sleep",
+      "type": "benefit",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "dose": "normal",
+      "system": "nervous",
+      "variable": "sleep",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "traditional",
+      "texts": {
+        "es": {
+          "adult": "Conciliar el sueño resulta más fácil. Es un uso tradicional: faltan ensayos clínicos que lo confirmen.",
+          "child": "Al cuerpo le cuesta menos dormirse. Se usa así hace muchísimos años, pero faltan estudios."
+        },
+        "en": {
+          "adult": "Falling asleep gets easier. This is a traditional use: clinical trials to confirm it are lacking.",
+          "child": "The body falls asleep more easily. It has been used this way for a very long time, but studies are missing."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/lupuli-flos"
+      ],
+      "notes": "The clinical studies combined hops with valerian root, so no firm conclusions could be drawn about hops alone."
+    }
+  ],
+  "myths": [],
+  "interactions": [],
+  "cautions": [
+    {
+      "condition": "children",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "La monografía europea lo contempla solo para adultos y mayores de 12 años.",
+          "child": "No es para los más chicos."
+        },
+        "en": {
+          "adult": "The European monograph covers it only for adults and adolescents over 12.",
+          "child": "It is not for the youngest ones."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/lupuli-flos"
+      ]
+    }
+  ]
+}

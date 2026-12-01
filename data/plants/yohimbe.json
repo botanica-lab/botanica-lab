@@ -1,0 +1,260 @@
+{
+  "id": "yohimbe",
+  "name": {
+    "es": "Yohimbe",
+    "en": "Yohimbe"
+  },
+  "scientific_name": "Pausinystalia yohimbe",
+  "kind": "tree",
+  "parts_used": [
+    "bark"
+  ],
+  "compounds": [
+    "yohimbine"
+  ],
+  "unlock_order": 38,
+  "effects": [
+    {
+      "id": "yohimbe-heart-rate",
+      "type": "adverse",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "part": "bark",
+      "dose": "normal",
+      "system": "cardiovascular",
+      "variable": "heart_rate",
+      "direction": "up",
+      "magnitude": 2,
+      "studied_as": "supplement",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "El corazón se acelera y la presión sube.",
+          "child": "¡Uy! El corazón late muy rápido."
+        },
+        "en": {
+          "adult": "The heart races and blood pressure rises.",
+          "child": "Oops! The heart is beating very fast."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/yohimbe"
+      ],
+      "notes": "From a poison control center study of calls about yohimbe products."
+    },
+    {
+      "id": "yohimbe-anxiety",
+      "type": "adverse",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "part": "bark",
+      "dose": "normal",
+      "system": "nervous",
+      "variable": "anxiety",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "supplement",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Aparece ansiedad.",
+          "child": "El cuerpo se pone muy nervioso."
+        },
+        "en": {
+          "adult": "Anxiety appears.",
+          "child": "The body gets very jittery."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/yohimbe"
+      ],
+      "notes": "From a poison control center study of calls about yohimbe products."
+    },
+    {
+      "id": "yohimbe-stomach",
+      "type": "adverse",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "part": "bark",
+      "dose": "normal",
+      "system": "digestive",
+      "variable": "stomach_upset",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "supplement",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Aparecen problemas de estómago.",
+          "child": "La panza se revuelve."
+        },
+        "en": {
+          "adult": "Stomach problems appear.",
+          "child": "The tummy gets upset."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/yohimbe"
+      ],
+      "notes": "From a poison control center study of calls about yohimbe products."
+    },
+    {
+      "id": "yohimbe-severe",
+      "type": "adverse",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "part": "bark",
+      "dose": "high",
+      "system": "cardiovascular",
+      "variable": "irregular_heartbeat",
+      "direction": "up",
+      "magnitude": 3,
+      "studied_as": "supplement",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "El corazón late de forma irregular. La yohimbina se asoció con arritmias, infartos y convulsiones.",
+          "child": "¡Alerta! El corazón perdió el ritmo. Esto es muy peligroso."
+        },
+        "en": {
+          "adult": "The heart beats irregularly. Yohimbine has been linked to irregular heartbeat, heart attacks and seizures.",
+          "child": "Alert! The heart lost its rhythm. This is very dangerous."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/yohimbe"
+      ],
+      "notes": "The source lists this as a side effect without tying it to dose. The high-dose trigger is a game rule."
+    }
+  ],
+  "myths": [
+    {
+      "id": "yohimbe-weight-loss",
+      "claim": {
+        "es": "El yohimbe hace bajar de peso",
+        "en": "Yohimbe makes you lose weight"
+      },
+      "preparation": [
+        "extract"
+      ],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra cambios en el peso. La evidencia no alcanza para sacar conclusiones firmes sobre ningún uso del yohimbe.",
+          "child": "Mi scanner mira el peso y sigue igual."
+        },
+        "en": {
+          "adult": "The scanner registers no change in weight. The evidence is insufficient to draw firm conclusions about any use of yohimbe.",
+          "child": "My scanner checks the weight and it stays the same."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/yohimbe"
+      ]
+    },
+    {
+      "id": "yohimbe-performance",
+      "claim": {
+        "es": "El yohimbe mejora el rendimiento deportivo",
+        "en": "Yohimbe improves athletic performance"
+      },
+      "preparation": [
+        "infusion"
+      ],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra mejoras. La evidencia no alcanza, y la cantidad de yohimbina varía muchísimo entre productos.",
+          "child": "Mi scanner mira los músculos y rinden igual que antes."
+        },
+        "en": {
+          "adult": "The scanner registers no improvement. The evidence is insufficient, and the amount of yohimbine varies widely between products.",
+          "child": "My scanner checks the muscles and they perform the same as before."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/yohimbe"
+      ]
+    }
+  ],
+  "interactions": [
+    {
+      "with": "antidepressant",
+      "outcome": "adds_risk",
+      "texts": {
+        "es": {
+          "adult": "No debe tomarse con antidepresivos inhibidores de la monoaminooxidasa ni con antidepresivos tricíclicos.",
+          "child": "Se lleva muy mal con algunos remedios para la tristeza."
+        },
+        "en": {
+          "adult": "It should not be taken with monoamine oxidase inhibitors or tricyclic antidepressants.",
+          "child": "It clashes badly with some medicines for sadness."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/yohimbe"
+      ]
+    }
+  ],
+  "cautions": [
+    {
+      "condition": "pregnancy",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "Podría no ser seguro tomarlo durante el embarazo.",
+          "child": "Si alguien espera un bebé, no hay que tomarlo."
+        },
+        "en": {
+          "adult": "It might be unsafe to take during pregnancy.",
+          "child": "If someone is expecting a baby, it should not be taken."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/yohimbe"
+      ]
+    },
+    {
+      "condition": "breastfeeding",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "Podría no ser seguro tomarlo durante la lactancia.",
+          "child": "Mientras se da la teta, no hay que tomarlo."
+        },
+        "en": {
+          "adult": "It might be unsafe to take while breastfeeding.",
+          "child": "It should not be taken while breastfeeding a baby."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/yohimbe"
+      ]
+    },
+    {
+      "condition": "legal_status",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "Muchos países restringieron o prohibieron los suplementos de yohimbe. Sus etiquetas suelen ser inexactas.",
+          "child": "En muchos países no se puede vender."
+        },
+        "en": {
+          "adult": "Many countries have restricted or banned yohimbe supplements. Their labels are often inaccurate.",
+          "child": "In many countries it cannot be sold."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/yohimbe"
+      ]
+    }
+  ]
+}

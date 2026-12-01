@@ -1,0 +1,209 @@
+{
+  "id": "senna",
+  "name": {
+    "es": "Sen",
+    "en": "Senna"
+  },
+  "scientific_name": "Senna alexandrina",
+  "kind": "shrub",
+  "parts_used": [
+    "leaf"
+  ],
+  "unlock_order": 51,
+  "effects": [
+    {
+      "id": "senna-constipation",
+      "type": "benefit",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "dose": "normal",
+      "system": "digestive",
+      "variable": "constipation",
+      "direction": "down",
+      "magnitude": 2,
+      "studied_as": "not_specified",
+      "evidence": "established",
+      "texts": {
+        "es": {
+          "adult": "El estreñimiento ocasional se resuelve. En los estudios fue al menos tan eficaz como otros laxantes. Solo para uso corto.",
+          "child": "El intestino trabado se destraba. Esto sí se comprobó en estudios."
+        },
+        "en": {
+          "adult": "Occasional constipation resolves. In studies it was at least as effective as other laxatives. For short-term use only.",
+          "child": "The stuck gut gets moving. This one was confirmed in studies."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/sennae-folium"
+      ],
+      "notes": "Well-established use. Studies were mostly in elderly patients, with senna taken together with fibres."
+    },
+    {
+      "id": "senna-cramps",
+      "type": "adverse",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "dose": "high",
+      "system": "digestive",
+      "variable": "abdominal_pain",
+      "direction": "up",
+      "magnitude": 2,
+      "studied_as": "not_specified",
+      "evidence": "established",
+      "texts": {
+        "es": {
+          "adult": "Aparecen dolor abdominal, espasmos y diarrea.",
+          "child": "¡Uy! Retorcijones y diarrea."
+        },
+        "en": {
+          "adult": "Abdominal pain, spasms and diarrhoea appear.",
+          "child": "Oops! Cramps and diarrhoea."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/sennae-folium"
+      ],
+      "notes": "The source lists this as a side effect without tying it to dose. The high-dose trigger is a game rule."
+    },
+    {
+      "id": "senna-salt-imbalance",
+      "type": "adverse",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "dose": "high",
+      "system": "hepatic_renal",
+      "variable": "fluid_and_salt_balance",
+      "direction": "down",
+      "magnitude": 2,
+      "duration": "weeks",
+      "studied_as": "not_specified",
+      "evidence": "established",
+      "texts": {
+        "es": {
+          "adult": "El cuerpo pierde líquido y sales, y la orina cambia de color. Pasa con el uso prolongado.",
+          "child": "El cuerpo pierde agua y sales que necesita."
+        },
+        "en": {
+          "adult": "The body loses fluid and salts, and the urine changes colour. This happens with long-term use.",
+          "child": "The body loses water and salts it needs."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/sennae-folium"
+      ],
+      "notes": "The source ties this to long-term use; the game shows it at high dose."
+    }
+  ],
+  "myths": [],
+  "interactions": [],
+  "cautions": [
+    {
+      "condition": "long_term_use",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "No debe usarse más de una semana. El uso prolongado de laxantes puede alterar el funcionamiento del intestino y generar dependencia.",
+          "child": "Si se usa mucho tiempo, el intestino se acostumbra y deja de trabajar solo."
+        },
+        "en": {
+          "adult": "It should not be used for more than one week. Long-term laxative use may impair bowel function and cause dependence.",
+          "child": "If used for a long time, the gut gets used to it and stops working on its own."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/sennae-folium"
+      ]
+    },
+    {
+      "condition": "pregnancy",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "No debe usarse durante el embarazo.",
+          "child": "Si alguien espera un bebé, no hay que usarlo."
+        },
+        "en": {
+          "adult": "It must not be used during pregnancy.",
+          "child": "If someone is expecting a baby, it should not be used."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/sennae-folium"
+      ]
+    },
+    {
+      "condition": "breastfeeding",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "No debe usarse durante la lactancia.",
+          "child": "Mientras se da la teta, no hay que usarlo."
+        },
+        "en": {
+          "adult": "It must not be used while breastfeeding.",
+          "child": "It should not be used while breastfeeding a baby."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/sennae-folium"
+      ]
+    },
+    {
+      "condition": "children",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "La monografía europea lo contempla solo para adultos y mayores de 12 años.",
+          "child": "No es para los más chicos."
+        },
+        "en": {
+          "adult": "The European monograph covers it only for adults and adolescents over 12.",
+          "child": "It is not for the youngest ones."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/sennae-folium"
+      ]
+    },
+    {
+      "condition": "bowel_disease",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "No debe usarse con obstrucción o estrechamiento del intestino, apendicitis, enfermedad de Crohn, colitis ulcerosa, dolor abdominal sin causa conocida o deshidratación grave.",
+          "child": "Si el intestino está enfermo o la panza duele sin saber por qué, no hay que usarlo."
+        },
+        "en": {
+          "adult": "It must not be used with intestinal blockage or narrowing, appendicitis, Crohn's disease, ulcerative colitis, unexplained abdominal pain or severe dehydration.",
+          "child": "If the gut is sick or the tummy hurts for no known reason, it should not be used."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/sennae-folium"
+      ]
+    },
+    {
+      "condition": "taking_any_medicine",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "Quien toma ciertos medicamentos tiene que consultarlo antes de usarlo al mismo tiempo.",
+          "child": "Si el cuerpo toma remedios, hay que preguntar antes."
+        },
+        "en": {
+          "adult": "People taking certain medicines should consult a doctor before using it at the same time.",
+          "child": "If the body takes medicines, a doctor should be asked first."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/sennae-folium"
+      ]
+    }
+  ]
+}

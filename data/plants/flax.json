@@ -1,0 +1,187 @@
+{
+  "id": "flax",
+  "name": {
+    "es": "Lino",
+    "en": "Flax"
+  },
+  "scientific_name": "Linum usitatissimum",
+  "kind": "herb",
+  "parts_used": [
+    "seed"
+  ],
+  "compounds": [
+    "alpha-linolenic acid",
+    "lignans"
+  ],
+  "unlock_order": 19,
+  "effects": [
+    {
+      "id": "flax-mucilage-weight",
+      "type": "benefit",
+      "preparation": [
+        "infusion"
+      ],
+      "dose": "normal",
+      "system": "metabolic",
+      "variable": "body_weight",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "supplement",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "El peso corporal baja levemente. Se vio en un solo ensayo, con polvo de mucílago de lino mezclado con agua, en adultos con sobrepeso.",
+          "child": "El cuerpo pierde un poquito de peso. Se vio en un solo estudio."
+        },
+        "en": {
+          "adult": "Body weight drops slightly. This was seen in a single trial of flaxseed mucilage powder mixed with water, in adults with overweight.",
+          "child": "The body loses a tiny bit of weight. It was seen in just one study."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/flaxseed-and-flaxseed-oil"
+      ],
+      "notes": "One clinical trial of flaxseed mucilage powder mixed with water. The game maps it to the infusion."
+    },
+    {
+      "id": "flax-raw-seeds",
+      "type": "adverse",
+      "preparation": [
+        "raw"
+      ],
+      "part": "seed",
+      "dose": "normal",
+      "system": "digestive",
+      "variable": "poisoning",
+      "direction": "up",
+      "magnitude": 2,
+      "studied_as": "food",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Las semillas crudas o inmaduras pueden contener compuestos potencialmente tóxicos. No hay que comerlas así.",
+          "child": "¡Cuidado! Las semillas crudas o verdes pueden tener sustancias que hacen mal."
+        },
+        "en": {
+          "adult": "Raw or unripe seeds may contain potentially toxic compounds. They should not be eaten that way.",
+          "child": "Careful! Raw or unripe seeds can have substances that are harmful."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/flaxseed-and-flaxseed-oil"
+      ],
+      "notes": "The source does not name the organ affected. The game shows it in the digestive system because it is swallowed."
+    },
+    {
+      "id": "flax-bloating",
+      "type": "adverse",
+      "preparation": [
+        "raw",
+        "infusion",
+        "extract"
+      ],
+      "dose": "high",
+      "system": "digestive",
+      "variable": "bloating",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "supplement",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Aparecen hinchazón, sensación de llenura y diarrea.",
+          "child": "¡Uy! Demasiado lino hincha la panza."
+        },
+        "en": {
+          "adult": "Bloating, a feeling of fullness and diarrhea appear.",
+          "child": "Oops! Too much flax bloats the tummy."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/flaxseed-and-flaxseed-oil"
+      ],
+      "notes": "The source ties these effects to higher doses of flaxseed or flaxseed oil."
+    }
+  ],
+  "myths": [
+    {
+      "id": "flax-oil-weight",
+      "claim": {
+        "es": "El aceite de lino hace bajar de peso",
+        "en": "Flaxseed oil makes you lose weight"
+      },
+      "preparation": [
+        "extract"
+      ],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra cambios en el peso. Los suplementos de aceite de lino y el extracto de lignanos no parecen ayudar a bajar de peso.",
+          "child": "Mi scanner mira el peso y sigue igual."
+        },
+        "en": {
+          "adult": "The scanner registers no change in weight. Flaxseed oil supplements and lignan extract do not appear to help with weight loss.",
+          "child": "My scanner checks the weight and it stays the same."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/flaxseed-and-flaxseed-oil"
+      ]
+    }
+  ],
+  "interactions": [
+    {
+      "with": "anticoagulant",
+      "outcome": "adds_risk",
+      "texts": {
+        "es": {
+          "adult": "Podría interactuar con los anticoagulantes y antiagregantes. La fuente lo señala como una posibilidad, sin detallar el efecto.",
+          "child": "Puede llevarse mal con ese remedio. Todavía no se sabe bien cómo."
+        },
+        "en": {
+          "adult": "It might interact with anticoagulant and antiplatelet drugs. The source flags it as a possibility, without detailing the effect.",
+          "child": "It may clash with that medicine. Nobody knows exactly how yet."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/flaxseed-and-flaxseed-oil"
+      ]
+    }
+  ],
+  "cautions": [
+    {
+      "condition": "pregnancy",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "Algunos estudios sugieren que el lino podría no ser seguro durante el embarazo, pero la evidencia no es concluyente.",
+          "child": "Si alguien espera un bebé, no está claro que el lino sea seguro."
+        },
+        "en": {
+          "adult": "Some studies suggest flaxseed may be unsafe during pregnancy, but the evidence is inconclusive.",
+          "child": "If someone is expecting a baby, it is not clear that flax is safe."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/flaxseed-and-flaxseed-oil"
+      ]
+    },
+    {
+      "condition": "breastfeeding",
+      "severity": "unknown",
+      "texts": {
+        "es": {
+          "adult": "Se sabe poco sobre su seguridad durante la lactancia.",
+          "child": "Todavía no se sabe si es seguro mientras se da la teta."
+        },
+        "en": {
+          "adult": "Little is known about its safety while breastfeeding.",
+          "child": "Nobody knows yet if it is safe while breastfeeding."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/flaxseed-and-flaxseed-oil"
+      ]
+    }
+  ]
+}

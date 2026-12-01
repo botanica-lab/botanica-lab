@@ -1,0 +1,291 @@
+{
+  "id": "asian-ginseng",
+  "name": {
+    "es": "Ginseng asiático",
+    "en": "Asian ginseng"
+  },
+  "scientific_name": "Panax ginseng",
+  "kind": "herb",
+  "parts_used": [
+    "root"
+  ],
+  "unlock_order": 28,
+  "effects": [
+    {
+      "id": "asian-ginseng-attention",
+      "type": "benefit",
+      "preparation": [
+        "raw",
+        "infusion",
+        "extract"
+      ],
+      "dose": "normal",
+      "system": "nervous",
+      "variable": "attention",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "La atención, el cálculo y el tiempo de reacción mejoran en adultos de mediana edad. Es poca investigación, y en adultos jóvenes no se vio.",
+          "child": "El cuerpo presta un poco más de atención. Se vio en pocos estudios y solo en adultos grandes."
+        },
+        "en": {
+          "adult": "Attention, arithmetic and reaction time improve in middle-aged adults. The research is small, and it was not seen in young adults.",
+          "child": "The body pays a little more attention. It was seen in a few studies, and only in older adults."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/asian-ginseng"
+      ]
+    },
+    {
+      "id": "asian-ginseng-fatigue",
+      "type": "benefit",
+      "preparation": [
+        "raw",
+        "infusion",
+        "extract"
+      ],
+      "dose": "normal",
+      "system": "nervous",
+      "variable": "fatigue",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "El cansancio general baja un poco. Los estudios no coinciden del todo.",
+          "child": "El cuerpo se siente un poquito menos cansado. Los estudios no se ponen de acuerdo."
+        },
+        "en": {
+          "adult": "General fatigue drops a little. Studies are not in full agreement.",
+          "child": "The body feels a tiny bit less tired. The studies do not all agree."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/asian-ginseng"
+      ]
+    },
+    {
+      "id": "asian-ginseng-blood-sugar",
+      "type": "benefit",
+      "preparation": [
+        "extract"
+      ],
+      "dose": "normal",
+      "system": "metabolic",
+      "variable": "blood_sugar",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "El azúcar en sangre en ayunas baja en personas con prediabetes o diabetes. Sobre el control de la diabetes la evidencia es contradictoria.",
+          "child": "El azúcar de la sangre baja un poco."
+        },
+        "en": {
+          "adult": "Fasting blood sugar drops in people with prediabetes or diabetes. Evidence on diabetes control is conflicting.",
+          "child": "Blood sugar goes down a little."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/asian-ginseng"
+      ],
+      "notes": "The game shows this with the extract only so that each preparation teaches something different; the source does not specify the form."
+    },
+    {
+      "id": "asian-ginseng-insomnia",
+      "type": "adverse",
+      "preparation": [
+        "raw",
+        "infusion",
+        "extract"
+      ],
+      "dose": "high",
+      "system": "nervous",
+      "variable": "sleep",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Aparece insomnio. Es el efecto secundario más común del ginseng asiático.",
+          "child": "¡Uy! El cuerpo no se puede dormir."
+        },
+        "en": {
+          "adult": "Insomnia appears. It is the most common side effect of Asian ginseng.",
+          "child": "Oops! The body cannot fall asleep."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/asian-ginseng"
+      ],
+      "notes": "The source lists this as a side effect without tying it to dose. The high-dose trigger is a game rule."
+    },
+    {
+      "id": "asian-ginseng-topical-burning",
+      "type": "adverse",
+      "preparation": [
+        "topical"
+      ],
+      "dose": "normal",
+      "system": "skin",
+      "variable": "irritation",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "topical_product",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "La piel se irrita y arde. La seguridad del ginseng sobre la piel no está bien establecida.",
+          "child": "La piel arde donde puse el ginseng."
+        },
+        "en": {
+          "adult": "The skin gets irritated and burns. The safety of ginseng on the skin is not well established.",
+          "child": "The skin burns where I put the ginseng."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/asian-ginseng"
+      ],
+      "notes": "The source lists irritation and burning as possible; the game shows them on every topical use."
+    }
+  ],
+  "myths": [
+    {
+      "id": "asian-ginseng-athletic",
+      "claim": {
+        "es": "El ginseng mejora el rendimiento deportivo",
+        "en": "Ginseng improves athletic performance"
+      },
+      "preparation": [
+        "raw",
+        "extract"
+      ],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra cambios en el rendimiento físico. La mayoría de las investigaciones no muestra mejora.",
+          "child": "Mi scanner mira los músculos y rinden igual que antes."
+        },
+        "en": {
+          "adult": "The scanner registers no change in physical performance. Most research shows no improvement.",
+          "child": "My scanner checks the muscles and they perform the same as before."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/asian-ginseng"
+      ]
+    }
+  ],
+  "interactions": [],
+  "cautions": [
+    {
+      "condition": "pregnancy",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "Algunos estudios sugieren que podría no ser seguro durante el embarazo. Uno de sus compuestos causó defectos de nacimiento en animales.",
+          "child": "Si alguien espera un bebé, el ginseng no es buena idea."
+        },
+        "en": {
+          "adult": "Some studies suggest it may be unsafe during pregnancy. One of its compounds caused birth defects in animals.",
+          "child": "If someone is expecting a baby, ginseng is not a good idea."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/asian-ginseng"
+      ]
+    },
+    {
+      "condition": "breastfeeding",
+      "severity": "unknown",
+      "texts": {
+        "es": {
+          "adult": "Se sabe poco sobre su seguridad durante la lactancia.",
+          "child": "Todavía no se sabe si es seguro mientras se da la teta."
+        },
+        "en": {
+          "adult": "Little is known about its safety while breastfeeding.",
+          "child": "Nobody knows yet if it is safe while breastfeeding."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/asian-ginseng"
+      ]
+    },
+    {
+      "condition": "children",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "Algunos expertos recomiendan que no lo usen bebés ni niños.",
+          "child": "No es para bebés ni para chicos."
+        },
+        "en": {
+          "adult": "Some experts recommend against its use by infants and children.",
+          "child": "It is not for babies or kids."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/asian-ginseng"
+      ]
+    },
+    {
+      "condition": "diabetes",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "Puede bajar el azúcar en sangre. Las personas con diabetes tienen que consultarlo antes.",
+          "child": "A los cuerpos con diabetes les puede bajar el azúcar. Hay que preguntarle al médico."
+        },
+        "en": {
+          "adult": "It may lower blood sugar. People with diabetes should consult a provider first.",
+          "child": "In bodies with diabetes it can lower the sugar. A doctor should be asked."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/asian-ginseng"
+      ]
+    },
+    {
+      "condition": "autoimmune_disorder",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "Podría empeorar los trastornos autoinmunes.",
+          "child": "Si las defensas del cuerpo ya atacan por error, puede empeorar."
+        },
+        "en": {
+          "adult": "It may worsen autoimmune disorders.",
+          "child": "If the body's defenses already attack by mistake, it can get worse."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/asian-ginseng"
+      ]
+    },
+    {
+      "condition": "long_term_use",
+      "severity": "unknown",
+      "texts": {
+        "es": {
+          "adult": "Hasta 6 meses parece seguro para la mayoría. La seguridad a largo plazo está en duda.",
+          "child": "Tomarlo durante mucho tiempo no se sabe si es seguro."
+        },
+        "en": {
+          "adult": "Up to 6 months appears safe for most people. Long-term safety is in question.",
+          "child": "Nobody knows if taking it for a long time is safe."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/asian-ginseng"
+      ]
+    }
+  ]
+}

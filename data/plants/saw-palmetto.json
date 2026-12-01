@@ -1,0 +1,160 @@
+{
+  "id": "saw-palmetto",
+  "name": {
+    "es": "Sabal",
+    "en": "Saw palmetto"
+  },
+  "scientific_name": "Serenoa repens",
+  "kind": "shrub",
+  "parts_used": [
+    "fruit"
+  ],
+  "unlock_order": 34,
+  "effects": [
+    {
+      "id": "saw-palmetto-headache",
+      "type": "adverse",
+      "preparation": [
+        "extract"
+      ],
+      "dose": "high",
+      "system": "nervous",
+      "variable": "headache",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "supplement",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Aparecen dolor de cabeza y mareos. Los efectos adversos del sabal son leves y poco frecuentes.",
+          "child": "Al cuerpo le duele un poco la cabeza. Pasa pocas veces."
+        },
+        "en": {
+          "adult": "Headache and dizziness appear. Adverse effects of saw palmetto are mild and infrequent.",
+          "child": "The body has a bit of a headache. It rarely happens."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/saw-palmetto"
+      ],
+      "notes": "The source lists this as a side effect without tying it to dose. The high-dose trigger is a game rule."
+    },
+    {
+      "id": "saw-palmetto-digestive",
+      "type": "adverse",
+      "preparation": [
+        "raw",
+        "extract"
+      ],
+      "dose": "high",
+      "system": "digestive",
+      "variable": "stomach_upset",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "supplement",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Aparecen síntomas digestivos leves.",
+          "child": "¡Uy! Demasiado sabal revuelve la panza."
+        },
+        "en": {
+          "adult": "There are mild digestive symptoms.",
+          "child": "Oops! Too much saw palmetto upsets the tummy."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/saw-palmetto"
+      ],
+      "notes": "The source lists this as a side effect without tying it to dose. The high-dose trigger is a game rule."
+    }
+  ],
+  "myths": [
+    {
+      "id": "saw-palmetto-prostate",
+      "claim": {
+        "es": "El sabal alivia los síntomas de la próstata agrandada",
+        "en": "Saw palmetto relieves the symptoms of an enlarged prostate"
+      },
+      "preparation": [
+        "raw",
+        "extract"
+      ],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra cambios. Una revisión de 27 estudios encontró poco o ningún beneficio, y dos ensayos grandes no vieron mejoras ni triplicando la cantidad habitual.",
+          "child": "Mi scanner no ve cambios. Es lo que más se dice de esta planta, pero estudios muy grandes no lo confirman."
+        },
+        "en": {
+          "adult": "The scanner registers no change. A review of 27 studies found little or no benefit, and two large trials saw no improvement even at triple the usual amount.",
+          "child": "My scanner sees no change. It is the most famous claim about this plant, but very big studies do not confirm it."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/saw-palmetto"
+      ]
+    },
+    {
+      "id": "saw-palmetto-hair",
+      "claim": {
+        "es": "El sabal frena la caída del pelo",
+        "en": "Saw palmetto stops hair loss"
+      },
+      "preparation": [
+        "topical"
+      ],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra cambios en el pelo. Hay unos pocos estudios chicos, demasiado limitados para sacar conclusiones.",
+          "child": "Mi scanner mira el pelo y sigue igual."
+        },
+        "en": {
+          "adult": "The scanner registers no change in the hair. There are a few small studies, too limited to draw conclusions.",
+          "child": "My scanner checks the hair and it stays the same."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/saw-palmetto"
+      ]
+    }
+  ],
+  "interactions": [],
+  "cautions": [
+    {
+      "condition": "pregnancy",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "Podría no ser seguro durante el embarazo.",
+          "child": "Si alguien espera un bebé, no es buena idea."
+        },
+        "en": {
+          "adult": "It may be unsafe during pregnancy.",
+          "child": "If someone is expecting a baby, it is not a good idea."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/saw-palmetto"
+      ]
+    },
+    {
+      "condition": "breastfeeding",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "Podría no ser seguro durante la lactancia.",
+          "child": "Mientras se da la teta, no es buena idea."
+        },
+        "en": {
+          "adult": "It may be unsafe while breastfeeding.",
+          "child": "It is not a good idea while breastfeeding a baby."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/saw-palmetto"
+      ]
+    }
+  ]
+}

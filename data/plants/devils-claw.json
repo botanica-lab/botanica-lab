@@ -1,0 +1,177 @@
+{
+  "id": "devils-claw",
+  "name": {
+    "es": "Harpagofito",
+    "en": "Devil's claw"
+  },
+  "scientific_name": "Harpagophytum procumbens",
+  "kind": "herb",
+  "parts_used": [
+    "root"
+  ],
+  "unlock_order": 50,
+  "effects": [
+    {
+      "id": "devils-claw-joint-pain",
+      "type": "benefit",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "dose": "normal",
+      "system": "joints",
+      "variable": "pain",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "traditional",
+      "texts": {
+        "es": {
+          "adult": "Los dolores leves de articulaciones se alivian. Es un uso tradicional: faltan ensayos clínicos que lo confirmen.",
+          "child": "Las articulaciones duelen un poco menos. Se usa así hace muchísimos años, pero faltan estudios."
+        },
+        "en": {
+          "adult": "Minor joint pain eases. This is a traditional use: clinical trials to confirm it are lacking.",
+          "child": "The joints hurt a little less. It has been used this way for a very long time, but studies are missing."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/harpagophyti-radix"
+      ],
+      "notes": "Most studies on arthritis pain were uncontrolled and lacked a placebo group."
+    },
+    {
+      "id": "devils-claw-bloating",
+      "type": "benefit",
+      "preparation": [
+        "infusion"
+      ],
+      "dose": "normal",
+      "system": "digestive",
+      "variable": "bloating",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "traditional",
+      "texts": {
+        "es": {
+          "adult": "Los trastornos digestivos leves, como hinchazón y gases, se alivian. Es un uso tradicional: faltan ensayos clínicos que lo confirmen.",
+          "child": "La panza hinchada se afloja. Se usa así hace muchísimos años, pero faltan estudios."
+        },
+        "en": {
+          "adult": "Mild digestive disorders such as bloating and flatulence ease. This is a traditional use: clinical trials to confirm it are lacking.",
+          "child": "The bloated tummy settles. It has been used this way for a very long time, but studies are missing."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/harpagophyti-radix"
+      ]
+    },
+    {
+      "id": "devils-claw-appetite",
+      "type": "benefit",
+      "preparation": [
+        "infusion"
+      ],
+      "dose": "normal",
+      "system": "digestive",
+      "variable": "appetite",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "traditional",
+      "texts": {
+        "es": {
+          "adult": "El apetito vuelve cuando se había perdido por un tiempo. Es un uso tradicional: faltan ensayos clínicos que lo confirmen.",
+          "child": "Vuelven las ganas de comer. Se usa así hace muchísimos años, pero faltan estudios."
+        },
+        "en": {
+          "adult": "Appetite returns after a temporary loss. This is a traditional use: clinical trials to confirm it are lacking.",
+          "child": "The wish to eat comes back. It has been used this way for a very long time, but studies are missing."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/harpagophyti-radix"
+      ]
+    },
+    {
+      "id": "devils-claw-stomach",
+      "type": "adverse",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "dose": "high",
+      "system": "digestive",
+      "variable": "stomach_upset",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Aparecen diarrea, náuseas, vómitos y dolor abdominal.",
+          "child": "¡Uy! Demasiado harpagofito revuelve la panza."
+        },
+        "en": {
+          "adult": "There are diarrhoea, nausea, vomiting and abdominal pain.",
+          "child": "Oops! Too much devil's claw upsets the tummy."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/harpagophyti-radix"
+      ],
+      "notes": "The source lists this as a side effect without tying it to dose. The high-dose trigger is a game rule."
+    },
+    {
+      "id": "devils-claw-headache",
+      "type": "adverse",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "dose": "high",
+      "system": "nervous",
+      "variable": "headache",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Aparecen dolor de cabeza y vértigo.",
+          "child": "Al cuerpo le duele la cabeza y todo le da vueltas."
+        },
+        "en": {
+          "adult": "Headache and vertigo appear.",
+          "child": "The body has a headache and everything spins."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/harpagophyti-radix"
+      ],
+      "notes": "The source lists this as a side effect without tying it to dose. The high-dose trigger is a game rule."
+    }
+  ],
+  "myths": [],
+  "interactions": [],
+  "cautions": [
+    {
+      "condition": "children",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "La monografía europea lo contempla solo para adultos.",
+          "child": "No es para los más chicos."
+        },
+        "en": {
+          "adult": "The European monograph covers it only for adults.",
+          "child": "It is not for the youngest ones."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/harpagophyti-radix"
+      ]
+    }
+  ]
+}

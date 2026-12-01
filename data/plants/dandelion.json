@@ -1,0 +1,220 @@
+{
+  "id": "dandelion",
+  "name": {
+    "es": "Diente de león",
+    "en": "Dandelion"
+  },
+  "scientific_name": "Taraxacum officinale",
+  "kind": "herb",
+  "parts_used": [
+    "leaf",
+    "flower",
+    "root"
+  ],
+  "unlock_order": 18,
+  "effects": [
+    {
+      "id": "dandelion-topical-allergy",
+      "type": "adverse",
+      "preparation": [
+        "topical"
+      ],
+      "dose": "normal",
+      "system": "skin",
+      "variable": "allergic_reaction",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "topical_product",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "La piel reacciona con una alergia. Les puede pasar a personas con dermatitis atópica.",
+          "child": "La piel se pone roja y pica. Les pasa a los cuerpos con piel muy sensible."
+        },
+        "en": {
+          "adult": "The skin has an allergic reaction. This can happen in people with atopic dermatitis.",
+          "child": "The skin turns red and itchy. It happens to bodies with very sensitive skin."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/dandelion"
+      ],
+      "notes": "The source says this may happen in people with atopic dermatitis; the game shows it on every topical use."
+    }
+  ],
+  "myths": [
+    {
+      "id": "dandelion-indigestion",
+      "claim": {
+        "es": "El diente de león mejora la digestión",
+        "en": "Dandelion improves digestion"
+      },
+      "preparation": [
+        "raw",
+        "infusion"
+      ],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra cambios. No hay evidencia científica convincente de que el diente de león sirva para alguna condición de salud.",
+          "child": "Mi scanner mira la panza y sigue igual. Los estudios todavía no encontraron nada."
+        },
+        "en": {
+          "adult": "The scanner registers no change. There is no compelling scientific evidence that dandelion helps with any health condition.",
+          "child": "My scanner checks the tummy and it stays the same. Studies have found nothing so far."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/dandelion"
+      ]
+    },
+    {
+      "id": "dandelion-joint-pain",
+      "claim": {
+        "es": "El diente de león alivia el dolor de articulaciones",
+        "en": "Dandelion relieves joint pain"
+      },
+      "preparation": [
+        "topical",
+        "extract"
+      ],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra cambios en las articulaciones. No hay evidencia científica convincente que lo respalde.",
+          "child": "Mi scanner mira las rodillas y siguen igual."
+        },
+        "en": {
+          "adult": "The scanner registers no change in the joints. There is no compelling scientific evidence to support it.",
+          "child": "My scanner checks the knees and they stay the same."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/dandelion"
+      ]
+    }
+  ],
+  "interactions": [
+    {
+      "with": "diabetes-medication",
+      "outcome": "adds_risk",
+      "texts": {
+        "es": {
+          "adult": "Podría interactuar con los medicamentos para la diabetes. La fuente lo señala como una posibilidad, sin detallar el efecto.",
+          "child": "Puede llevarse mal con ese remedio. Todavía no se sabe bien cómo."
+        },
+        "en": {
+          "adult": "It might interact with diabetes medicines. The source flags it as a possibility, without detailing the effect.",
+          "child": "It may clash with that medicine. Nobody knows exactly how yet."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/dandelion"
+      ]
+    },
+    {
+      "with": "anticoagulant",
+      "outcome": "adds_risk",
+      "texts": {
+        "es": {
+          "adult": "Podría interactuar con los anticoagulantes. La fuente lo señala como una posibilidad, sin detallar el efecto.",
+          "child": "Puede llevarse mal con ese remedio. Todavía no se sabe bien cómo."
+        },
+        "en": {
+          "adult": "It might interact with anticoagulants. The source flags it as a possibility, without detailing the effect.",
+          "child": "It may clash with that medicine. Nobody knows exactly how yet."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/dandelion"
+      ]
+    },
+    {
+      "with": "diuretic",
+      "outcome": "adds_risk",
+      "texts": {
+        "es": {
+          "adult": "Podría interactuar con los diuréticos. La fuente lo señala como una posibilidad, sin detallar el efecto.",
+          "child": "Puede llevarse mal con ese remedio. Todavía no se sabe bien cómo."
+        },
+        "en": {
+          "adult": "It might interact with water pills (diuretics). The source flags it as a possibility, without detailing the effect.",
+          "child": "It may clash with that medicine. Nobody knows exactly how yet."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/dandelion"
+      ]
+    }
+  ],
+  "cautions": [
+    {
+      "condition": "pregnancy",
+      "severity": "unknown",
+      "texts": {
+        "es": {
+          "adult": "Se sabe poco sobre su seguridad durante el embarazo en cantidades mayores a las de la comida.",
+          "child": "Todavía no se sabe si es seguro tomar mucho para alguien que espera un bebé."
+        },
+        "en": {
+          "adult": "Little is known about its safety during pregnancy in amounts greater than those found in food.",
+          "child": "Nobody knows yet if a lot of it is safe for someone expecting a baby."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/dandelion"
+      ]
+    },
+    {
+      "condition": "breastfeeding",
+      "severity": "unknown",
+      "texts": {
+        "es": {
+          "adult": "Se sabe poco sobre su seguridad durante la lactancia en cantidades mayores a las de la comida.",
+          "child": "Todavía no se sabe si es seguro tomar mucho mientras se da la teta."
+        },
+        "en": {
+          "adult": "Little is known about its safety while breastfeeding in amounts greater than those found in food.",
+          "child": "Nobody knows yet if a lot of it is safe while breastfeeding."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/dandelion"
+      ]
+    },
+    {
+      "condition": "eczema",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "Aplicado sobre la piel puede provocar una reacción alérgica en personas con dermatitis atópica.",
+          "child": "En cuerpos con piel muy sensible, ponerlo sobre la piel puede dar alergia."
+        },
+        "en": {
+          "adult": "Applied to the skin, it may trigger an allergic reaction in people with atopic dermatitis.",
+          "child": "On bodies with very sensitive skin, putting it on the skin can cause an allergy."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/dandelion"
+      ]
+    },
+    {
+      "condition": "ragweed_family_allergy",
+      "severity": "unknown",
+      "texts": {
+        "es": {
+          "adult": "La evidencia es contradictoria sobre si reaccionan las personas sensibles a plantas emparentadas, como ambrosía, crisantemos, caléndulas y margaritas.",
+          "child": "No está claro si les da alergia a quienes ya son alérgicos a flores parecidas, como las margaritas."
+        },
+        "en": {
+          "adult": "Evidence is conflicting on whether people sensitive to related plants, such as ragweed, chrysanthemums, marigolds and daisies, will react.",
+          "child": "It is not clear whether it bothers bodies already allergic to similar flowers, like daisies."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/dandelion"
+      ]
+    }
+  ]
+}

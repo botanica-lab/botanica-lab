@@ -1,0 +1,139 @@
+{
+  "id": "horsetail",
+  "name": {
+    "es": "Cola de caballo",
+    "en": "Horsetail"
+  },
+  "scientific_name": "Equisetum arvense",
+  "kind": "herb",
+  "parts_used": [
+    "stem"
+  ],
+  "unlock_order": 56,
+  "effects": [
+    {
+      "id": "horsetail-urine",
+      "type": "benefit",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "dose": "normal",
+      "system": "hepatic_renal",
+      "variable": "urine_output",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "traditional",
+      "texts": {
+        "es": {
+          "adult": "La producción de orina aumenta, lo que ayuda a lavar las vías urinarias en molestias leves. Es un uso tradicional: faltan ensayos clínicos que lo confirmen.",
+          "child": "El cuerpo hace más pis. Se usa así hace muchísimos años, pero faltan estudios."
+        },
+        "en": {
+          "adult": "Urine output increases, which helps flush the urinary tract in minor complaints. This is a traditional use: clinical trials to confirm it are lacking.",
+          "child": "The body makes more pee. It has been used this way for a very long time, but studies are missing."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/equiseti-herba"
+      ],
+      "notes": "One small study in healthy volunteers showed a mild diuretic effect."
+    },
+    {
+      "id": "horsetail-wounds",
+      "type": "benefit",
+      "preparation": [
+        "topical"
+      ],
+      "dose": "normal",
+      "system": "skin",
+      "variable": "wound_healing",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "topical_product",
+      "evidence": "traditional",
+      "texts": {
+        "es": {
+          "adult": "Las heridas superficiales cicatrizan mejor. Es un uso tradicional: faltan ensayos clínicos que lo confirmen.",
+          "child": "Los raspones se curan mejor. Se usa así hace muchísimos años, pero faltan estudios."
+        },
+        "en": {
+          "adult": "Superficial wounds heal better. This is a traditional use: clinical trials to confirm it are lacking.",
+          "child": "Scrapes heal better. It has been used this way for a very long time, but studies are missing."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/equiseti-herba"
+      ],
+      "notes": "There are no clinical studies on superficial wounds."
+    },
+    {
+      "id": "horsetail-stomach",
+      "type": "adverse",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "dose": "high",
+      "system": "digestive",
+      "variable": "stomach_upset",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Aparecen molestias leves de estómago e intestino.",
+          "child": "¡Uy! Demasiada cola de caballo revuelve la panza."
+        },
+        "en": {
+          "adult": "There are mild stomach and gut complaints.",
+          "child": "Oops! Too much horsetail upsets the tummy."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/equiseti-herba"
+      ],
+      "notes": "The source lists this as a side effect without tying it to dose. The high-dose trigger is a game rule."
+    }
+  ],
+  "myths": [],
+  "interactions": [],
+  "cautions": [
+    {
+      "condition": "heart_or_kidney_disease",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "No debe usarse cuando una enfermedad obliga a tomar menos líquido, como una enfermedad grave del corazón o de los riñones.",
+          "child": "Si el corazón o los riñones están muy enfermos, no hay que usarlo."
+        },
+        "en": {
+          "adult": "It must not be used when a condition calls for reduced fluid intake, such as severe heart or kidney disease.",
+          "child": "If the heart or the kidneys are very sick, it should not be used."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/equiseti-herba"
+      ]
+    },
+    {
+      "condition": "children",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "La monografía europea lo contempla solo para adultos y mayores de 12 años.",
+          "child": "No es para los más chicos."
+        },
+        "en": {
+          "adult": "The European monograph covers it only for adults and adolescents over 12.",
+          "child": "It is not for the youngest ones."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/equiseti-herba"
+      ]
+    }
+  ]
+}

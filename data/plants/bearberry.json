@@ -1,0 +1,128 @@
+{
+  "id": "bearberry",
+  "name": {
+    "es": "Gayuba",
+    "en": "Bearberry"
+  },
+  "scientific_name": "Arctostaphylos uva-ursi",
+  "kind": "shrub",
+  "parts_used": [
+    "leaf"
+  ],
+  "unlock_order": 55,
+  "effects": [
+    {
+      "id": "bearberry-urinary",
+      "type": "benefit",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "dose": "normal",
+      "system": "hepatic_renal",
+      "variable": "urinary_symptoms",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "traditional",
+      "texts": {
+        "es": {
+          "adult": "Los síntomas de las infecciones urinarias leves y repetidas, como el ardor y las ganas frecuentes de orinar, se alivian. Antes un médico tiene que descartar algo serio. Es un uso tradicional: faltan ensayos clínicos que lo confirmen.",
+          "child": "El ardor al hacer pis molesta menos. Antes hay que ir al médico. Se usa así hace muchísimos años, pero faltan estudios."
+        },
+        "en": {
+          "adult": "Symptoms of mild, recurrent lower urinary tract infections, such as burning and frequent urination, ease. A doctor should first rule out serious conditions. This is a traditional use: clinical trials to confirm it are lacking.",
+          "child": "The burning when peeing bothers less. A doctor needs to check first. It has been used this way for a very long time, but studies are missing."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/uvae-ursi-folium"
+      ],
+      "notes": "Laboratory studies show antibacterial activity. There are no clinical studies of bearberry leaf alone."
+    },
+    {
+      "id": "bearberry-stomach",
+      "type": "adverse",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "dose": "high",
+      "system": "digestive",
+      "variable": "stomach_upset",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Aparecen náuseas, vómitos y dolor de estómago.",
+          "child": "¡Uy! Demasiada gayuba revuelve la panza."
+        },
+        "en": {
+          "adult": "There are nausea, vomiting and stomach ache.",
+          "child": "Oops! Too much bearberry upsets the tummy."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/uvae-ursi-folium"
+      ],
+      "notes": "The source lists this as a side effect without tying it to dose. The high-dose trigger is a game rule."
+    }
+  ],
+  "myths": [],
+  "interactions": [],
+  "cautions": [
+    {
+      "condition": "kidney_disease",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "No debe usarse con trastornos de los riñones.",
+          "child": "Si los riñones están enfermos, no hay que usarla."
+        },
+        "en": {
+          "adult": "It must not be used with kidney disorders.",
+          "child": "If the kidneys are sick, it should not be used."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/uvae-ursi-folium"
+      ]
+    },
+    {
+      "condition": "long_term_use",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "No debe usarse más de una semana.",
+          "child": "Solo se usa unos pocos días."
+        },
+        "en": {
+          "adult": "It should not be used for more than one week.",
+          "child": "It is only used for a few days."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/uvae-ursi-folium"
+      ]
+    },
+    {
+      "condition": "children",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "La monografía europea lo contempla solo para mujeres adultas.",
+          "child": "No es para los más chicos."
+        },
+        "en": {
+          "adult": "The European monograph covers it only for adult women.",
+          "child": "It is not for the youngest ones."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/uvae-ursi-folium"
+      ]
+    }
+  ]
+}

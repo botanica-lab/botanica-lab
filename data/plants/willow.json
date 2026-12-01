@@ -1,0 +1,312 @@
+{
+  "id": "willow",
+  "name": {
+    "es": "Sauce",
+    "en": "Willow"
+  },
+  "scientific_name": "Salix purpurea",
+  "kind": "tree",
+  "parts_used": [
+    "bark"
+  ],
+  "unlock_order": 48,
+  "effects": [
+    {
+      "id": "willow-back-pain",
+      "type": "benefit",
+      "preparation": [
+        "extract"
+      ],
+      "part": "bark",
+      "dose": "normal",
+      "system": "joints",
+      "variable": "back_pain",
+      "direction": "down",
+      "magnitude": 2,
+      "studied_as": "not_specified",
+      "evidence": "established",
+      "texts": {
+        "es": {
+          "adult": "El dolor de la parte baja de la espalda baja. En los estudios clínicos, el extracto seco de corteza funcionó mejor que el placebo.",
+          "child": "El dolor de espalda baja. Esto sí se comprobó en estudios."
+        },
+        "en": {
+          "adult": "Low back pain decreases. In clinical studies, dry bark extract did better than placebo.",
+          "child": "Back pain goes down. This one was confirmed in studies."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/salicis-cortex"
+      ],
+      "notes": "Well-established use, dry extract only, for short-term treatment."
+    },
+    {
+      "id": "willow-joint-pain",
+      "type": "benefit",
+      "preparation": [
+        "infusion"
+      ],
+      "part": "bark",
+      "dose": "normal",
+      "system": "joints",
+      "variable": "pain",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "traditional",
+      "texts": {
+        "es": {
+          "adult": "Los dolores leves de articulaciones se alivian. Es un uso tradicional: faltan ensayos clínicos que lo confirmen.",
+          "child": "Las articulaciones duelen un poco menos. Se usa así hace muchísimos años, pero faltan estudios."
+        },
+        "en": {
+          "adult": "Minor joint pain eases. This is a traditional use: clinical trials to confirm it are lacking.",
+          "child": "The joints hurt a little less. It has been used this way for a very long time, but studies are missing."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/salicis-cortex"
+      ],
+      "notes": "The studies were small and short."
+    },
+    {
+      "id": "willow-fever",
+      "type": "benefit",
+      "preparation": [
+        "infusion"
+      ],
+      "part": "bark",
+      "dose": "normal",
+      "system": "immune",
+      "variable": "fever",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "traditional",
+      "texts": {
+        "es": {
+          "adult": "La fiebre de un resfrío baja. Es un uso tradicional: faltan ensayos clínicos que lo confirmen.",
+          "child": "La fiebre del resfrío baja un poco. Se usa así hace muchísimos años, pero faltan estudios."
+        },
+        "en": {
+          "adult": "The fever of a common cold drops. This is a traditional use: clinical trials to confirm it are lacking.",
+          "child": "The fever of a cold goes down a little. It has been used this way for a very long time, but studies are missing."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/salicis-cortex"
+      ]
+    },
+    {
+      "id": "willow-headache",
+      "type": "benefit",
+      "preparation": [
+        "infusion"
+      ],
+      "part": "bark",
+      "dose": "normal",
+      "system": "nervous",
+      "variable": "headache",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "traditional",
+      "texts": {
+        "es": {
+          "adult": "El dolor de cabeza se alivia. Es un uso tradicional: faltan ensayos clínicos que lo confirmen.",
+          "child": "La cabeza duele menos. Se usa así hace muchísimos años, pero faltan estudios."
+        },
+        "en": {
+          "adult": "Headache eases. This is a traditional use: clinical trials to confirm it are lacking.",
+          "child": "The head hurts less. It has been used this way for a very long time, but studies are missing."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/salicis-cortex"
+      ]
+    },
+    {
+      "id": "willow-stomach",
+      "type": "adverse",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "part": "bark",
+      "dose": "high",
+      "system": "digestive",
+      "variable": "stomach_upset",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Aparecen náuseas, vómitos, dolor abdominal, diarrea y acidez.",
+          "child": "¡Uy! Demasiada corteza de sauce revuelve la panza."
+        },
+        "en": {
+          "adult": "There are nausea, vomiting, abdominal pain, diarrhoea and heartburn.",
+          "child": "Oops! Too much willow bark upsets the tummy."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/salicis-cortex"
+      ],
+      "notes": "The source lists this as a side effect without tying it to dose. The high-dose trigger is a game rule."
+    },
+    {
+      "id": "willow-allergy",
+      "type": "adverse",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "part": "bark",
+      "dose": "high",
+      "system": "skin",
+      "variable": "allergic_reaction",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Aparece una reacción alérgica: sarpullido, picazón o asma.",
+          "child": "Al cuerpo le sale un sarpullido que pica."
+        },
+        "en": {
+          "adult": "An allergic reaction appears: rash, itching or asthma.",
+          "child": "The body gets an itchy rash."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/salicis-cortex"
+      ],
+      "notes": "The source lists this as a side effect without tying it to dose. The high-dose trigger is a game rule."
+    }
+  ],
+  "myths": [],
+  "interactions": [],
+  "cautions": [
+    {
+      "condition": "salicylate_sensitivity",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "No deben usarlo las personas sensibles a los salicilatos, como la aspirina, o a los antiinflamatorios, ni quienes tienen asma por esa sensibilidad.",
+          "child": "Si la aspirina le hace mal al cuerpo, el sauce también."
+        },
+        "en": {
+          "adult": "People sensitive to salicylates such as aspirin, or to anti-inflammatory drugs, or with asthma caused by that sensitivity, should not use it.",
+          "child": "If aspirin is bad for the body, so is willow."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/salicis-cortex"
+      ]
+    },
+    {
+      "condition": "stomach_ulcer",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "No debe usarse con una úlcera de estómago activa.",
+          "child": "Si el estómago tiene una lastimadura, no hay que usarlo."
+        },
+        "en": {
+          "adult": "It must not be used with an active stomach ulcer.",
+          "child": "If the stomach has a sore, it should not be used."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/salicis-cortex"
+      ]
+    },
+    {
+      "condition": "clotting_disorder",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "No debe usarse con trastornos de la coagulación.",
+          "child": "Si la sangre no coagula bien, no hay que usarlo."
+        },
+        "en": {
+          "adult": "It must not be used with clotting disorders.",
+          "child": "If the blood does not clot well, it should not be used."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/salicis-cortex"
+      ]
+    },
+    {
+      "condition": "severe_liver_or_kidney_disease",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "No debe usarse con una falla grave del hígado o de los riñones.",
+          "child": "Si el hígado o los riñones están muy enfermos, no hay que usarlo."
+        },
+        "en": {
+          "adult": "It must not be used with severe liver or kidney dysfunction.",
+          "child": "If the liver or the kidneys are very sick, it should not be used."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/salicis-cortex"
+      ]
+    },
+    {
+      "condition": "glucose_six_phosphate_dehydrogenase_deficiency",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "No debe usarse con deficiencia de glucosa-6-fosfato deshidrogenasa.",
+          "child": "Hay cuerpos a los que les falta una enzima, y con ellos no hay que usarlo."
+        },
+        "en": {
+          "adult": "It must not be used with glucose-6-phosphate dehydrogenase deficiency.",
+          "child": "Some bodies lack a certain enzyme, and it should not be used with them."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/salicis-cortex"
+      ]
+    },
+    {
+      "condition": "pregnancy",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "No debe usarse en el tercer trimestre del embarazo.",
+          "child": "Al final del embarazo, no hay que usarlo."
+        },
+        "en": {
+          "adult": "It must not be used in the third trimester of pregnancy.",
+          "child": "Late in pregnancy, it should not be used."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/salicis-cortex"
+      ]
+    },
+    {
+      "condition": "children",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "La monografía europea lo contempla solo para adultos: no es para niños ni adolescentes.",
+          "child": "No es para los más chicos."
+        },
+        "en": {
+          "adult": "The European monograph covers it only for adults: it is not for children or adolescents.",
+          "child": "It is not for the youngest ones."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/salicis-cortex"
+      ]
+    }
+  ]
+}

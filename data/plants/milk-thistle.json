@@ -1,0 +1,155 @@
+{
+  "id": "milk-thistle",
+  "name": {
+    "es": "Cardo mariano",
+    "en": "Milk thistle"
+  },
+  "scientific_name": "Silybum marianum",
+  "kind": "herb",
+  "parts_used": [
+    "seed"
+  ],
+  "compounds": [
+    "silymarin"
+  ],
+  "unlock_order": 26,
+  "effects": [
+    {
+      "id": "milk-thistle-blood-sugar",
+      "type": "benefit",
+      "preparation": [
+        "extract"
+      ],
+      "dose": "normal",
+      "system": "metabolic",
+      "variable": "blood_sugar",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "supplement",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "El azúcar en sangre mejora en personas con diabetes tipo 2. Son pocos estudios y no está claro que los resultados valgan para todos.",
+          "child": "El azúcar de la sangre baja un poco. Hay pocos estudios todavía."
+        },
+        "en": {
+          "adult": "Blood sugar control improves in people with type 2 diabetes. The studies are few and it is unclear whether the results apply everywhere.",
+          "child": "Blood sugar goes down a little. There are only a few studies so far."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/milk-thistle"
+      ]
+    },
+    {
+      "id": "milk-thistle-bloating",
+      "type": "adverse",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "dose": "high",
+      "system": "digestive",
+      "variable": "bloating",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "supplement",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Aparecen hinchazón, náuseas y gases.",
+          "child": "¡Uy! Demasiado cardo mariano hincha la panza."
+        },
+        "en": {
+          "adult": "Bloating, nausea and gas appear.",
+          "child": "Oops! Too much milk thistle bloats the tummy."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/milk-thistle"
+      ],
+      "notes": "The source lists this as a side effect without tying it to dose. The high-dose trigger is a game rule."
+    }
+  ],
+  "myths": [
+    {
+      "id": "milk-thistle-liver",
+      "claim": {
+        "es": "El cardo mariano protege y limpia el hígado",
+        "en": "Milk thistle protects and cleanses the liver"
+      },
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra cambios en el hígado. Los estudios en enfermedades del hígado dieron resultados contradictorios, y dos ensayos grandes no encontraron beneficio.",
+          "child": "Mi scanner mira el hígado y sigue igual. Es lo que más se dice de esta planta, pero los estudios no lo confirman."
+        },
+        "en": {
+          "adult": "The scanner registers no change in the liver. Studies in liver diseases gave conflicting results, and two large trials found no benefit.",
+          "child": "My scanner checks the liver and it stays the same. It is the most famous claim about this plant, but studies do not confirm it."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/milk-thistle"
+      ]
+    }
+  ],
+  "interactions": [],
+  "cautions": [
+    {
+      "condition": "ragweed_family_allergy",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "Puede causar reacciones alérgicas, sobre todo en personas alérgicas a plantas emparentadas, como ambrosía, crisantemos, caléndulas y margaritas.",
+          "child": "A quienes son alérgicos a flores parecidas, como las margaritas, les puede dar alergia."
+        },
+        "en": {
+          "adult": "It can cause allergic reactions, especially in people allergic to related plants such as ragweed, chrysanthemums, marigolds and daisies.",
+          "child": "Bodies allergic to similar flowers, like daisies, can get an allergy from it."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/milk-thistle"
+      ]
+    },
+    {
+      "condition": "pregnancy",
+      "severity": "unknown",
+      "texts": {
+        "es": {
+          "adult": "Se sabe poco sobre su seguridad durante el embarazo.",
+          "child": "Todavía no se sabe si es seguro para alguien que espera un bebé."
+        },
+        "en": {
+          "adult": "Little is known about its safety during pregnancy.",
+          "child": "Nobody knows yet if it is safe for someone expecting a baby."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/milk-thistle"
+      ]
+    },
+    {
+      "condition": "breastfeeding",
+      "severity": "unknown",
+      "texts": {
+        "es": {
+          "adult": "Se sabe poco sobre su seguridad durante la lactancia.",
+          "child": "Todavía no se sabe si es seguro mientras se da la teta."
+        },
+        "en": {
+          "adult": "Little is known about its safety while breastfeeding.",
+          "child": "Nobody knows yet if it is safe while breastfeeding."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/milk-thistle"
+      ]
+    }
+  ]
+}

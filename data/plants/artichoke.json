@@ -1,0 +1,147 @@
+{
+  "id": "artichoke",
+  "name": {
+    "es": "Alcaucil",
+    "en": "Artichoke"
+  },
+  "scientific_name": "Cynara cardunculus",
+  "kind": "vegetable",
+  "parts_used": [
+    "leaf"
+  ],
+  "unlock_order": 45,
+  "effects": [
+    {
+      "id": "artichoke-indigestion",
+      "type": "benefit",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "part": "leaf",
+      "dose": "normal",
+      "system": "digestive",
+      "variable": "indigestion",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "traditional",
+      "texts": {
+        "es": {
+          "adult": "La mala digestión con sensación de llenura, hinchazón y gases se alivia. Es un uso tradicional: faltan ensayos clínicos que lo confirmen.",
+          "child": "La panza llena e hinchada se siente mejor. Se usa así hace muchísimos años, pero faltan estudios."
+        },
+        "en": {
+          "adult": "Indigestion with fullness, bloating and flatulence eases. This is a traditional use: clinical trials to confirm it are lacking.",
+          "child": "The full, bloated tummy feels better. It has been used this way for a very long time, but studies are missing."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/cynarae-folium"
+      ],
+      "notes": "Small, short studies suggested a benefit but were not firm enough to support conclusions."
+    },
+    {
+      "id": "artichoke-diarrhoea",
+      "type": "adverse",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "part": "leaf",
+      "dose": "high",
+      "system": "digestive",
+      "variable": "stomach_upset",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Aparecen diarrea leve con retorcijones, náuseas y acidez.",
+          "child": "¡Uy! Demasiado alcaucil revuelve la panza."
+        },
+        "en": {
+          "adult": "Mild diarrhoea with cramps, nausea and heartburn appear.",
+          "child": "Oops! Too much artichoke upsets the tummy."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/cynarae-folium"
+      ],
+      "notes": "The source lists this as a side effect without tying it to dose. The high-dose trigger is a game rule."
+    }
+  ],
+  "myths": [],
+  "interactions": [],
+  "cautions": [
+    {
+      "condition": "bile_duct_disorder",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "No debe usarse con obstrucción de las vías biliares, cálculos u otros trastornos de la vesícula.",
+          "child": "Si la vesícula anda mal o tiene piedritas, no hay que usarlo."
+        },
+        "en": {
+          "adult": "It must not be used with bile duct obstruction, gallstones or other gallbladder disorders.",
+          "child": "If the gallbladder is not working well or has little stones, it should not be used."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/cynarae-folium"
+      ]
+    },
+    {
+      "condition": "liver_disease",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "No debe usarse con enfermedades del hígado.",
+          "child": "Si el hígado está enfermo, no hay que usarlo."
+        },
+        "en": {
+          "adult": "It must not be used with liver disease.",
+          "child": "If the liver is sick, it should not be used."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/cynarae-folium"
+      ]
+    },
+    {
+      "condition": "ragweed_family_allergy",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "No deben usarlo las personas alérgicas a las plantas de la familia de las asteráceas.",
+          "child": "Si el cuerpo es alérgico a plantas parecidas, no hay que usarlo."
+        },
+        "en": {
+          "adult": "People allergic to plants of the Asteraceae family should not use it.",
+          "child": "If the body is allergic to similar plants, it should not be used."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/cynarae-folium"
+      ]
+    },
+    {
+      "condition": "children",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "La monografía europea lo contempla solo para adultos y mayores de 12 años.",
+          "child": "No es para los más chicos."
+        },
+        "en": {
+          "adult": "The European monograph covers it only for adults and adolescents over 12.",
+          "child": "It is not for the youngest ones."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/cynarae-folium"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "id": "echinacea",
+  "name": {
+    "es": "Equinácea",
+    "en": "Echinacea"
+  },
+  "scientific_name": "Echinacea purpurea",
+  "kind": "herb",
+  "parts_used": [
+    "root",
+    "flower"
+  ],
+  "unlock_order": 23,
+  "effects": [
+    {
+      "id": "echinacea-cold-risk",
+      "type": "benefit",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "dose": "normal",
+      "system": "immune",
+      "variable": "cold_risk",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "La probabilidad de agarrarse un resfrío baja levemente.",
+          "child": "El cuerpo se resfría un poquito menos seguido."
+        },
+        "en": {
+          "adult": "The chance of catching a cold drops slightly.",
+          "child": "The body catches colds a tiny bit less often."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/echinacea"
+      ]
+    },
+    {
+      "id": "echinacea-stomach",
+      "type": "adverse",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "dose": "high",
+      "system": "digestive",
+      "variable": "stomach_upset",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Aparecen náuseas y dolor de estómago.",
+          "child": "¡Uy! Demasiada equinácea revuelve la panza."
+        },
+        "en": {
+          "adult": "There are nausea and stomach pain.",
+          "child": "Oops! Too much echinacea upsets the tummy."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/echinacea"
+      ],
+      "notes": "The source lists this as a side effect without tying it to dose. The high-dose trigger is a game rule."
+    }
+  ],
+  "myths": [
+    {
+      "id": "echinacea-shortens-cold",
+      "claim": {
+        "es": "La equinácea hace que el resfrío dure menos",
+        "en": "Echinacea makes a cold shorter"
+      },
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra cambios en un resfrío que ya empezó. No está claro que la equinácea lo acorte.",
+          "child": "Si el resfrío ya empezó, mi scanner no ve que se vaya más rápido."
+        },
+        "en": {
+          "adult": "The scanner registers no change in a cold that has already started. It is unclear whether echinacea shortens it.",
+          "child": "If the cold has already started, my scanner does not see it leaving any faster."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/echinacea"
+      ]
+    },
+    {
+      "id": "echinacea-eczema",
+      "claim": {
+        "es": "La equinácea sobre la piel mejora el eczema",
+        "en": "Echinacea on the skin improves eczema"
+      },
+      "preparation": [
+        "topical"
+      ],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra cambios en la piel. No está claro que la equinácea ayude con el eczema.",
+          "child": "La puse sobre la piel y mi scanner no ve cambios."
+        },
+        "en": {
+          "adult": "The scanner registers no change in the skin. It is unclear whether echinacea helps with eczema.",
+          "child": "I put it on the skin and my scanner sees no change."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/echinacea"
+      ]
+    }
+  ],
+  "interactions": [
+    {
+      "with": "immunosuppressant",
+      "outcome": "adds_risk",
+      "texts": {
+        "es": {
+          "adult": "Podría interactuar con los inmunosupresores. La fuente lo señala como una posibilidad, sin detallar el efecto.",
+          "child": "Puede llevarse mal con ese remedio. Todavía no se sabe bien cómo."
+        },
+        "en": {
+          "adult": "It might interact with immunosuppressants. The source flags it as a possibility, without detailing the effect.",
+          "child": "It may clash with that medicine. Nobody knows exactly how yet."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/echinacea"
+      ]
+    },
+    {
+      "with": "caffeine",
+      "outcome": "adds_risk",
+      "texts": {
+        "es": {
+          "adult": "Podría interactuar con la cafeína. La fuente lo señala como una posibilidad, sin detallar el efecto.",
+          "child": "Puede llevarse mal con ese remedio. Todavía no se sabe bien cómo."
+        },
+        "en": {
+          "adult": "It might interact with caffeine. The source flags it as a possibility, without detailing the effect.",
+          "child": "It may clash with that medicine. Nobody knows exactly how yet."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/echinacea"
+      ]
+    }
+  ],
+  "cautions": [
+    {
+      "condition": "children",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "En un ensayo, algunos niños tuvieron sarpullidos, posiblemente por alergia. Las reacciones alérgicas pueden ser graves.",
+          "child": "A algunos chicos les sale un sarpullido por alergia."
+        },
+        "en": {
+          "adult": "In one trial some children developed rashes, possibly from allergy. Allergic reactions can be severe.",
+          "child": "Some kids get a rash from an allergy."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/echinacea"
+      ]
+    },
+    {
+      "condition": "pregnancy",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "Los extractos posiblemente sean seguros hasta 7 días en el primer trimestre. Hay que consultarlo antes.",
+          "child": "Si alguien espera un bebé, tiene que preguntarle antes al médico."
+        },
+        "en": {
+          "adult": "Extracts are possibly safe for up to 7 days in the first trimester. A provider should be consulted first.",
+          "child": "If someone is expecting a baby, they need to ask a doctor first."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/echinacea"
+      ]
+    },
+    {
+      "condition": "breastfeeding",
+      "severity": "unknown",
+      "texts": {
+        "es": {
+          "adult": "Se sabe poco sobre su seguridad durante la lactancia.",
+          "child": "Todavía no se sabe si es seguro mientras se da la teta."
+        },
+        "en": {
+          "adult": "Little is known about its safety while breastfeeding.",
+          "child": "Nobody knows yet if it is safe while breastfeeding."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/echinacea"
+      ]
+    }
+  ]
+}

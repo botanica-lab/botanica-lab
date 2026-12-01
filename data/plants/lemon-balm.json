@@ -1,0 +1,120 @@
+{
+  "id": "lemon-balm",
+  "name": {
+    "es": "Melisa",
+    "en": "Lemon balm"
+  },
+  "scientific_name": "Melissa officinalis",
+  "kind": "herb",
+  "parts_used": [
+    "leaf"
+  ],
+  "unlock_order": 40,
+  "effects": [
+    {
+      "id": "lemon-balm-stress",
+      "type": "benefit",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "dose": "normal",
+      "system": "nervous",
+      "variable": "stress",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "traditional",
+      "texts": {
+        "es": {
+          "adult": "Los síntomas leves de estrés se alivian. Es un uso tradicional: faltan ensayos clínicos que lo confirmen.",
+          "child": "El cuerpo se relaja un poco. Se usa así hace muchísimos años, pero faltan estudios."
+        },
+        "en": {
+          "adult": "Mild symptoms of stress ease. This is a traditional use: clinical trials to confirm it are lacking.",
+          "child": "The body relaxes a little. It has been used this way for a very long time, but studies are missing."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/melissae-folium"
+      ],
+      "notes": "One small study suggested improvement but had design flaws."
+    },
+    {
+      "id": "lemon-balm-sleep",
+      "type": "benefit",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "dose": "normal",
+      "system": "nervous",
+      "variable": "sleep",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "traditional",
+      "texts": {
+        "es": {
+          "adult": "Conciliar el sueño resulta más fácil. Es un uso tradicional: faltan ensayos clínicos que lo confirmen.",
+          "child": "Al cuerpo le cuesta menos dormirse. Se usa así hace muchísimos años, pero faltan estudios."
+        },
+        "en": {
+          "adult": "Falling asleep gets easier. This is a traditional use: clinical trials to confirm it are lacking.",
+          "child": "The body falls asleep more easily. It has been used this way for a very long time, but studies are missing."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/melissae-folium"
+      ]
+    },
+    {
+      "id": "lemon-balm-bloating",
+      "type": "benefit",
+      "preparation": [
+        "infusion"
+      ],
+      "dose": "normal",
+      "system": "digestive",
+      "variable": "bloating",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "traditional",
+      "texts": {
+        "es": {
+          "adult": "La hinchazón y los gases de una mala digestión leve se alivian. Es un uso tradicional: faltan ensayos clínicos que lo confirmen.",
+          "child": "La panza hinchada se afloja. Se usa así hace muchísimos años, pero faltan estudios."
+        },
+        "en": {
+          "adult": "Bloating and wind from mild indigestion ease. This is a traditional use: clinical trials to confirm it are lacking.",
+          "child": "The bloated tummy settles. It has been used this way for a very long time, but studies are missing."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/melissae-folium"
+      ]
+    }
+  ],
+  "myths": [],
+  "interactions": [],
+  "cautions": [
+    {
+      "condition": "children",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "La monografía europea lo contempla solo para adultos y mayores de 12 años.",
+          "child": "No es para los más chicos."
+        },
+        "en": {
+          "adult": "The European monograph covers it only for adults and children over 12.",
+          "child": "It is not for the youngest ones."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/melissae-folium"
+      ]
+    }
+  ]
+}

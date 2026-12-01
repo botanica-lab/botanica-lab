@@ -1,0 +1,270 @@
+{
+  "id": "feverfew",
+  "name": {
+    "es": "Matricaria",
+    "en": "Feverfew"
+  },
+  "scientific_name": "Tanacetum parthenium",
+  "kind": "herb",
+  "parts_used": [
+    "leaf"
+  ],
+  "unlock_order": 31,
+  "effects": [
+    {
+      "id": "feverfew-migraine",
+      "type": "benefit",
+      "preparation": [
+        "raw",
+        "infusion",
+        "extract"
+      ],
+      "dose": "normal",
+      "system": "nervous",
+      "variable": "migraine_frequency",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Las migrañas aparecen menos seguido. Los resultados de los estudios son mixtos.",
+          "child": "Los dolores de cabeza fuertes vienen menos seguido. Los estudios no siempre dan lo mismo."
+        },
+        "en": {
+          "adult": "Migraines come less often. Study results are mixed.",
+          "child": "Strong headaches come less often. The studies do not always agree."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/feverfew"
+      ],
+      "notes": "A 2020 review of 7 small studies with different sources and doses found inconsistent results."
+    },
+    {
+      "id": "feverfew-mouth-sores",
+      "type": "adverse",
+      "preparation": [
+        "raw"
+      ],
+      "part": "leaf",
+      "dose": "normal",
+      "system": "digestive",
+      "variable": "mouth_ulcers",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "food",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Aparecen llagas e irritación en la boca por masticar las hojas frescas.",
+          "child": "¡Ay! Masticar las hojas frescas lastima la boca."
+        },
+        "en": {
+          "adult": "Mouth sores and irritation appear from chewing the fresh leaves.",
+          "child": "Ouch! Chewing the fresh leaves hurts the mouth."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/feverfew"
+      ]
+    },
+    {
+      "id": "feverfew-dermatitis",
+      "type": "adverse",
+      "preparation": [
+        "topical"
+      ],
+      "dose": "normal",
+      "system": "skin",
+      "variable": "irritation",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "topical_product",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "La piel se inflama: queda roja y dolorida.",
+          "child": "La piel quedó roja y duele donde puse la planta."
+        },
+        "en": {
+          "adult": "The skin becomes inflamed: red and sore.",
+          "child": "The skin is red and sore where I put the plant."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/feverfew"
+      ],
+      "notes": "The source says this may happen; the game shows it on every topical use."
+    },
+    {
+      "id": "feverfew-digestive",
+      "type": "adverse",
+      "preparation": [
+        "raw",
+        "infusion",
+        "extract"
+      ],
+      "dose": "high",
+      "system": "digestive",
+      "variable": "stomach_upset",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Aparecen náuseas, problemas digestivos e hinchazón.",
+          "child": "¡Uy! Demasiada matricaria revuelve la panza."
+        },
+        "en": {
+          "adult": "There are nausea, digestive problems and bloating.",
+          "child": "Oops! Too much feverfew upsets the tummy."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/feverfew"
+      ],
+      "notes": "The source lists this as a side effect without tying it to dose. The high-dose trigger is a game rule."
+    }
+  ],
+  "myths": [
+    {
+      "id": "feverfew-itching",
+      "claim": {
+        "es": "La matricaria sobre la piel calma la picazón",
+        "en": "Feverfew on the skin soothes itching"
+      },
+      "preparation": [
+        "topical"
+      ],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra alivio. Hay poca o ninguna evidencia para usos distintos de la migraña.",
+          "child": "La puse para calmar la picazón y mi scanner no ve que alivie."
+        },
+        "en": {
+          "adult": "The scanner registers no relief. There is little or no evidence for uses other than migraine.",
+          "child": "I put it on to calm the itching and my scanner sees no relief."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/feverfew"
+      ]
+    },
+    {
+      "id": "feverfew-joints",
+      "claim": {
+        "es": "La matricaria alivia el dolor de articulaciones",
+        "en": "Feverfew relieves joint pain"
+      },
+      "preparation": [
+        "infusion"
+      ],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra cambios en las articulaciones. Hay poca o ninguna evidencia para usos distintos de la migraña.",
+          "child": "Mi scanner mira las rodillas y siguen igual."
+        },
+        "en": {
+          "adult": "The scanner registers no change in the joints. There is little or no evidence for uses other than migraine.",
+          "child": "My scanner checks the knees and they stay the same."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/feverfew"
+      ]
+    }
+  ],
+  "interactions": [
+    {
+      "with": "migraine-medication",
+      "outcome": "adds_risk",
+      "texts": {
+        "es": {
+          "adult": "Podría interactuar con algunos medicamentos, incluidos los que se usan para la migraña. La fuente lo señala como una posibilidad, sin detallar el efecto.",
+          "child": "Puede llevarse mal con ese remedio. Todavía no se sabe bien cómo."
+        },
+        "en": {
+          "adult": "It might interact with some medicines, including those used for migraine. The source flags it as a possibility, without detailing the effect.",
+          "child": "It may clash with that medicine. Nobody knows exactly how yet."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/feverfew"
+      ]
+    }
+  ],
+  "cautions": [
+    {
+      "condition": "pregnancy",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "No debe tomarse durante el embarazo. Podría afectar las contracciones del útero.",
+          "child": "Si alguien espera un bebé, no hay que tomarla."
+        },
+        "en": {
+          "adult": "It should not be taken during pregnancy. It may affect uterine contractions.",
+          "child": "If someone is expecting a baby, it should not be taken."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/feverfew"
+      ]
+    },
+    {
+      "condition": "breastfeeding",
+      "severity": "unknown",
+      "texts": {
+        "es": {
+          "adult": "Se sabe poco sobre su seguridad durante la lactancia.",
+          "child": "Todavía no se sabe si es seguro mientras se da la teta."
+        },
+        "en": {
+          "adult": "Little is known about its safety while breastfeeding.",
+          "child": "Nobody knows yet if it is safe while breastfeeding."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/feverfew"
+      ]
+    },
+    {
+      "condition": "ragweed_family_allergy",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "Puede causar reacciones alérgicas en personas sensibles a la ambrosía y plantas emparentadas.",
+          "child": "A quienes son alérgicos a flores parecidas les puede dar alergia."
+        },
+        "en": {
+          "adult": "It can cause allergic reactions in people sensitive to ragweed and related plants.",
+          "child": "Bodies allergic to similar flowers can get an allergy from it."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/feverfew"
+      ]
+    },
+    {
+      "condition": "surgery",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "Puede enlentecer la coagulación de la sangre. Hay que dejarla al menos 2 semanas antes de una cirugía programada.",
+          "child": "Antes de una operación hay que dejar de tomarla."
+        },
+        "en": {
+          "adult": "It may slow blood clotting. It should be stopped at least 2 weeks before scheduled surgery.",
+          "child": "Before an operation, it has to be stopped."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/feverfew"
+      ]
+    }
+  ]
+}

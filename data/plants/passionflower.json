@@ -1,0 +1,201 @@
+{
+  "id": "passionflower",
+  "name": {
+    "es": "Pasionaria",
+    "en": "Passionflower"
+  },
+  "scientific_name": "Passiflora incarnata",
+  "kind": "vine",
+  "parts_used": [
+    "leaf",
+    "flower",
+    "stem"
+  ],
+  "unlock_order": 24,
+  "effects": [
+    {
+      "id": "passionflower-anxiety",
+      "type": "benefit",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "dose": "normal",
+      "system": "nervous",
+      "variable": "anxiety",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "La ansiedad baja, por ejemplo antes de una cirugía o de ir al dentista. Es poca investigación y no permite conclusiones firmes.",
+          "child": "Los nervios se calman un poco. Hay pocos estudios todavía."
+        },
+        "en": {
+          "adult": "Anxiety decreases, for example before surgery or a dental procedure. The research is small and does not allow firm conclusions.",
+          "child": "The jitters calm down a little. There are only a few studies so far."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/passionflower"
+      ]
+    },
+    {
+      "id": "passionflower-sleep",
+      "type": "benefit",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "dose": "normal",
+      "system": "nervous",
+      "variable": "sleep",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "El tiempo total de sueño aumenta en adultos. Sobre cuánto se tarda en dormirse, los resultados son mixtos.",
+          "child": "El cuerpo duerme un rato más."
+        },
+        "en": {
+          "adult": "Total sleep time increases in adults. Results on how long it takes to fall asleep are mixed.",
+          "child": "The body sleeps a little longer."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/passionflower"
+      ]
+    },
+    {
+      "id": "passionflower-drowsiness",
+      "type": "adverse",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "dose": "high",
+      "system": "nervous",
+      "variable": "drowsiness",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Aparecen somnolencia, mareos y confusión.",
+          "child": "¡Uy! El cuerpo quedó mareado y medio dormido."
+        },
+        "en": {
+          "adult": "Drowsiness, dizziness and confusion appear.",
+          "child": "Oops! The body is dizzy and half asleep."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/passionflower"
+      ],
+      "notes": "The source lists this as a side effect without tying it to dose. The high-dose trigger is a game rule."
+    }
+  ],
+  "myths": [
+    {
+      "id": "passionflower-pain",
+      "claim": {
+        "es": "La pasionaria calma el dolor",
+        "en": "Passionflower relieves pain"
+      },
+      "preparation": [
+        "infusion",
+        "topical"
+      ],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra cambios. No hay evidencia suficiente de que la pasionaria sirva para el dolor.",
+          "child": "Mi scanner no ve que el dolor baje."
+        },
+        "en": {
+          "adult": "The scanner registers no change. There is not enough evidence that passionflower helps with pain.",
+          "child": "My scanner does not see the pain going down."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/passionflower"
+      ]
+    }
+  ],
+  "interactions": [
+    {
+      "with": "anesthesia",
+      "outcome": "adds_risk",
+      "texts": {
+        "es": {
+          "adult": "Puede enlentecer demasiado el sistema nervioso junto con la anestesia y otros medicamentos que se usan en una cirugía.",
+          "child": "Junto al remedio que duerme para una operación, el cuerpo se frena demasiado."
+        },
+        "en": {
+          "adult": "It may slow the nervous system too much together with anesthesia and other medicines used around surgery.",
+          "child": "Together with the medicine that puts you to sleep for an operation, the body slows down too much."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/passionflower"
+      ]
+    }
+  ],
+  "cautions": [
+    {
+      "condition": "pregnancy",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "No debe usarse durante el embarazo. Podría provocar contracciones del útero.",
+          "child": "Si alguien espera un bebé, no hay que usarla."
+        },
+        "en": {
+          "adult": "It should not be used during pregnancy. It may induce uterine contractions.",
+          "child": "If someone is expecting a baby, it should not be used."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/passionflower"
+      ]
+    },
+    {
+      "condition": "breastfeeding",
+      "severity": "unknown",
+      "texts": {
+        "es": {
+          "adult": "Se sabe poco sobre su seguridad durante la lactancia.",
+          "child": "Todavía no se sabe si es seguro mientras se da la teta."
+        },
+        "en": {
+          "adult": "Little is known about its safety while breastfeeding.",
+          "child": "Nobody knows yet if it is safe while breastfeeding."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/passionflower"
+      ]
+    },
+    {
+      "condition": "surgery",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "Hay que avisar si se tomó en las 2 semanas previas a una cirugía programada.",
+          "child": "Antes de una operación hay que avisarle al médico."
+        },
+        "en": {
+          "adult": "The care team should be told if it was taken within 2 weeks of scheduled surgery.",
+          "child": "Before an operation, the doctor needs to be told."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/passionflower"
+      ]
+    }
+  ]
+}

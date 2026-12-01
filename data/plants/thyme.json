@@ -1,0 +1,112 @@
+{
+  "id": "thyme",
+  "name": {
+    "es": "Tomillo",
+    "en": "Thyme"
+  },
+  "scientific_name": "Thymus vulgaris",
+  "kind": "herb",
+  "parts_used": [
+    "leaf",
+    "flower"
+  ],
+  "unlock_order": 41,
+  "effects": [
+    {
+      "id": "thyme-cough",
+      "type": "benefit",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "dose": "normal",
+      "system": "respiratory",
+      "variable": "productive_cough",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "traditional",
+      "texts": {
+        "es": {
+          "adult": "La tos con flema de un resfrío se alivia. Es un uso tradicional: faltan ensayos clínicos que lo confirmen.",
+          "child": "La tos con mocos del resfrío afloja. Se usa así hace muchísimos años, pero faltan estudios."
+        },
+        "en": {
+          "adult": "The chesty cough of a cold eases. This is a traditional use: clinical trials to confirm it are lacking.",
+          "child": "The phlegmy cough of a cold loosens. It has been used this way for a very long time, but studies are missing."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/thymi-herba"
+      ],
+      "notes": "One study of 60 adults found no significant difference from bromhexine, but was too small for firm conclusions."
+    },
+    {
+      "id": "thyme-stomach",
+      "type": "adverse",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "dose": "high",
+      "system": "digestive",
+      "variable": "stomach_upset",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Aparecen problemas de estómago.",
+          "child": "¡Uy! Demasiado tomillo revuelve la panza."
+        },
+        "en": {
+          "adult": "There are stomach problems.",
+          "child": "Oops! Too much thyme upsets the tummy."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/thymi-herba"
+      ],
+      "notes": "The source lists this as a side effect without tying it to dose. The high-dose trigger is a game rule."
+    }
+  ],
+  "myths": [],
+  "interactions": [],
+  "cautions": [
+    {
+      "condition": "allergy_to_the_plant_family",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "No deben usarlo las personas alérgicas a el tomillo u otras plantas de la familia de las lamiáceas.",
+          "child": "Si el cuerpo es alérgico a plantas parecidas, no hay que usarlo."
+        },
+        "en": {
+          "adult": "People allergic to thyme or other plants of the Lamiaceae family should not use it.",
+          "child": "If the body is allergic to similar plants, it should not be used."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/thymi-herba"
+      ]
+    },
+    {
+      "condition": "children",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "La monografía europea lo contempla solo para adultos y mayores de 12 años en la mayoría de los preparados.",
+          "child": "No es para los más chicos."
+        },
+        "en": {
+          "adult": "The European monograph covers it only for adults and adolescents over 12 for most preparations.",
+          "child": "It is not for the youngest ones."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/thymi-herba"
+      ]
+    }
+  ]
+}

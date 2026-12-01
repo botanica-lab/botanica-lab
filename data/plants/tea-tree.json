@@ -1,0 +1,155 @@
+{
+  "id": "tea-tree",
+  "name": {
+    "es": "Árbol del té",
+    "en": "Tea tree"
+  },
+  "scientific_name": "Melaleuca alternifolia",
+  "kind": "tree",
+  "parts_used": [
+    "leaf"
+  ],
+  "unlock_order": 32,
+  "effects": [
+    {
+      "id": "tea-tree-acne",
+      "type": "benefit",
+      "preparation": [
+        "topical"
+      ],
+      "dose": "normal",
+      "system": "skin",
+      "variable": "acne",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "topical_product",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "El acné mejora. Es poca investigación y hace falta más evidencia.",
+          "child": "Los granitos mejoran un poco. Hay pocos estudios todavía."
+        },
+        "en": {
+          "adult": "Acne improves. The research is small and more evidence is needed.",
+          "child": "Pimples get a little better. There are only a few studies so far."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/tea-tree-oil"
+      ],
+      "notes": "Studied with the oil applied to the skin."
+    },
+    {
+      "id": "tea-tree-athletes-foot",
+      "type": "benefit",
+      "preparation": [
+        "topical"
+      ],
+      "dose": "normal",
+      "system": "skin",
+      "variable": "fungal_infection",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "topical_product",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "El pie de atleta mejora, aunque puede funcionar peor que los tratamientos habituales.",
+          "child": "Los hongos de los pies mejoran un poco, pero los remedios de siempre funcionan mejor."
+        },
+        "en": {
+          "adult": "Athlete's foot improves, though it may work less well than standard treatments.",
+          "child": "Foot fungus gets a little better, but the usual medicines work better."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/tea-tree-oil"
+      ],
+      "notes": "Studied with the oil applied to the skin."
+    },
+    {
+      "id": "tea-tree-irritation",
+      "type": "adverse",
+      "preparation": [
+        "topical"
+      ],
+      "dose": "high",
+      "system": "skin",
+      "variable": "irritation",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "topical_product",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "La piel se enrojece y se irrita. Es más probable con un producto viejo o que estuvo expuesto al calor, la luz o el aire.",
+          "child": "La piel quedó roja e irritada."
+        },
+        "en": {
+          "adult": "The skin reddens and gets irritated. This is more likely with a product that is old or was exposed to heat, light or air.",
+          "child": "The skin is red and irritated."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/tea-tree-oil"
+      ],
+      "notes": "The source lists this as a side effect without tying it to dose. The high-dose trigger is a game rule."
+    },
+    {
+      "id": "tea-tree-swallowed",
+      "type": "adverse",
+      "preparation": [
+        "essential_oil"
+      ],
+      "dose": "normal",
+      "system": "nervous",
+      "variable": "confusion",
+      "direction": "up",
+      "magnitude": 3,
+      "studied_as": "not_specified",
+      "evidence": "established",
+      "texts": {
+        "es": {
+          "adult": "Tragado, el aceite causa confusión, pérdida del equilibrio, incapacidad para caminar y coma. El aceite de árbol del té no se traga.",
+          "child": "¡Alerta! Este aceite no se traga nunca. El cuerpo quedó confundido y no puede caminar."
+        },
+        "en": {
+          "adult": "Swallowed, the oil causes confusion, unsteadiness, inability to walk and coma. Tea tree oil must not be swallowed.",
+          "child": "Alert! This oil must never be swallowed. The body is confused and cannot walk."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/tea-tree-oil"
+      ],
+      "notes": "In the game the essential oil is taken by mouth; the topical preparation is the oil applied to the skin."
+    }
+  ],
+  "myths": [
+    {
+      "id": "tea-tree-nail-fungus",
+      "claim": {
+        "es": "El aceite de árbol del té cura los hongos de las uñas",
+        "en": "Tea tree oil cures nail fungus"
+      },
+      "preparation": [
+        "topical"
+      ],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra cambios en las uñas. No hay evidencia suficiente para sacar conclusiones.",
+          "child": "Mi scanner mira las uñas y siguen igual."
+        },
+        "en": {
+          "adult": "The scanner registers no change in the nails. There is not enough evidence to draw conclusions.",
+          "child": "My scanner checks the nails and they stay the same."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/tea-tree-oil"
+      ]
+    }
+  ],
+  "interactions": [],
+  "cautions": []
+}

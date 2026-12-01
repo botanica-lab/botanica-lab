@@ -1,0 +1,214 @@
+{
+  "id": "sage",
+  "name": {
+    "es": "Salvia",
+    "en": "Sage"
+  },
+  "scientific_name": "Salvia officinalis",
+  "kind": "herb",
+  "parts_used": [
+    "leaf"
+  ],
+  "compounds": [
+    "thujone"
+  ],
+  "unlock_order": 16,
+  "effects": [
+    {
+      "id": "sage-hot-flashes",
+      "type": "benefit",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "dose": "normal",
+      "system": "reproductive",
+      "variable": "hot_flashes",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Los sofocos de la menopausia disminuyen. Son pocos estudios y chicos.",
+          "child": "Las oleadas de calor del cuerpo se calman un poco. Hay pocos estudios todavía."
+        },
+        "en": {
+          "adult": "Menopausal hot flashes decrease. The studies are few and small.",
+          "child": "The body's waves of heat calm down a little. There are only a few studies so far."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/sage"
+      ],
+      "notes": "A few small studies of common sage."
+    },
+    {
+      "id": "sage-memory",
+      "type": "benefit",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "dose": "normal",
+      "system": "nervous",
+      "variable": "memory",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "La memoria y la atención mejoran levemente en personas sanas. Hace falta más investigación.",
+          "child": "La memoria funciona un poquito mejor. Los científicos quieren estudiarlo más."
+        },
+        "en": {
+          "adult": "Memory and attention improve slightly in healthy people. More research is needed.",
+          "child": "Memory works a tiny bit better. Scientists want to study it more."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/sage"
+      ],
+      "notes": "A few small studies of common sage, Spanish sage or both."
+    },
+    {
+      "id": "sage-cholesterol",
+      "type": "benefit",
+      "preparation": [
+        "extract"
+      ],
+      "dose": "normal",
+      "system": "cardiovascular",
+      "variable": "cholesterol",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "El colesterol y otras grasas de la sangre bajan levemente. La evidencia es limitada.",
+          "child": "Las grasas de la sangre bajan un poquito."
+        },
+        "en": {
+          "adult": "Cholesterol and other blood lipids drop slightly. The evidence is limited.",
+          "child": "The fats in the blood go down a tiny bit."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/sage"
+      ],
+      "notes": "The game shows this with the extract only so that each preparation teaches something different; the source does not specify the form."
+    },
+    {
+      "id": "sage-thujone",
+      "type": "adverse",
+      "preparation": [
+        "infusion",
+        "extract",
+        "essential_oil"
+      ],
+      "dose": "high",
+      "system": "nervous",
+      "variable": "toxicity",
+      "direction": "up",
+      "magnitude": 2,
+      "studied_as": "not_specified",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "La tuyona de la salvia común resulta tóxica. En cantidades grandes la salvia puede no ser segura.",
+          "child": "¡Cuidado! La salvia tiene una sustancia que en mucha cantidad hace mal."
+        },
+        "en": {
+          "adult": "The thujone in common sage becomes toxic. In large amounts sage may be unsafe.",
+          "child": "Careful! Sage has a substance that is harmful in large amounts."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/sage"
+      ],
+      "notes": "The source says thujone can be toxic in large amounts without naming an organ; the game shows it in the nervous system."
+    }
+  ],
+  "myths": [
+    {
+      "id": "sage-blood-sugar",
+      "claim": {
+        "es": "La salvia baja el azúcar en sangre",
+        "en": "Sage lowers blood sugar"
+      },
+      "preparation": [
+        "infusion"
+      ],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra cambios. No hay evidencia suficiente de que la salvia modifique el azúcar en sangre.",
+          "child": "Mi scanner mira el azúcar de la sangre y sigue igual."
+        },
+        "en": {
+          "adult": "The scanner registers no change. There is not enough evidence that sage affects blood sugar.",
+          "child": "My scanner checks the blood sugar and it stays the same."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/sage"
+      ]
+    }
+  ],
+  "interactions": [],
+  "cautions": [
+    {
+      "condition": "pregnancy",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "Podría no ser segura durante el embarazo por la tuyona que contiene.",
+          "child": "Si alguien espera un bebé, mucha salvia no es buena idea."
+        },
+        "en": {
+          "adult": "It may be unsafe during pregnancy because of the thujone it contains.",
+          "child": "If someone is expecting a baby, a lot of sage is not a good idea."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/sage"
+      ]
+    },
+    {
+      "condition": "breastfeeding",
+      "severity": "unknown",
+      "texts": {
+        "es": {
+          "adult": "Se sabe poco sobre su seguridad durante la lactancia.",
+          "child": "Todavía no se sabe si es seguro mientras se da la teta."
+        },
+        "en": {
+          "adult": "Little is known about its safety while breastfeeding.",
+          "child": "Nobody knows yet if it is safe while breastfeeding."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/sage"
+      ]
+    },
+    {
+      "condition": "long_term_use",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "Podría no ser segura en uso prolongado. En los estudios se usó hasta 8 semanas.",
+          "child": "Tomarla durante mucho tiempo seguido puede hacer mal."
+        },
+        "en": {
+          "adult": "It may be unsafe with long-term use. Studies used it for up to 8 weeks.",
+          "child": "Taking it for a long time in a row can be harmful."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/sage"
+      ]
+    }
+  ]
+}

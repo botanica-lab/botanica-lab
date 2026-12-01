@@ -1,0 +1,174 @@
+{
+  "id": "psyllium",
+  "name": {
+    "es": "Psyllium",
+    "en": "Psyllium"
+  },
+  "scientific_name": "Plantago ovata",
+  "kind": "herb",
+  "parts_used": [
+    "seed"
+  ],
+  "unlock_order": 57,
+  "effects": [
+    {
+      "id": "psyllium-constipation",
+      "type": "benefit",
+      "preparation": [
+        "raw"
+      ],
+      "part": "seed",
+      "dose": "normal",
+      "system": "digestive",
+      "variable": "constipation",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "established",
+      "texts": {
+        "es": {
+          "adult": "El estreñimiento habitual mejora y las heces se ablandan. En estudios con más de 900 pacientes mostró un efecto laxante suave. Hay que tomarlo con mucho líquido.",
+          "child": "El intestino trabado se destraba de a poco. Esto sí se comprobó en estudios."
+        },
+        "en": {
+          "adult": "Habitual constipation improves and stools soften. Studies with over 900 patients showed a mild laxative effect. It must be taken with plenty of liquid.",
+          "child": "The stuck gut slowly gets moving. This one was confirmed in studies."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/plantaginis-ovatae-semen"
+      ],
+      "notes": "Well-established use. The clinical studies used ispaghula husk, which has the same ingredients."
+    },
+    {
+      "id": "psyllium-gas",
+      "type": "adverse",
+      "preparation": [
+        "raw"
+      ],
+      "part": "seed",
+      "dose": "high",
+      "system": "digestive",
+      "variable": "bloating",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "established",
+      "texts": {
+        "es": {
+          "adult": "Aparecen gases e hinchazón del abdomen.",
+          "child": "¡Uy! La panza se llenó de gases."
+        },
+        "en": {
+          "adult": "Flatulence and abdominal distension appear.",
+          "child": "Oops! The tummy filled with gas."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/plantaginis-ovatae-semen"
+      ],
+      "notes": "The source lists this as a side effect without tying it to dose. The high-dose trigger is a game rule."
+    },
+    {
+      "id": "psyllium-blockage",
+      "type": "adverse",
+      "preparation": [
+        "raw"
+      ],
+      "part": "seed",
+      "dose": "high",
+      "system": "digestive",
+      "variable": "blockage",
+      "direction": "up",
+      "magnitude": 2,
+      "studied_as": "not_specified",
+      "evidence": "established",
+      "texts": {
+        "es": {
+          "adult": "Las heces se acumulan duras y secas. Pasa sobre todo cuando se toma sin suficiente líquido.",
+          "child": "¡Alerta! Sin agua, las semillas se hinchan y tapan el intestino."
+        },
+        "en": {
+          "adult": "Hard, dry stool builds up. This happens especially when it is taken without enough liquid.",
+          "child": "Alert! Without water, the seeds swell and plug the gut."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/plantaginis-ovatae-semen"
+      ],
+      "notes": "The source ties this to too little liquid, not to dose. The high-dose trigger is a game rule."
+    }
+  ],
+  "myths": [],
+  "interactions": [],
+  "cautions": [
+    {
+      "condition": "swallowing_difficulty",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "No deben usarlo las personas con dificultad para tragar o problemas de garganta.",
+          "child": "Si al cuerpo le cuesta tragar, no hay que usarlo."
+        },
+        "en": {
+          "adult": "People with difficulty swallowing or throat problems should not use it.",
+          "child": "If the body has trouble swallowing, it should not be used."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/plantaginis-ovatae-semen"
+      ]
+    },
+    {
+      "condition": "bowel_disease",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "No debe usarse con estrechamiento del estómago o del intestino, sangrado rectal sin diagnóstico o un cambio repentino del ritmo intestinal que dure más de dos semanas.",
+          "child": "Si el intestino está enfermo, no hay que usarlo."
+        },
+        "en": {
+          "adult": "It must not be used with narrowing of the stomach or gut, undiagnosed rectal bleeding or a sudden change in bowel habit lasting over two weeks.",
+          "child": "If the gut is sick, it should not be used."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/plantaginis-ovatae-semen"
+      ]
+    },
+    {
+      "condition": "taking_any_medicine",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "Hay que tomarlo al menos entre 30 y 60 minutos antes o después de otros medicamentos.",
+          "child": "No se toma junto con otros remedios: hay que esperar un rato."
+        },
+        "en": {
+          "adult": "It should be taken at least 30 to 60 minutes before or after other medicines.",
+          "child": "It is not taken together with other medicines: a wait is needed."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/plantaginis-ovatae-semen"
+      ]
+    },
+    {
+      "condition": "infants_and_young_children",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "La monografía europea lo contempla solo para adultos y mayores de 6 años.",
+          "child": "No es para los más chicos."
+        },
+        "en": {
+          "adult": "The European monograph covers it only for adults and children over 6.",
+          "child": "It is not for the youngest ones."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/plantaginis-ovatae-semen"
+      ]
+    }
+  ]
+}

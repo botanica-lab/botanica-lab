@@ -1,0 +1,85 @@
+{
+  "id": "eucalyptus",
+  "name": {
+    "es": "Eucalipto",
+    "en": "Eucalyptus"
+  },
+  "scientific_name": "Eucalyptus globulus",
+  "kind": "tree",
+  "parts_used": [
+    "leaf"
+  ],
+  "compounds": [
+    "eucalyptol"
+  ],
+  "unlock_order": 46,
+  "effects": [
+    {
+      "id": "eucalyptus-cough",
+      "type": "benefit",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "dose": "normal",
+      "system": "respiratory",
+      "variable": "cough",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "traditional",
+      "texts": {
+        "es": {
+          "adult": "La tos de un resfrío se alivia. La infusión se toma o se inhala su vapor. Es un uso tradicional: faltan ensayos clínicos que lo confirmen.",
+          "child": "La tos del resfrío afloja. Se usa así hace muchísimos años, pero faltan estudios."
+        },
+        "en": {
+          "adult": "The cough of a cold eases. The infusion is drunk or its steam inhaled. This is a traditional use: clinical trials to confirm it are lacking.",
+          "child": "The cough of a cold loosens. It has been used this way for a very long time, but studies are missing."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/eucalypti-folium"
+      ],
+      "notes": "Studies of eucalyptol, a component of the leaf, suggest possible effects on airway conditions."
+    }
+  ],
+  "myths": [],
+  "interactions": [],
+  "cautions": [
+    {
+      "condition": "infants_and_young_children",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "No debe usarse en menores de 30 meses: puede provocar un espasmo de la laringe.",
+          "child": "En bebés es peligroso: se les puede cerrar la garganta."
+        },
+        "en": {
+          "adult": "It must not be used in children under 30 months: it can cause a spasm of the larynx.",
+          "child": "It is dangerous for babies: their throat can close up."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/eucalypti-folium"
+      ]
+    },
+    {
+      "condition": "children",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "La monografía europea lo contempla solo para adultos y mayores de 12 años.",
+          "child": "No es para los más chicos."
+        },
+        "en": {
+          "adult": "The European monograph covers it only for adults and children over 12.",
+          "child": "It is not for the youngest ones."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/eucalypti-folium"
+      ]
+    }
+  ]
+}

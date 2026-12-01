@@ -1,0 +1,164 @@
+{
+  "id": "calendula",
+  "name": {
+    "es": "Caléndula",
+    "en": "Calendula"
+  },
+  "scientific_name": "Calendula officinalis",
+  "kind": "herb",
+  "parts_used": [
+    "flower"
+  ],
+  "unlock_order": 43,
+  "effects": [
+    {
+      "id": "calendula-skin-inflammation",
+      "type": "benefit",
+      "preparation": [
+        "topical"
+      ],
+      "dose": "normal",
+      "system": "skin",
+      "variable": "inflammation",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "topical_product",
+      "evidence": "traditional",
+      "texts": {
+        "es": {
+          "adult": "Las inflamaciones leves de la piel, como una quemadura de sol, se alivian. Es un uso tradicional: faltan ensayos clínicos que lo confirmen.",
+          "child": "La piel colorada por el sol se calma. Se usa así hace muchísimos años, pero faltan estudios."
+        },
+        "en": {
+          "adult": "Minor skin inflammation, such as sunburn, eases. This is a traditional use: clinical trials to confirm it are lacking.",
+          "child": "Skin reddened by the sun calms down. It has been used this way for a very long time, but studies are missing."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/calendulae-flos"
+      ],
+      "notes": "Studies on burns and skin inflammation had design problems that prevented firm conclusions."
+    },
+    {
+      "id": "calendula-wounds",
+      "type": "benefit",
+      "preparation": [
+        "topical"
+      ],
+      "dose": "normal",
+      "system": "skin",
+      "variable": "wound_healing",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "topical_product",
+      "evidence": "traditional",
+      "texts": {
+        "es": {
+          "adult": "Las heridas pequeñas cicatrizan mejor. Es un uso tradicional: faltan ensayos clínicos que lo confirmen.",
+          "child": "Los raspones chiquitos se curan mejor. Se usa así hace muchísimos años, pero faltan estudios."
+        },
+        "en": {
+          "adult": "Minor wounds heal better. This is a traditional use: clinical trials to confirm it are lacking.",
+          "child": "Little scrapes heal better. It has been used this way for a very long time, but studies are missing."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/calendulae-flos"
+      ]
+    },
+    {
+      "id": "calendula-mouth",
+      "type": "benefit",
+      "preparation": [
+        "infusion"
+      ],
+      "dose": "normal",
+      "system": "digestive",
+      "variable": "mouth_irritation",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "traditional",
+      "texts": {
+        "es": {
+          "adult": "Las inflamaciones leves de la boca o la garganta se alivian. La infusión se usa como enjuague, no para tomar. Es un uso tradicional: faltan ensayos clínicos que lo confirmen.",
+          "child": "La boca irritada se calma haciendo un enjuague. Se usa así hace muchísimos años, pero faltan estudios."
+        },
+        "en": {
+          "adult": "Minor inflammation of the mouth or throat eases. The infusion is used as a rinse, not as a drink. This is a traditional use: clinical trials to confirm it are lacking.",
+          "child": "The sore mouth calms down with a rinse. It has been used this way for a very long time, but studies are missing."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/calendulae-flos"
+      ],
+      "notes": "The infusion is applied to the lining of the mouth."
+    },
+    {
+      "id": "calendula-sensitisation",
+      "type": "adverse",
+      "preparation": [
+        "topical"
+      ],
+      "dose": "high",
+      "system": "skin",
+      "variable": "allergic_reaction",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "topical_product",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "La piel se sensibiliza y reacciona.",
+          "child": "La piel se pone roja y pica."
+        },
+        "en": {
+          "adult": "The skin becomes sensitised and reacts.",
+          "child": "The skin turns red and itchy."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/calendulae-flos"
+      ],
+      "notes": "The source lists this without a frequency. The high-dose trigger is a game rule."
+    }
+  ],
+  "myths": [],
+  "interactions": [],
+  "cautions": [
+    {
+      "condition": "ragweed_family_allergy",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "No deben usarlo las personas alérgicas a las plantas de la familia de las asteráceas.",
+          "child": "Si el cuerpo es alérgico a plantas parecidas, no hay que usarlo."
+        },
+        "en": {
+          "adult": "People allergic to plants of the Asteraceae family should not use it.",
+          "child": "If the body is allergic to similar plants, it should not be used."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/calendulae-flos"
+      ]
+    },
+    {
+      "condition": "children",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "La monografía europea lo contempla solo para mayores de 6 años sobre la piel y mayores de 12 en la boca.",
+          "child": "No es para los más chicos."
+        },
+        "en": {
+          "adult": "The European monograph covers it only for children over 6 on the skin and over 12 in the mouth.",
+          "child": "It is not for the youngest ones."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/calendulae-flos"
+      ]
+    }
+  ]
+}

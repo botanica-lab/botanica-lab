@@ -1,0 +1,146 @@
+{
+  "id": "cayenne",
+  "name": {
+    "es": "Ají picante",
+    "en": "Cayenne pepper"
+  },
+  "scientific_name": "Capsicum frutescens",
+  "kind": "spice",
+  "parts_used": [
+    "fruit"
+  ],
+  "compounds": [
+    "capsaicin"
+  ],
+  "unlock_order": 53,
+  "effects": [
+    {
+      "id": "cayenne-muscle-pain",
+      "type": "benefit",
+      "preparation": [
+        "topical"
+      ],
+      "dose": "normal",
+      "system": "joints",
+      "variable": "muscle_pain",
+      "direction": "down",
+      "magnitude": 2,
+      "studied_as": "topical_product",
+      "evidence": "established",
+      "texts": {
+        "es": {
+          "adult": "El dolor muscular, como el de la parte baja de la espalda, baja. En los estudios, los parches y cremas aliviaron más que el placebo.",
+          "child": "El músculo dolorido duele menos. Esto sí se comprobó en estudios."
+        },
+        "en": {
+          "adult": "Muscle pain, such as low back pain, decreases. In studies, plasters and creams relieved pain more than placebo.",
+          "child": "The sore muscle hurts less. This one was confirmed in studies."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/capsici-fructus"
+      ],
+      "notes": "Well-established use of medicated plasters and creams."
+    },
+    {
+      "id": "cayenne-burning",
+      "type": "adverse",
+      "preparation": [
+        "topical"
+      ],
+      "dose": "high",
+      "system": "skin",
+      "variable": "irritation",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "topical_product",
+      "evidence": "established",
+      "texts": {
+        "es": {
+          "adult": "La piel se enrojece y arde donde se aplicó.",
+          "child": "¡Ay! La piel arde y se pone roja."
+        },
+        "en": {
+          "adult": "The skin reddens and burns where it was applied.",
+          "child": "Ouch! The skin burns and turns red."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/capsici-fructus"
+      ],
+      "notes": "The source lists this without a frequency. The high-dose trigger is a game rule."
+    }
+  ],
+  "myths": [],
+  "interactions": [],
+  "cautions": [
+    {
+      "condition": "broken_skin",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "No debe aplicarse sobre piel lastimada, heridas o eczema.",
+          "child": "Sobre piel lastimada no se pone: arde muchísimo."
+        },
+        "en": {
+          "adult": "It must not be applied to broken skin, wounds or eczema.",
+          "child": "It does not go on hurt skin: it burns a lot."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/capsici-fructus"
+      ]
+    },
+    {
+      "condition": "children",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "La monografía europea lo contempla solo para adultos mayores de 18 años.",
+          "child": "No es para los más chicos."
+        },
+        "en": {
+          "adult": "The European monograph covers it only for adults over 18.",
+          "child": "It is not for the youngest ones."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/capsici-fructus"
+      ]
+    },
+    {
+      "condition": "allergy_to_the_plant_family",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "No deben usarlo las personas alérgicas a la capsaicina o a fuentes parecidas, como el pimentón o el chile.",
+          "child": "Si el cuerpo es alérgico a plantas parecidas, no hay que usarlo."
+        },
+        "en": {
+          "adult": "People allergic to capsaicin or similar sources such as paprika or chilli should not use it.",
+          "child": "If the body is allergic to similar plants, it should not be used."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/capsici-fructus"
+      ]
+    },
+    {
+      "condition": "long_term_use",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "No debe usarse de corrido más de 3 semanas. Después hace falta una pausa de al menos 2 semanas.",
+          "child": "Después de unas semanas hay que dejar descansar la piel."
+        },
+        "en": {
+          "adult": "It should not be used continuously for more than 3 weeks. A break of at least 2 weeks is needed afterwards.",
+          "child": "After a few weeks the skin needs a rest."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/capsici-fructus"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "id": "horse-chestnut",
+  "name": {
+    "es": "Castaño de Indias",
+    "en": "Horse chestnut"
+  },
+  "scientific_name": "Aesculus hippocastanum",
+  "kind": "tree",
+  "parts_used": [
+    "seed",
+    "bark",
+    "flower",
+    "leaf"
+  ],
+  "unlock_order": 33,
+  "effects": [
+    {
+      "id": "horse-chestnut-veins",
+      "type": "benefit",
+      "preparation": [
+        "extract"
+      ],
+      "part": "seed",
+      "dose": "normal",
+      "system": "cardiovascular",
+      "variable": "leg_vein_symptoms",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "supplement",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Los síntomas de la insuficiencia venosa crónica en las piernas mejoran. Se estudió con extracto estandarizado de la semilla; hacen falta ensayos más grandes.",
+          "child": "Las piernas pesadas e hinchadas se sienten mejor. Solo funciona con un extracto preparado de la semilla."
+        },
+        "en": {
+          "adult": "Symptoms of chronic venous insufficiency in the legs improve. This was studied with standardized seed extract; larger trials are needed.",
+          "child": "Heavy, swollen legs feel better. It only works with a prepared extract of the seed."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/horse-chestnut"
+      ],
+      "notes": "A 2012 review of 17 studies of standardized horse chestnut seed extract."
+    },
+    {
+      "id": "horse-chestnut-raw",
+      "type": "adverse",
+      "preparation": [
+        "raw",
+        "infusion"
+      ],
+      "dose": "normal",
+      "system": "digestive",
+      "variable": "poisoning",
+      "direction": "up",
+      "magnitude": 3,
+      "studied_as": "not_specified",
+      "evidence": "established",
+      "texts": {
+        "es": {
+          "adult": "El cuerpo se intoxica. Las semillas, la corteza, las flores y las hojas crudas tienen un componente tóxico y no son seguras por boca.",
+          "child": "¡Alerta! Esta planta cruda es venenosa: semillas, corteza, flores y hojas."
+        },
+        "en": {
+          "adult": "The body is poisoned. The raw seeds, bark, flowers and leaves contain a toxic component and are unsafe by mouth.",
+          "child": "Alert! This plant is poisonous raw: seeds, bark, flowers and leaves."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/horse-chestnut"
+      ],
+      "notes": "The source does not name the organ affected. The game shows it in the digestive system because it is swallowed. The game treats a home infusion as the raw plant."
+    },
+    {
+      "id": "horse-chestnut-dizziness",
+      "type": "adverse",
+      "preparation": [
+        "extract"
+      ],
+      "part": "seed",
+      "dose": "high",
+      "system": "nervous",
+      "variable": "dizziness",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "supplement",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Aparecen mareos, dolor de cabeza, malestar digestivo y picazón.",
+          "child": "¡Uy! El cuerpo está mareado y le pica la piel."
+        },
+        "en": {
+          "adult": "Dizziness, headache, digestive upset and itching appear.",
+          "child": "Oops! The body is dizzy and its skin itches."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/horse-chestnut"
+      ],
+      "notes": "The source lists this as a side effect without tying it to dose. The high-dose trigger is a game rule."
+    }
+  ],
+  "myths": [
+    {
+      "id": "horse-chestnut-joints",
+      "claim": {
+        "es": "El castaño de Indias alivia la artritis",
+        "en": "Horse chestnut relieves arthritis"
+      },
+      "preparation": [
+        "extract",
+        "topical"
+      ],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra cambios en las articulaciones. Hay muy poca investigación sobre usos distintos de la insuficiencia venosa.",
+          "child": "Mi scanner mira las rodillas y siguen igual."
+        },
+        "en": {
+          "adult": "The scanner registers no change in the joints. There is very little research on uses other than venous insufficiency.",
+          "child": "My scanner checks the knees and they stay the same."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/horse-chestnut"
+      ]
+    }
+  ],
+  "interactions": [],
+  "cautions": [
+    {
+      "condition": "pregnancy",
+      "severity": "unknown",
+      "texts": {
+        "es": {
+          "adult": "Se sabe poco sobre su seguridad durante el embarazo.",
+          "child": "Todavía no se sabe si es seguro para alguien que espera un bebé."
+        },
+        "en": {
+          "adult": "Little is known about its safety during pregnancy.",
+          "child": "Nobody knows yet if it is safe for someone expecting a baby."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/horse-chestnut"
+      ]
+    },
+    {
+      "condition": "breastfeeding",
+      "severity": "unknown",
+      "texts": {
+        "es": {
+          "adult": "Se sabe poco sobre su seguridad durante la lactancia.",
+          "child": "Todavía no se sabe si es seguro mientras se da la teta."
+        },
+        "en": {
+          "adult": "Little is known about its safety while breastfeeding.",
+          "child": "Nobody knows yet if it is safe while breastfeeding."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/horse-chestnut"
+      ]
+    }
+  ]
+}

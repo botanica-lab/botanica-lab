@@ -1,0 +1,165 @@
+{
+  "id": "elderberry",
+  "name": {
+    "es": "Saúco",
+    "en": "Elderberry"
+  },
+  "scientific_name": "Sambucus nigra",
+  "kind": "shrub",
+  "parts_used": [
+    "fruit"
+  ],
+  "unlock_order": 22,
+  "effects": [
+    {
+      "id": "elderberry-cold-symptoms",
+      "type": "benefit",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "dose": "normal",
+      "system": "respiratory",
+      "variable": "cold_symptoms",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Los síntomas de resfrío y gripe se alivian. La investigación es preliminar y son pocos estudios.",
+          "child": "El resfrío molesta un poco menos. Hay muy pocos estudios todavía."
+        },
+        "en": {
+          "adult": "Cold and flu symptoms ease. The research is preliminary and the studies are few.",
+          "child": "The cold bothers a little less. There are very few studies so far."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/elderberry"
+      ],
+      "notes": "The game maps cooked preparations to infusion and extract."
+    },
+    {
+      "id": "elderberry-raw",
+      "type": "adverse",
+      "preparation": [
+        "raw"
+      ],
+      "part": "fruit",
+      "dose": "normal",
+      "system": "digestive",
+      "variable": "vomiting",
+      "direction": "up",
+      "magnitude": 2,
+      "studied_as": "food",
+      "evidence": "established",
+      "texts": {
+        "es": {
+          "adult": "Aparecen náuseas, vómitos y diarrea intensa. Las bayas crudas o inmaduras tienen sustancias que producen cianuro. La cocción las elimina.",
+          "child": "¡Puaj! Las bayas crudas tienen un veneno que revuelve toda la panza. Cocinadas ya no lo tienen."
+        },
+        "en": {
+          "adult": "Nausea, vomiting and severe diarrhea appear. Raw or unripe berries contain substances that produce cyanide. Cooking removes them.",
+          "child": "Yuck! Raw berries have a poison that upsets the whole tummy. Once cooked, it is gone."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/elderberry"
+      ],
+      "notes": "The source says the same of the leaves and stem."
+    },
+    {
+      "id": "elderberry-raw-large",
+      "type": "adverse",
+      "preparation": [
+        "raw"
+      ],
+      "part": "fruit",
+      "dose": "high",
+      "system": "digestive",
+      "variable": "poisoning",
+      "direction": "up",
+      "magnitude": 3,
+      "studied_as": "food",
+      "evidence": "established",
+      "texts": {
+        "es": {
+          "adult": "El cuerpo se intoxica. En cantidades grandes, las bayas crudas pueden causar una enfermedad grave.",
+          "child": "¡Alerta! Tantas bayas crudas envenenan al cuerpo."
+        },
+        "en": {
+          "adult": "The body is poisoned. In large amounts, raw berries can cause serious illness.",
+          "child": "Alert! That many raw berries poison the body."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/elderberry"
+      ]
+    }
+  ],
+  "myths": [
+    {
+      "id": "elderberry-covid",
+      "claim": {
+        "es": "El saúco previene o trata el COVID-19",
+        "en": "Elderberry prevents or treats COVID-19"
+      },
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra cambios. No hay buena evidencia que respalde el uso del saúco contra el COVID-19.",
+          "child": "Mi scanner no ve cambios. El saúco no frena ese virus."
+        },
+        "en": {
+          "adult": "The scanner registers no change. There is no good evidence to support using elderberry against COVID-19.",
+          "child": "My scanner sees no change. Elderberry does not stop that virus."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/elderberry"
+      ]
+    }
+  ],
+  "interactions": [],
+  "cautions": [
+    {
+      "condition": "pregnancy",
+      "severity": "unknown",
+      "texts": {
+        "es": {
+          "adult": "Se sabe poco sobre su seguridad durante el embarazo.",
+          "child": "Todavía no se sabe si es seguro para alguien que espera un bebé."
+        },
+        "en": {
+          "adult": "Little is known about its safety during pregnancy.",
+          "child": "Nobody knows yet if it is safe for someone expecting a baby."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/elderberry"
+      ]
+    },
+    {
+      "condition": "breastfeeding",
+      "severity": "unknown",
+      "texts": {
+        "es": {
+          "adult": "Se sabe poco sobre su seguridad durante la lactancia.",
+          "child": "Todavía no se sabe si es seguro mientras se da la teta."
+        },
+        "en": {
+          "adult": "Little is known about its safety while breastfeeding.",
+          "child": "Nobody knows yet if it is safe while breastfeeding."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/elderberry"
+      ]
+    }
+  ]
+}

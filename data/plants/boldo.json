@@ -1,0 +1,130 @@
+{
+  "id": "boldo",
+  "name": {
+    "es": "Boldo",
+    "en": "Boldo"
+  },
+  "scientific_name": "Peumus boldus",
+  "kind": "tree",
+  "parts_used": [
+    "leaf"
+  ],
+  "compounds": [
+    "boldine"
+  ],
+  "unlock_order": 44,
+  "effects": [
+    {
+      "id": "boldo-indigestion",
+      "type": "benefit",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "dose": "normal",
+      "system": "digestive",
+      "variable": "indigestion",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "traditional",
+      "texts": {
+        "es": {
+          "adult": "Los síntomas de la mala digestión se alivian. Es un uso tradicional: faltan ensayos clínicos que lo confirmen.",
+          "child": "La panza pesada se siente mejor. Se usa así hace muchísimos años, pero faltan estudios."
+        },
+        "en": {
+          "adult": "Symptoms of indigestion ease. This is a traditional use: clinical trials to confirm it are lacking.",
+          "child": "The heavy tummy feels better. It has been used this way for a very long time, but studies are missing."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/boldi-folium"
+      ],
+      "notes": "No studies in patients were found. Laboratory studies show that boldine can increase bile production."
+    },
+    {
+      "id": "boldo-spasms",
+      "type": "benefit",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "dose": "normal",
+      "system": "digestive",
+      "variable": "abdominal_pain",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "traditional",
+      "texts": {
+        "es": {
+          "adult": "Los espasmos leves del intestino se alivian. Es un uso tradicional: faltan ensayos clínicos que lo confirmen.",
+          "child": "Los retorcijones leves aflojan. Se usa así hace muchísimos años, pero faltan estudios."
+        },
+        "en": {
+          "adult": "Mild gut spasms ease. This is a traditional use: clinical trials to confirm it are lacking.",
+          "child": "Mild tummy cramps loosen. It has been used this way for a very long time, but studies are missing."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/boldi-folium"
+      ]
+    }
+  ],
+  "myths": [],
+  "interactions": [],
+  "cautions": [
+    {
+      "condition": "bile_duct_disorder",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "No debe usarse con obstrucción de las vías biliares, cálculos u otros trastornos de la vesícula.",
+          "child": "Si la vesícula anda mal o tiene piedritas, no hay que usarlo."
+        },
+        "en": {
+          "adult": "It must not be used with bile duct obstruction, gallstones or other gallbladder disorders.",
+          "child": "If the gallbladder is not working well or has little stones, it should not be used."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/boldi-folium"
+      ]
+    },
+    {
+      "condition": "liver_disease",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "No debe usarse con enfermedades del hígado.",
+          "child": "Si el hígado está enfermo, no hay que usarlo."
+        },
+        "en": {
+          "adult": "It must not be used with liver disease.",
+          "child": "If the liver is sick, it should not be used."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/boldi-folium"
+      ]
+    },
+    {
+      "condition": "children",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "La monografía europea lo contempla solo para adultos.",
+          "child": "No es para los más chicos."
+        },
+        "en": {
+          "adult": "The European monograph covers it only for adults.",
+          "child": "It is not for the youngest ones."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/boldi-folium"
+      ]
+    }
+  ]
+}

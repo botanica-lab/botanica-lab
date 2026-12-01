@@ -1,0 +1,209 @@
+{
+  "id": "fenugreek",
+  "name": {
+    "es": "Fenogreco",
+    "en": "Fenugreek"
+  },
+  "scientific_name": "Trigonella foenum-graecum",
+  "kind": "herb",
+  "parts_used": [
+    "seed"
+  ],
+  "unlock_order": 20,
+  "effects": [
+    {
+      "id": "fenugreek-blood-sugar",
+      "type": "benefit",
+      "preparation": [
+        "raw",
+        "infusion",
+        "extract"
+      ],
+      "dose": "normal",
+      "system": "metabolic",
+      "variable": "blood_sugar",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "El azúcar en sangre baja en personas con diabetes tipo 2. Muchos de los estudios son de baja calidad.",
+          "child": "El azúcar de la sangre baja un poco. Los estudios no son muy buenos todavía."
+        },
+        "en": {
+          "adult": "Blood sugar drops in people with type 2 diabetes. Many of the studies were of low quality.",
+          "child": "Blood sugar goes down a little. The studies are not very good yet."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/fenugreek"
+      ]
+    },
+    {
+      "id": "fenugreek-low-blood-sugar",
+      "type": "adverse",
+      "preparation": [
+        "raw",
+        "infusion",
+        "extract"
+      ],
+      "dose": "high",
+      "system": "metabolic",
+      "variable": "blood_sugar",
+      "direction": "down",
+      "magnitude": 2,
+      "studied_as": "not_specified",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "El azúcar en sangre cae hasta un nivel dañino.",
+          "child": "¡Alerta! El azúcar de la sangre bajó demasiado."
+        },
+        "en": {
+          "adult": "Blood sugar falls to a harmful level.",
+          "child": "Alert! Blood sugar dropped too far."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/fenugreek"
+      ],
+      "notes": "The source ties this to large doses."
+    },
+    {
+      "id": "fenugreek-digestive",
+      "type": "adverse",
+      "preparation": [
+        "raw",
+        "infusion",
+        "extract"
+      ],
+      "dose": "high",
+      "system": "digestive",
+      "variable": "stomach_upset",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Aparecen diarrea, náuseas y otros síntomas digestivos.",
+          "child": "¡Uy! Demasiado fenogreco revuelve la panza."
+        },
+        "en": {
+          "adult": "There are diarrhea, nausea and other digestive symptoms.",
+          "child": "Oops! Too much fenugreek upsets the tummy."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/fenugreek"
+      ],
+      "notes": "The source lists this as a side effect without tying it to dose. The high-dose trigger is a game rule."
+    }
+  ],
+  "myths": [
+    {
+      "id": "fenugreek-milk-supply",
+      "claim": {
+        "es": "El fenogreco aumenta la producción de leche materna",
+        "en": "Fenugreek increases breast milk supply"
+      },
+      "preparation": [
+        "infusion"
+      ],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra cambios. No está claro que el fenogreco aumente la producción de leche: los estudios dieron resultados mezclados.",
+          "child": "Mucha gente lo dice, pero los estudios no se ponen de acuerdo y mi scanner no ve cambios."
+        },
+        "en": {
+          "adult": "The scanner registers no change. It is unclear whether fenugreek increases milk supply: studies have had mixed results.",
+          "child": "Lots of people say so, but the studies do not agree and my scanner sees no change."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/fenugreek"
+      ]
+    },
+    {
+      "id": "fenugreek-cramps",
+      "claim": {
+        "es": "El fenogreco calma los dolores menstruales",
+        "en": "Fenugreek eases menstrual cramps"
+      },
+      "preparation": [
+        "raw",
+        "extract"
+      ],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra cambios. La evidencia es de baja calidad y el efecto es incierto.",
+          "child": "Mi scanner no ve cambios. Los estudios todavía no saben."
+        },
+        "en": {
+          "adult": "The scanner registers no change. The evidence is of low quality and the effect is uncertain.",
+          "child": "My scanner sees no change. The studies do not know yet."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/fenugreek"
+      ]
+    }
+  ],
+  "interactions": [],
+  "cautions": [
+    {
+      "condition": "pregnancy",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "No es seguro durante el embarazo en cantidades mayores a las de la comida. Se lo asoció con un mayor riesgo de defectos de nacimiento en animales y en personas.",
+          "child": "Si alguien espera un bebé, no hay que tomar más fenogreco que el que viene en la comida."
+        },
+        "en": {
+          "adult": "It is not safe during pregnancy in amounts greater than those found in food. It has been linked to a higher risk of birth defects in animals and people.",
+          "child": "If someone is expecting a baby, they should not have more fenugreek than what comes in food."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/fenugreek"
+      ]
+    },
+    {
+      "condition": "breastfeeding",
+      "severity": "unknown",
+      "texts": {
+        "es": {
+          "adult": "Se sabe poco sobre su seguridad durante la lactancia en cantidades mayores a las de la comida.",
+          "child": "Todavía no se sabe si es seguro tomar mucho mientras se da la teta."
+        },
+        "en": {
+          "adult": "Little is known about its safety while breastfeeding in amounts greater than those found in food.",
+          "child": "Nobody knows yet if a lot of it is safe while breastfeeding."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/fenugreek"
+      ]
+    },
+    {
+      "condition": "children",
+      "severity": "unknown",
+      "texts": {
+        "es": {
+          "adult": "En niños se considera seguro en las cantidades de la comida. No hay información suficiente sobre cantidades mayores.",
+          "child": "Para los chicos, el que viene en la comida está bien. De cantidades más grandes no se sabe."
+        },
+        "en": {
+          "adult": "For children it is believed safe in food amounts. There is not enough information on larger amounts.",
+          "child": "For kids, what comes in food is fine. Nobody knows about bigger amounts."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/fenugreek"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "id": "pomegranate",
+  "name": {
+    "es": "Granada",
+    "en": "Pomegranate"
+  },
+  "scientific_name": "Punica granatum",
+  "kind": "tree",
+  "parts_used": [
+    "fruit"
+  ],
+  "unlock_order": 17,
+  "effects": [
+    {
+      "id": "pomegranate-blood-pressure",
+      "type": "benefit",
+      "preparation": [
+        "raw",
+        "extract"
+      ],
+      "dose": "normal",
+      "system": "cardiovascular",
+      "variable": "blood_pressure",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "beverage",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "La presión arterial baja levemente. Hace falta más investigación para confirmarlo.",
+          "child": "La presión de la sangre baja un poquito. Todavía lo están confirmando."
+        },
+        "en": {
+          "adult": "Blood pressure drops slightly. More research is needed to confirm it.",
+          "child": "Blood pressure goes down a tiny bit. They are still confirming it."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/pomegranate"
+      ],
+      "notes": "Studies of pomegranate juice or extract."
+    },
+    {
+      "id": "pomegranate-blood-sugar",
+      "type": "benefit",
+      "preparation": [
+        "raw"
+      ],
+      "dose": "normal",
+      "system": "metabolic",
+      "variable": "blood_sugar",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "beverage",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "El azúcar en sangre baja en pequeña medida.",
+          "child": "El azúcar de la sangre baja un poquitito."
+        },
+        "en": {
+          "adult": "Blood sugar drops to a small extent.",
+          "child": "Blood sugar goes down just a little."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/pomegranate"
+      ],
+      "notes": "Mostly studies of pomegranate juice."
+    },
+    {
+      "id": "pomegranate-digestive",
+      "type": "adverse",
+      "preparation": [
+        "raw",
+        "extract"
+      ],
+      "dose": "high",
+      "system": "digestive",
+      "variable": "stomach_upset",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Aparecen síntomas digestivos. Son poco frecuentes.",
+          "child": "¡Uy! Demasiada granada revuelve la panza."
+        },
+        "en": {
+          "adult": "There are digestive symptoms. They are uncommon.",
+          "child": "Oops! Too much pomegranate upsets the tummy."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/pomegranate"
+      ],
+      "notes": "The source lists this as a side effect without tying it to dose. The high-dose trigger is a game rule."
+    }
+  ],
+  "myths": [
+    {
+      "id": "pomegranate-cholesterol",
+      "claim": {
+        "es": "La granada baja el colesterol",
+        "en": "Pomegranate lowers cholesterol"
+      },
+      "preparation": [
+        "raw",
+        "extract"
+      ],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra cambios. No se demostró un efecto claro de la granada sobre el colesterol.",
+          "child": "Mi scanner mira las grasas de la sangre y siguen igual."
+        },
+        "en": {
+          "adult": "The scanner registers no change. No clear effect of pomegranate on cholesterol has been shown.",
+          "child": "My scanner checks the fats in the blood and they stay the same."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/pomegranate"
+      ]
+    }
+  ],
+  "interactions": [],
+  "cautions": [
+    {
+      "condition": "pregnancy",
+      "severity": "unknown",
+      "texts": {
+        "es": {
+          "adult": "Tomar el jugo podría ser seguro. Se sabe poco sobre otras formas o partes de la planta.",
+          "child": "El jugo parece estar bien. De las otras partes de la planta todavía no se sabe."
+        },
+        "en": {
+          "adult": "Drinking the juice may be safe. Little is known about other forms or parts of the plant.",
+          "child": "The juice seems fine. Nobody knows yet about the other parts of the plant."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/pomegranate"
+      ]
+    },
+    {
+      "condition": "breastfeeding",
+      "severity": "unknown",
+      "texts": {
+        "es": {
+          "adult": "Tomar el jugo podría ser seguro. Se sabe poco sobre otras formas o partes de la planta.",
+          "child": "El jugo parece estar bien. De las otras partes de la planta todavía no se sabe."
+        },
+        "en": {
+          "adult": "Drinking the juice may be safe. Little is known about other forms or parts of the plant.",
+          "child": "The juice seems fine. Nobody knows yet about the other parts of the plant."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/pomegranate"
+      ]
+    }
+  ]
+}

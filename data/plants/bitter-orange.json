@@ -1,0 +1,158 @@
+{
+  "id": "bitter-orange",
+  "name": {
+    "es": "Naranja amarga",
+    "en": "Bitter orange"
+  },
+  "scientific_name": "Citrus aurantium",
+  "kind": "tree",
+  "parts_used": [
+    "fruit"
+  ],
+  "compounds": [
+    "synephrine"
+  ],
+  "unlock_order": 36,
+  "effects": [
+    {
+      "id": "bitter-orange-heart",
+      "type": "adverse",
+      "preparation": [
+        "extract"
+      ],
+      "dose": "high",
+      "system": "cardiovascular",
+      "variable": "heart_rate",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "supplement",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "La presión y el ritmo cardíaco suben. Algunos estudios lo encontraron y otros no; la evidencia no es concluyente.",
+          "child": "El corazón late más rápido. Algunos estudios lo vieron y otros no."
+        },
+        "en": {
+          "adult": "Blood pressure and heart rate rise. Some studies found this and others did not; the evidence is inconclusive.",
+          "child": "The heart beats faster. Some studies saw it and others did not."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/bitter-orange"
+      ],
+      "notes": "Supplements with bitter orange have also been linked to serious cardiac events, but most contained several ingredients, so its role is uncertain. The high-dose trigger is a game rule."
+    }
+  ],
+  "myths": [
+    {
+      "id": "bitter-orange-weight-loss",
+      "claim": {
+        "es": "La naranja amarga hace bajar de peso",
+        "en": "Bitter orange makes you lose weight"
+      },
+      "preparation": [
+        "raw",
+        "extract"
+      ],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra cambios en el peso. Los estudios son chicos, muchos con productos de varios ingredientes, y se contradicen.",
+          "child": "Mi scanner mira el peso y sigue igual."
+        },
+        "en": {
+          "adult": "The scanner registers no change in weight. The studies are small, many used multi-ingredient products, and they conflict.",
+          "child": "My scanner checks the weight and it stays the same."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/bitter-orange"
+      ]
+    },
+    {
+      "id": "bitter-orange-aromatherapy",
+      "claim": {
+        "es": "Oler aceite de naranja amarga calma la ansiedad",
+        "en": "Smelling bitter orange oil calms anxiety"
+      },
+      "preparation": [
+        "essential_oil"
+      ],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra cambios. No está claro que la aromaterapia con este aceite sirva para la ansiedad o el insomnio.",
+          "child": "Huele muy rico, pero mi scanner no ve cambios."
+        },
+        "en": {
+          "adult": "The scanner registers no change. It is unclear whether aromatherapy with this oil helps with anxiety or insomnia.",
+          "child": "It smells lovely, but my scanner sees no change."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/bitter-orange"
+      ]
+    },
+    {
+      "id": "bitter-orange-fungus",
+      "claim": {
+        "es": "El aceite de naranja amarga cura los hongos de la piel",
+        "en": "Bitter orange oil cures skin fungus"
+      },
+      "preparation": [
+        "topical"
+      ],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra cambios en la piel. El único estudio no tenía grupo de comparación.",
+          "child": "Lo puse sobre la piel y mi scanner no ve cambios."
+        },
+        "en": {
+          "adult": "The scanner registers no change in the skin. The only study had no comparison group.",
+          "child": "I put it on the skin and my scanner sees no change."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/bitter-orange"
+      ]
+    }
+  ],
+  "interactions": [],
+  "cautions": [
+    {
+      "condition": "pregnancy",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "Podría no ser segura durante el embarazo.",
+          "child": "Si alguien espera un bebé, no es buena idea."
+        },
+        "en": {
+          "adult": "It may not be safe during pregnancy.",
+          "child": "If someone is expecting a baby, it is not a good idea."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/bitter-orange"
+      ]
+    },
+    {
+      "condition": "breastfeeding",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "Podría no ser segura durante la lactancia. Datos en animales sugieren que podría reducir la producción de leche.",
+          "child": "Mientras se da la teta, no es buena idea."
+        },
+        "en": {
+          "adult": "It may not be safe while breastfeeding. Animal data suggest it might reduce milk production.",
+          "child": "It is not a good idea while breastfeeding a baby."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/bitter-orange"
+      ]
+    }
+  ]
+}

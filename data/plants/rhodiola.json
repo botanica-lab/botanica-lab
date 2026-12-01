@@ -1,0 +1,155 @@
+{
+  "id": "rhodiola",
+  "name": {
+    "es": "Rodiola",
+    "en": "Rhodiola"
+  },
+  "scientific_name": "Rhodiola rosea",
+  "kind": "herb",
+  "parts_used": [
+    "root"
+  ],
+  "unlock_order": 30,
+  "effects": [
+    {
+      "id": "rhodiola-dizziness",
+      "type": "adverse",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "dose": "high",
+      "system": "nervous",
+      "variable": "dizziness",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Aparecen mareos, dolor de cabeza e insomnio.",
+          "child": "¡Uy! El cuerpo está mareado y no se puede dormir."
+        },
+        "en": {
+          "adult": "Dizziness, headache and insomnia appear.",
+          "child": "Oops! The body is dizzy and cannot fall asleep."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/rhodiola"
+      ],
+      "notes": "The source lists this as a side effect without tying it to dose. The high-dose trigger is a game rule."
+    },
+    {
+      "id": "rhodiola-mouth",
+      "type": "adverse",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "dose": "high",
+      "system": "digestive",
+      "variable": "saliva_changes",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "La boca se seca o, al revés, produce saliva de más.",
+          "child": "La boca quedó seca, o con demasiada saliva."
+        },
+        "en": {
+          "adult": "The mouth goes dry or, the opposite, makes too much saliva.",
+          "child": "The mouth went dry, or made too much spit."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/rhodiola"
+      ],
+      "notes": "The source lists this as a side effect without tying it to dose. The high-dose trigger is a game rule."
+    }
+  ],
+  "myths": [
+    {
+      "id": "rhodiola-energy",
+      "claim": {
+        "es": "La rodiola da energía y combate el estrés",
+        "en": "Rhodiola gives energy and fights stress"
+      },
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra cambios. No hay evidencia suficiente para saber si la rodiola sirve para algún fin de salud.",
+          "child": "Mi scanner no ve cambios. Los estudios todavía no encontraron para qué sirve."
+        },
+        "en": {
+          "adult": "The scanner registers no change. There is not enough evidence to say whether rhodiola is useful for any health purpose.",
+          "child": "My scanner sees no change. Studies have not yet found what it is good for."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/rhodiola"
+      ]
+    }
+  ],
+  "interactions": [
+    {
+      "with": "blood-pressure-medication",
+      "outcome": "adds_risk",
+      "texts": {
+        "es": {
+          "adult": "Se reportaron interacciones con el losartán, un medicamento para la presión alta.",
+          "child": "Se lleva mal con un remedio para la presión."
+        },
+        "en": {
+          "adult": "Interactions have been reported with losartan, a high blood pressure medicine.",
+          "child": "It clashes with a blood pressure medicine."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/rhodiola"
+      ]
+    }
+  ],
+  "cautions": [
+    {
+      "condition": "pregnancy",
+      "severity": "unknown",
+      "texts": {
+        "es": {
+          "adult": "Se sabe poco sobre su seguridad durante el embarazo.",
+          "child": "Todavía no se sabe si es seguro para alguien que espera un bebé."
+        },
+        "en": {
+          "adult": "Little is known about its safety during pregnancy.",
+          "child": "Nobody knows yet if it is safe for someone expecting a baby."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/rhodiola"
+      ]
+    },
+    {
+      "condition": "breastfeeding",
+      "severity": "unknown",
+      "texts": {
+        "es": {
+          "adult": "Se sabe poco sobre su seguridad durante la lactancia.",
+          "child": "Todavía no se sabe si es seguro mientras se da la teta."
+        },
+        "en": {
+          "adult": "Little is known about its safety while breastfeeding.",
+          "child": "Nobody knows yet if it is safe while breastfeeding."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/rhodiola"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "marshmallow",
+  "name": {
+    "es": "Malvavisco",
+    "en": "Marshmallow"
+  },
+  "scientific_name": "Althaea officinalis",
+  "kind": "herb",
+  "parts_used": [
+    "root"
+  ],
+  "unlock_order": 54,
+  "effects": [
+    {
+      "id": "marshmallow-dry-cough",
+      "type": "benefit",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "part": "root",
+      "dose": "normal",
+      "system": "respiratory",
+      "variable": "dry_cough",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "traditional",
+      "texts": {
+        "es": {
+          "adult": "La irritación de la boca o la garganta y la tos seca que la acompaña se alivian. Es un uso tradicional: faltan ensayos clínicos que lo confirmen.",
+          "child": "La garganta irritada se suaviza y la tos seca afloja. Se usa así hace muchísimos años, pero faltan estudios."
+        },
+        "en": {
+          "adult": "Irritation of the mouth or throat and the dry cough that comes with it ease. This is a traditional use: clinical trials to confirm it are lacking.",
+          "child": "The scratchy throat is soothed and the dry cough loosens. It has been used this way for a very long time, but studies are missing."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/althaeae-radix"
+      ],
+      "notes": "Two studies of syrup in about 900 children saw an effect on cough but had no comparator."
+    },
+    {
+      "id": "marshmallow-stomach",
+      "type": "benefit",
+      "preparation": [
+        "infusion"
+      ],
+      "part": "root",
+      "dose": "normal",
+      "system": "digestive",
+      "variable": "stomach_discomfort",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "not_specified",
+      "evidence": "traditional",
+      "texts": {
+        "es": {
+          "adult": "Las molestias leves de estómago e intestino se alivian. Es un uso tradicional: faltan ensayos clínicos que lo confirmen.",
+          "child": "La panza molesta menos. Se usa así hace muchísimos años, pero faltan estudios."
+        },
+        "en": {
+          "adult": "Mild stomach and gut discomfort eases. This is a traditional use: clinical trials to confirm it are lacking.",
+          "child": "The tummy bothers less. It has been used this way for a very long time, but studies are missing."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/althaeae-radix"
+      ]
+    }
+  ],
+  "myths": [],
+  "interactions": [],
+  "cautions": [
+    {
+      "condition": "infants_and_young_children",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "La monografía europea lo contempla solo para mayores de 3 años para la tos y mayores de 12 para el estómago.",
+          "child": "No es para los más chicos."
+        },
+        "en": {
+          "adult": "The European monograph covers it only for children over 3 for cough and over 12 for the stomach.",
+          "child": "It is not for the youngest ones."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/althaeae-radix"
+      ]
+    }
+  ]
+}

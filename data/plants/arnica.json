@@ -1,0 +1,119 @@
+{
+  "id": "arnica",
+  "name": {
+    "es": "Árnica",
+    "en": "Arnica"
+  },
+  "scientific_name": "Arnica montana",
+  "kind": "herb",
+  "parts_used": [
+    "flower"
+  ],
+  "unlock_order": 47,
+  "effects": [
+    {
+      "id": "arnica-bruises",
+      "type": "benefit",
+      "preparation": [
+        "topical"
+      ],
+      "dose": "normal",
+      "system": "skin",
+      "variable": "bruising",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "topical_product",
+      "evidence": "traditional",
+      "texts": {
+        "es": {
+          "adult": "Los moretones y las torceduras se alivian. Es un uso tradicional: faltan ensayos clínicos que lo confirmen.",
+          "child": "Los moretones molestan menos. Se usa así hace muchísimos años, pero faltan estudios."
+        },
+        "en": {
+          "adult": "Bruises and sprains ease. This is a traditional use: clinical trials to confirm it are lacking.",
+          "child": "Bruises bother less. It has been used this way for a very long time, but studies are missing."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/arnicae-flos"
+      ],
+      "notes": "Studies suggested a benefit, but were small and lacked controls."
+    },
+    {
+      "id": "arnica-muscle-pain",
+      "type": "benefit",
+      "preparation": [
+        "topical"
+      ],
+      "dose": "normal",
+      "system": "joints",
+      "variable": "muscle_pain",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "topical_product",
+      "evidence": "traditional",
+      "texts": {
+        "es": {
+          "adult": "El dolor muscular localizado se alivia. Es un uso tradicional: faltan ensayos clínicos que lo confirmen.",
+          "child": "El músculo dolorido duele menos. Se usa así hace muchísimos años, pero faltan estudios."
+        },
+        "en": {
+          "adult": "Localised muscle pain eases. This is a traditional use: clinical trials to confirm it are lacking.",
+          "child": "The sore muscle hurts less. It has been used this way for a very long time, but studies are missing."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/arnicae-flos"
+      ]
+    },
+    {
+      "id": "arnica-skin-allergy",
+      "type": "adverse",
+      "preparation": [
+        "topical"
+      ],
+      "dose": "high",
+      "system": "skin",
+      "variable": "allergic_reaction",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "topical_product",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "La piel reacciona con picazón, enrojecimiento y eczema.",
+          "child": "La piel se pone roja y pica."
+        },
+        "en": {
+          "adult": "The skin reacts with itching, redness and eczema.",
+          "child": "The skin turns red and itchy."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/arnicae-flos"
+      ],
+      "notes": "The source lists this without a frequency. The high-dose trigger is a game rule."
+    }
+  ],
+  "myths": [],
+  "interactions": [],
+  "cautions": [
+    {
+      "condition": "children",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "La monografía europea lo contempla solo para adultos y mayores de 12 años, y solo sobre la piel.",
+          "child": "No es para los más chicos."
+        },
+        "en": {
+          "adult": "The European monograph covers it only for adults and adolescents aged 12 and over, and only on the skin.",
+          "child": "It is not for the youngest ones."
+        }
+      },
+      "sources": [
+        "https://www.ema.europa.eu/en/medicines/herbal/arnicae-flos"
+      ]
+    }
+  ]
+}

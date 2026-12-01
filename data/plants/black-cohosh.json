@@ -1,0 +1,205 @@
+{
+  "id": "black-cohosh",
+  "name": {
+    "es": "Cimicífuga",
+    "en": "Black cohosh"
+  },
+  "scientific_name": "Actaea racemosa",
+  "kind": "herb",
+  "parts_used": [
+    "root",
+    "rhizome"
+  ],
+  "unlock_order": 35,
+  "effects": [
+    {
+      "id": "black-cohosh-hot-flashes",
+      "type": "benefit",
+      "preparation": [
+        "extract"
+      ],
+      "dose": "normal",
+      "system": "reproductive",
+      "variable": "hot_flashes",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "supplement",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Los sofocos de la menopausia disminuyen.",
+          "child": "Las oleadas de calor del cuerpo se calman un poco."
+        },
+        "en": {
+          "adult": "Menopausal hot flashes decrease.",
+          "child": "The body's waves of heat calm down a little."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/black-cohosh"
+      ],
+      "notes": "A 2023 review of 22 studies of black cohosh extracts, alone or combined with other herbs."
+    },
+    {
+      "id": "black-cohosh-menopause",
+      "type": "benefit",
+      "preparation": [
+        "extract"
+      ],
+      "dose": "normal",
+      "system": "reproductive",
+      "variable": "menopause_symptoms",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "supplement",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Los síntomas de la menopausia en conjunto mejoran.",
+          "child": "Las molestias de esa etapa de la vida bajan un poco."
+        },
+        "en": {
+          "adult": "Overall menopause symptoms improve.",
+          "child": "The discomforts of that stage of life ease a little."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/black-cohosh"
+      ],
+      "notes": "A 2023 review of 22 studies of black cohosh extracts, alone or combined with other herbs."
+    },
+    {
+      "id": "black-cohosh-liver",
+      "type": "adverse",
+      "preparation": [
+        "extract"
+      ],
+      "dose": "high",
+      "system": "hepatic_renal",
+      "variable": "liver_injury",
+      "direction": "up",
+      "magnitude": 3,
+      "studied_as": "supplement",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "El hígado se daña. Hay casos raros, algunos muy graves, en personas que tomaban productos rotulados como cimicífuga. No se sabe con certeza si ella fue la causa.",
+          "child": "¡Alerta! El hígado se lastimó. Pasa muy pocas veces y no se sabe bien por qué."
+        },
+        "en": {
+          "adult": "The liver is injured. There are rare cases, some very serious, in people taking products labeled as black cohosh. It is not certain that it was the cause.",
+          "child": "Alert! The liver got hurt. It happens very rarely and nobody knows exactly why."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/black-cohosh"
+      ],
+      "notes": "The source says some products contained the wrong herb, which might explain the cases. The high-dose trigger is a game rule."
+    }
+  ],
+  "myths": [
+    {
+      "id": "black-cohosh-mood",
+      "claim": {
+        "es": "La cimicífuga mejora el ánimo en la menopausia",
+        "en": "Black cohosh lifts the mood in menopause"
+      },
+      "preparation": [
+        "extract"
+      ],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra cambios en el ánimo. La revisión no mostró mejoras en la ansiedad ni en los síntomas depresivos.",
+          "child": "Mi scanner mira el ánimo y sigue igual."
+        },
+        "en": {
+          "adult": "The scanner registers no change in mood. The review showed no improvement in anxiety or depressive symptoms.",
+          "child": "My scanner checks the mood and it stays the same."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/black-cohosh"
+      ]
+    },
+    {
+      "id": "black-cohosh-cramps",
+      "claim": {
+        "es": "La cimicífuga calma los dolores menstruales",
+        "en": "Black cohosh eases menstrual cramps"
+      },
+      "preparation": [
+        "infusion"
+      ],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra cambios. No hay datos confiables suficientes.",
+          "child": "Mi scanner no ve cambios."
+        },
+        "en": {
+          "adult": "The scanner registers no change. There is not enough reliable data.",
+          "child": "My scanner sees no change."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/black-cohosh"
+      ],
+      "notes": "Not to be confused with blue cohosh, a different herb with serious risks."
+    }
+  ],
+  "interactions": [],
+  "cautions": [
+    {
+      "condition": "pregnancy",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "Podría no ser segura durante el embarazo.",
+          "child": "Si alguien espera un bebé, no es buena idea."
+        },
+        "en": {
+          "adult": "It may not be safe during pregnancy.",
+          "child": "If someone is expecting a baby, it is not a good idea."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/black-cohosh"
+      ]
+    },
+    {
+      "condition": "breastfeeding",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "Podría no ser segura durante la lactancia.",
+          "child": "Mientras se da la teta, no es buena idea."
+        },
+        "en": {
+          "adult": "It may not be safe while breastfeeding.",
+          "child": "It is not a good idea while breastfeeding a baby."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/black-cohosh"
+      ]
+    },
+    {
+      "condition": "hormone_sensitive_condition",
+      "severity": "unknown",
+      "texts": {
+        "es": {
+          "adult": "Su seguridad es incierta en personas con condiciones sensibles a hormonas, como el cáncer de mama o de útero.",
+          "child": "Hay enfermedades que dependen de las hormonas, y con ellas no se sabe si es segura."
+        },
+        "en": {
+          "adult": "Its safety is uncertain in people with hormone-sensitive conditions such as breast or uterine cancer.",
+          "child": "Some illnesses depend on hormones, and with those nobody knows if it is safe."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/black-cohosh"
+      ]
+    }
+  ]
+}

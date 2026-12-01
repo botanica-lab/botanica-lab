@@ -1,0 +1,268 @@
+{
+  "id": "ephedra",
+  "name": {
+    "es": "Efedra",
+    "en": "Ephedra"
+  },
+  "scientific_name": "Ephedra sinica",
+  "kind": "shrub",
+  "parts_used": [
+    "stem"
+  ],
+  "compounds": [
+    "ephedrine"
+  ],
+  "unlock_order": 39,
+  "effects": [
+    {
+      "id": "ephedra-weight",
+      "type": "benefit",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "part": "stem",
+      "dose": "normal",
+      "system": "metabolic",
+      "variable": "body_weight",
+      "direction": "down",
+      "magnitude": 1,
+      "studied_as": "supplement",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "El peso baja un poco a corto plazo. Los investigadores consideraron que ese efecto no compensa los riesgos graves.",
+          "child": "El cuerpo pierde un poquito de peso, pero no vale la pena por lo que le pasa al corazón."
+        },
+        "en": {
+          "adult": "Weight drops a little in the short term. Researchers judged the effect insufficient to outweigh the serious risks.",
+          "child": "The body loses a tiny bit of weight, but it is not worth it: look at what happens to the heart."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/ephedra"
+      ],
+      "notes": "Studies done before the 2004 U.S. ban, mostly of products with added caffeine."
+    },
+    {
+      "id": "ephedra-blood-pressure",
+      "type": "adverse",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "part": "stem",
+      "dose": "normal",
+      "system": "cardiovascular",
+      "variable": "blood_pressure",
+      "direction": "up",
+      "magnitude": 2,
+      "studied_as": "supplement",
+      "evidence": "established",
+      "texts": {
+        "es": {
+          "adult": "La presión arterial sube. Puede pasar incluso con cantidades relativamente bajas y por poco tiempo.",
+          "child": "¡Uy! La presión de la sangre subió mucho."
+        },
+        "en": {
+          "adult": "Blood pressure rises. This can happen even with relatively low amounts and short-term use.",
+          "child": "Oops! Blood pressure went way up."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/ephedra"
+      ]
+    },
+    {
+      "id": "ephedra-nervous",
+      "type": "adverse",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "part": "stem",
+      "dose": "normal",
+      "system": "nervous",
+      "variable": "anxiety",
+      "direction": "up",
+      "magnitude": 1,
+      "studied_as": "supplement",
+      "evidence": "limited",
+      "texts": {
+        "es": {
+          "adult": "Aparecen ansiedad, insomnio, irritabilidad y dolor de cabeza.",
+          "child": "El cuerpo está nervioso y no se puede dormir."
+        },
+        "en": {
+          "adult": "Anxiety, insomnia, irritability and headache appear.",
+          "child": "The body is jittery and cannot fall asleep."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/ephedra"
+      ]
+    },
+    {
+      "id": "ephedra-severe",
+      "type": "adverse",
+      "preparation": [
+        "infusion",
+        "extract"
+      ],
+      "part": "stem",
+      "dose": "high",
+      "system": "cardiovascular",
+      "variable": "heart_attack_stroke",
+      "direction": "up",
+      "magnitude": 3,
+      "studied_as": "supplement",
+      "evidence": "established",
+      "texts": {
+        "es": {
+          "adult": "El corazón y el cerebro sufren un daño grave: infarto, ACV o convulsiones. La efedra puede poner en riesgo la vida.",
+          "child": "¡Alerta! El corazón no aguanta. Esta planta puede ser muy peligrosa."
+        },
+        "en": {
+          "adult": "The heart and brain suffer serious harm: heart attack, stroke or seizure. Ephedra can be life-threatening.",
+          "child": "Alert! The heart cannot take it. This plant can be very dangerous."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/ephedra"
+      ],
+      "notes": "The source says these can happen even at relatively low doses. The high-dose trigger is a game rule."
+    }
+  ],
+  "myths": [
+    {
+      "id": "ephedra-athletic",
+      "claim": {
+        "es": "La efedra mejora el rendimiento deportivo",
+        "en": "Ephedra improves athletic performance"
+      },
+      "preparation": [
+        "extract"
+      ],
+      "evidence": "not_demonstrated",
+      "texts": {
+        "es": {
+          "adult": "El scanner no registra mejoras. La evidencia no alcanzó para sacar conclusiones.",
+          "child": "Mi scanner mira los músculos y rinden igual que antes."
+        },
+        "en": {
+          "adult": "The scanner registers no improvement. The evidence was insufficient to draw conclusions.",
+          "child": "My scanner checks the muscles and they perform the same as before."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/ephedra"
+      ]
+    }
+  ],
+  "interactions": [
+    {
+      "with": "caffeine",
+      "outcome": "adds_risk",
+      "texts": {
+        "es": {
+          "adult": "Podría interactuar con otros estimulantes, como la cafeína. La fuente lo señala como una posibilidad, sin detallar el efecto.",
+          "child": "Puede llevarse mal con ese remedio. Todavía no se sabe bien cómo."
+        },
+        "en": {
+          "adult": "It might interact with other stimulants, such as caffeine. The source flags it as a possibility, without detailing the effect.",
+          "child": "It may clash with that medicine. Nobody knows exactly how yet."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/ephedra"
+      ]
+    }
+  ],
+  "cautions": [
+    {
+      "condition": "pregnancy",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "Se considera insegura durante el embarazo.",
+          "child": "Si alguien espera un bebé, no hay que usarla."
+        },
+        "en": {
+          "adult": "It is considered unsafe during pregnancy.",
+          "child": "If someone is expecting a baby, it should not be used."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/ephedra"
+      ]
+    },
+    {
+      "condition": "breastfeeding",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "Se considera insegura durante la lactancia.",
+          "child": "Mientras se da la teta, no hay que usarla."
+        },
+        "en": {
+          "adult": "It is considered unsafe while breastfeeding.",
+          "child": "It should not be used while breastfeeding a baby."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/ephedra"
+      ]
+    },
+    {
+      "condition": "children",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "Se considera insegura en niños.",
+          "child": "No es para chicos."
+        },
+        "en": {
+          "adult": "It is considered unsafe for children.",
+          "child": "It is not for kids."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/ephedra"
+      ]
+    },
+    {
+      "condition": "heart_condition",
+      "severity": "avoid",
+      "texts": {
+        "es": {
+          "adult": "Las personas con enfermedad cardiovascular corren más riesgo de un daño grave.",
+          "child": "Con el corazón enfermo es todavía más peligrosa."
+        },
+        "en": {
+          "adult": "People with cardiovascular disease are at higher risk of severe harm.",
+          "child": "With a sick heart it is even more dangerous."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/ephedra"
+      ]
+    },
+    {
+      "condition": "legal_status",
+      "severity": "caution",
+      "texts": {
+        "es": {
+          "adult": "En Estados Unidos los suplementos con alcaloides de efedrina están prohibidos desde 2004.",
+          "child": "En Estados Unidos está prohibido venderla como suplemento."
+        },
+        "en": {
+          "adult": "In the United States, supplements containing ephedrine alkaloids have been banned since 2004.",
+          "child": "In the United States it is banned from being sold as a supplement."
+        }
+      },
+      "sources": [
+        "https://www.nccih.nih.gov/health/ephedra"
+      ]
+    }
+  ]
+}
