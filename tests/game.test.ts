@@ -3,7 +3,10 @@ import {
   administer,
   availableDoses,
   availablePreparations,
+  canMix,
+  companionsFor,
   discoveredSpeciesCount,
+  drugClasses,
   newGame,
   progress,
   unlockedPlants,
@@ -170,5 +173,129 @@ describe("saving", () => {
     expect(deserialize("not json")).toEqual(newGame());
     expect(deserialize('{"version":2,"discovered":{}}')).toEqual(newGame());
     expect(deserialize('{"version":1,"discovered":{"ginger":[1]}}')).toEqual(newGame());
+  });
+});
+
+/** A save where every species has one discovery, so every tool is unlocked. */
+function everySpeciesDiscovered(): GameState {
+  const state = newGame();
+  for (const plant of plants) state.discovered[plant.id] = [plant.effects[0].id];
+  return state;
+}
+
+describe("the mixer", () => {
+  it("stays locked until enough species are discovered", () => {
+    const state = discoverFiveSpecies();
+    expect(canMix(state)).toBe(false);
+    const result = administer(state, plants, "garlic", "raw", "normal", "anticoagulant");
+    expect(result).toEqual({ ok: false, reason: "mixer_locked" });
+  });
+
+  it("reports an interaction written in the plant file, once as new", () => {
+    const state = everySpeciesDiscovered();
+    expect(canMix(state)).toBe(true);
+
+    const first = administer(state, plants, "st-johns-wort", "infusion", "normal", "anticoagulant");
+    if (!first.ok) throw new Error(first.reason);
+    expect(first.mix?.interaction?.outcome).toBe("weakens_other");
+    expect(first.mix?.isNew).toBe(true);
+    expect(first.state.interactions).toEqual({ "st-johns-wort": ["anticoagulant"] });
+
+    const again = administer(
+      first.state,
+      plants,
+      "st-johns-wort",
+      "infusion",
+      "normal",
+      "anticoagulant",
+    );
+    if (!again.ok) throw new Error(again.reason);
+    expect(again.mix?.isNew).toBe(false);
+    expect(again.state.interactions).toEqual(first.state.interactions);
+  });
+
+  it("finds a plant-with-plant interaction from either side", () => {
+    const state = everySpeciesDiscovered();
+    const result = administer(state, plants, "green-tea", "infusion", "normal", "yerba-mate");
+    if (!result.ok) throw new Error(result.reason);
+    expect(result.mix?.owner).toBe("yerba-mate");
+    expect(result.mix?.interaction?.outcome).toBe("adds_risk");
+    expect(result.state.interactions).toEqual({ "yerba-mate": ["green-tea"] });
+  });
+
+  it("says so when the files record nothing for the pair", () => {
+    const state = everySpeciesDiscovered();
+    const result = administer(state, plants, "ginger", "raw", "normal", "anticoagulant");
+    if (!result.ok) throw new Error(result.reason);
+    expect(result.mix).toEqual({
+      companion: "anticoagulant",
+      interaction: null,
+      owner: null,
+      isNew: false,
+    });
+    expect(result.state.interactions).toEqual({});
+  });
+
+  it("does not change what the plant does on its own", () => {
+    const state = everySpeciesDiscovered();
+    const alone = administer(state, plants, "valerian", "infusion", "normal");
+    const mixed = administer(state, plants, "valerian", "infusion", "normal", "sedative");
+    if (!alone.ok || !mixed.ok) throw new Error("experiment failed");
+    expect(ids(mixed.effects)).toEqual(ids(alone.effects));
+    expect(mixed.changes).toEqual(alone.changes);
+  });
+
+  it("refuses a companion plant that is still locked, and the plant itself", () => {
+    const state = everySpeciesDiscovered();
+    delete state.discovered["nutmeg"]; // coca, the last plant, is now locked
+    state.discovered["extra"] = ["x"]; // keep the species count at fifteen
+    const locked = administer(state, plants, "ginger", "raw", "normal", "coca");
+    expect(locked).toEqual({ ok: false, reason: "plant_locked" });
+    const itself = administer(state, plants, "ginger", "raw", "normal", "ginger");
+    expect(itself).toEqual({ ok: false, reason: "plant_locked" });
+  });
+
+  it("offers only drug classes as medicines, never plant ids", () => {
+    const classes = drugClasses(plants);
+    expect(classes).toContain("anticoagulant");
+    expect(classes).not.toContain("green-tea");
+  });
+
+  it("offers only companions with an interaction on file, and ticks the ones found", () => {
+    const state = everySpeciesDiscovered();
+    expect(companionsFor(plants, state, "ginger")).toEqual([]);
+    expect(companionsFor(plants, state, "valerian")).toEqual([{ id: "sedative", known: false }]);
+    // The interaction is written in the yerba mate file, but green tea offers it too.
+    expect(companionsFor(plants, state, "green-tea").map((entry) => entry.id)).toContain(
+      "yerba-mate",
+    );
+
+    const mixed = administer(state, plants, "valerian", "infusion", "normal", "sedative");
+    if (!mixed.ok) throw new Error(mixed.reason);
+    expect(companionsFor(plants, mixed.state, "valerian")).toEqual([
+      { id: "sedative", known: true },
+    ]);
+  });
+
+  it("does not offer a companion plant that is still locked", () => {
+    const state = everySpeciesDiscovered();
+    state.interactions = {};
+    const early = discoverFiveSpecies(); // green tea is open, the mixer is not: only the list matters here
+    expect(companionsFor(plants, early, "yerba-mate").map((entry) => entry.id)).toContain(
+      "green-tea",
+    );
+    const start = newGame();
+    expect(companionsFor(plants, start, "yerba-mate").map((entry) => entry.id)).not.toContain(
+      "green-tea",
+    );
+  });
+
+  it("loads a save made before the mixer existed", () => {
+    const old = '{"version":1,"discovered":{"ginger":["ginger-nausea"]}}';
+    expect(deserialize(old)).toEqual({
+      version: 1,
+      discovered: { ginger: ["ginger-nausea"] },
+      interactions: {},
+    });
   });
 });

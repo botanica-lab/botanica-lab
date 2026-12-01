@@ -1,7 +1,7 @@
 import { progress, unlockedPlants, type GameState } from "../engine/game";
 import type { Language, Mode, Plant } from "../engine/types";
 import { t } from "../locales";
-import { PlantFacts } from "./facts";
+import { companionName, PlantFacts } from "./facts";
 import { roman } from "./roman";
 
 interface Props {
@@ -32,6 +32,7 @@ export function Encyclopedia({ plants, game, language, mode }: Props) {
 
           const { found, total } = progress(plant, game);
           const known = new Set(game.discovered[plant.id] ?? []);
+          const mixed = new Set(game.interactions[plant.id] ?? []);
           return (
             <li key={plant.id}>
               <span className="numeral">{numeral}</span>
@@ -62,6 +63,18 @@ export function Encyclopedia({ plants, game, language, mode }: Props) {
                         {myth.texts[language][mode]}{" "}
                         <a href={myth.sources[0]} target="_blank" rel="noreferrer">
                           {t(language, `evidence.${myth.evidence}`)}
+                        </a>
+                      </li>
+                    ))}
+                  {plant.interactions
+                    .filter((interaction) => mixed.has(interaction.with))
+                    .map((interaction) => (
+                      <li key={interaction.with}>
+                        {t(language, "interaction_label")} (
+                        {companionName(language, interaction.with, plants)}):{" "}
+                        {interaction.texts[language][mode]}{" "}
+                        <a href={interaction.sources[0]} target="_blank" rel="noreferrer">
+                          {t(language, `outcome.${interaction.outcome}`)}
                         </a>
                       </li>
                     ))}

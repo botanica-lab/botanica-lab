@@ -324,6 +324,38 @@ select {
   cursor: pointer;
 }
 
+.controls .companion {
+  display: grid;
+  gap: 0.3rem;
+}
+
+.controls .companion-empty {
+  font-size: var(--step--1);
+  font-style: italic;
+  color: var(--umber);
+}
+
+.controls .companion-empty span {
+  display: block;
+  font-style: normal;
+}
+
+.controls .companion span,
+.controls .companion-empty span {
+  font-family: var(--script);
+  font-size: 1.6rem;
+  line-height: 1.1;
+  color: var(--umber);
+}
+
+.controls .companion select {
+  min-height: 2.75rem;
+  padding: 0.2rem 0.6rem;
+  background: transparent;
+  border: var(--line);
+  border-radius: 0;
+}
+
 .controls fieldset button[aria-pressed="true"] {
   background: var(--umber);
   border-color: var(--umber);
@@ -649,6 +681,20 @@ select {
 .provenance {
   font-size: var(--step--1);
   color: var(--umber);
+}
+
+/* what the mixer found, set apart from the plant's own effects */
+.mix {
+  margin-bottom: 0.9rem;
+  padding-bottom: 0.7rem;
+  border-bottom: var(--line);
+}
+
+.mix h3 {
+  font-family: var(--text);
+  font-size: var(--step-0);
+  font-style: italic;
+  margin-bottom: 0.25rem;
 }
 
 .alert {

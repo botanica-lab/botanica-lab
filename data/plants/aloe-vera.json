@@ -230,7 +230,7 @@
   ],
   "interactions": [
     {
-      "with": "cardiac-glycoside",
+      "with": "heart-medication",
       "outcome": "adds_risk",
       "texts": {
         "es": {

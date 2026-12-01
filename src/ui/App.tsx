@@ -6,6 +6,8 @@ import {
   administer,
   availableDoses,
   availablePreparations,
+  canMix,
+  companionsFor,
   newGame,
   progress,
   unlockedPlants,
@@ -18,7 +20,7 @@ import type { Dose, Language, Mode, Preparation } from "../engine/types";
 import { detectLanguage, t } from "../locales";
 import { Encyclopedia } from "./Encyclopedia";
 import { roman } from "./roman";
-import { PlantFacts } from "./facts";
+import { companionName, PlantFacts } from "./facts";
 import { Scanner } from "./Scanner";
 import { SpecimenArt } from "./SpecimenArt";
 
@@ -41,7 +43,7 @@ function brotiMood(result: Extract<ExperimentResult, { ok: true }> | null): Brot
   if (!result) return undefined;
   if (result.bodyShutDown) return "worried";
   if (result.newTools.length > 0) return "happy";
-  if (result.newlyDiscovered.length > 0) return "surprised";
+  if (result.newlyDiscovered.length > 0 || result.mix?.isNew) return "surprised";
   return undefined;
 }
 
@@ -52,6 +54,8 @@ export function App() {
   const [plantId, setPlantId] = useState(plants[0]?.id ?? "");
   const [preparation, setPreparation] = useState<Preparation>("infusion");
   const [dose, setDose] = useState<Dose>("normal");
+  /** "" means nothing is mixed in. */
+  const [companion, setCompanion] = useState("");
   const [result, setResult] = useState<ExperimentResult | null>(null);
 
   useEffect(() => saveGame(game), [game]);
@@ -68,6 +72,19 @@ export function App() {
   const selected = openPlants.find((plant) => plant.id === plantId) ?? openPlants[0];
   const preparations = availablePreparations(game);
   const doses = availableDoses(game);
+  const mixing = canMix(game);
+  // Only companions with an interaction on file; medicines first, then plants.
+  const companions = (selected ? companionsFor(plants, game, selected.id) : [])
+    .map((entry) => ({
+      ...entry,
+      name: companionName(language, entry.id, plants),
+      isPlant: plants.some((plant) => plant.id === entry.id),
+    }))
+    .sort(
+      (a, b) => Number(a.isPlant) - Number(b.isPlant) || a.name.localeCompare(b.name, language),
+    );
+  // A companion that this plant does not offer is dropped.
+  const mixedWith = mixing && companions.some((entry) => entry.id === companion) ? companion : "";
   const done = result?.ok ? result : null;
 
   function choosePlant(id: string) {
@@ -77,7 +94,14 @@ export function App() {
 
   function runExperiment() {
     if (!selected) return;
-    const outcome = administer(game, plants, selected.id, preparation, dose);
+    const outcome = administer(
+      game,
+      plants,
+      selected.id,
+      preparation,
+      dose,
+      mixedWith === "" ? undefined : mixedWith,
+    );
     setResult(outcome);
     if (outcome.ok) setGame(outcome.state);
     setNotesOpen(true);
@@ -186,6 +210,31 @@ export function App() {
                 ))}
               </fieldset>
             )}
+            {mixing && companions.length > 0 && (
+              <label className="companion">
+                <span>{t(language, "companion_label")}</span>
+                <select value={mixedWith} onChange={(e) => setCompanion(e.target.value)}>
+                  <option value="">{t(language, "companion_none")}</option>
+                  {companions.map((entry) => (
+                    <option
+                      key={entry.id}
+                      value={entry.id}
+                      aria-label={
+                        entry.known ? `${entry.name}, ${t(language, "companion_known")}` : undefined
+                      }
+                    >
+                      {entry.known ? `✓ ${entry.name}` : entry.name}
+                    </option>
+                  ))}
+                </select>
+              </label>
+            )}
+            {mixing && companions.length === 0 && (
+              <p className="companion-empty">
+                <span>{t(language, "companion_label")}</span>
+                {t(language, "companion_empty")}
+              </p>
+            )}
             <button type="button" className="administer" onClick={runExperiment}>
               {t(language, "administer")}
             </button>
@@ -220,7 +269,13 @@ export function App() {
             <Broti growth={growthStage(game)} mood={brotiMood(done)} title="" />
           </button>
           <div className="note" id="broti-note" hidden={!notesOpen}>
-            <Scanner result={result} plant={selected} language={language} mode={mode} />
+            <Scanner
+              result={result}
+              plant={selected}
+              plants={plants}
+              language={language}
+              mode={mode}
+            />
           </div>
         </section>
       </main>

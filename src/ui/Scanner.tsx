@@ -1,20 +1,24 @@
 import type { ExperimentResult } from "../engine/game";
 import type { Language, Mode, Plant } from "../engine/types";
 import { t } from "../locales";
-import { partNames } from "./facts";
+import { companionName, partNames } from "./facts";
 
 interface Props {
   result: ExperimentResult | null;
   /** The plant that was tested, so each note can say which part acted. */
   plant?: Plant;
+  /** Every plant, to name a companion that is itself a plant. */
+  plants?: Plant[];
   language: Language;
   mode: Mode;
 }
 
 /** Broti's notes: what the scanner saw in the last experiment. */
-export function Scanner({ result, plant, language, mode }: Props) {
+export function Scanner({ result, plant, plants = [], language, mode }: Props) {
   const done = result?.ok ? result : null;
   const empty = done && done.effects.length === 0 && done.myths.length === 0;
+  const mix = done?.mix ?? null;
+  const mixedWith = mix ? companionName(language, mix.companion, plants) : "";
 
   return (
     <div className="scanner" aria-live="polite">
@@ -25,7 +29,24 @@ export function Scanner({ result, plant, language, mode }: Props) {
           <p className="hint">{t(language, "scanner_idle")}</p>
         </>
       )}
-      {empty && <p>{t(language, "scanner_nothing")}</p>}
+      {/* The mixer answers the question the player just asked, so it goes first. */}
+      {mix && (
+        <div className={`mix${mix.interaction?.outcome === "adds_risk" ? " is-adverse" : ""}`}>
+          {mix.isNew && <span className="stamp">{t(language, "new_entry")}</span>}
+          <h3>
+            {t(language, "interaction_label")}: {plant?.name[language]} + {mixedWith}
+          </h3>
+          {mix.interaction ? (
+            <>
+              <p>{mix.interaction.texts[language][mode]}</p>
+              <p className="provenance">{t(language, `outcome.${mix.interaction.outcome}`)}.</p>
+            </>
+          ) : (
+            <p>{t(language, "interaction_none").replace("{companion}", mixedWith)}</p>
+          )}
+        </div>
+      )}
+      {empty && !mix && <p>{t(language, "scanner_nothing")}</p>}
       {done && !empty && (
         <ul className="notes">
           {done.effects.map((effect) => (

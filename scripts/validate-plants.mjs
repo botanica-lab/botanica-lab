@@ -16,6 +16,14 @@ const readJson = (path) => JSON.parse(readFileSync(path, "utf8"));
 const ajv = new Ajv2020({ allErrors: true });
 const validate = ajv.compile(readJson(schemaPath));
 
+const localesDir = join(root, "src", "locales");
+const locales = { en: readJson(join(localesDir, "en.json")), es: readJson(join(localesDir, "es.json")) };
+const plantIds = new Set(
+  readdirSync(plantsDir)
+    .filter((name) => name.endsWith(".json"))
+    .map((name) => basename(name, ".json")),
+);
+
 const files = readdirSync(plantsDir).filter((name) => name.endsWith(".json")).sort();
 const problems = [];
 const seenEntryIds = new Map();
@@ -52,6 +60,16 @@ for (const file of files) {
   for (const effect of plant.effects) {
     if (effect.part && !plant.parts_used.includes(effect.part)) {
       report(`effect "${effect.id}" uses part "${effect.part}", which is not in parts_used`);
+    }
+  }
+
+  // A companion is another plant or a drug class the game can name in every language.
+  for (const interaction of plant.interactions) {
+    if (plantIds.has(interaction.with)) continue;
+    for (const [language, table] of Object.entries(locales)) {
+      if (!table[`companion.${interaction.with}`]) {
+        report(`interaction with "${interaction.with}" has no "companion.${interaction.with}" text in ${language}.json`);
+      }
     }
   }
 

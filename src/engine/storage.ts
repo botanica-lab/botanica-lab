@@ -2,14 +2,22 @@ import { newGame, type GameState } from "./game";
 
 const KEY = "botanica-lab:save";
 
-function isGameState(value: unknown): value is GameState {
+function isIdTable(value: unknown): value is Record<string, string[]> {
+  if (typeof value !== "object" || value === null) return false;
+  return Object.values(value).every(
+    (ids) => Array.isArray(ids) && ids.every((id) => typeof id === "string"),
+  );
+}
+
+/** Saves made before the mixer existed have no `interactions` table. */
+type SavedGame = Omit<GameState, "interactions"> & Partial<Pick<GameState, "interactions">>;
+
+function isSavedGame(value: unknown): value is SavedGame {
   if (typeof value !== "object" || value === null) return false;
   const candidate = value as Partial<GameState>;
   if (candidate.version !== 1) return false;
-  if (typeof candidate.discovered !== "object" || candidate.discovered === null) return false;
-  return Object.values(candidate.discovered).every(
-    (ids) => Array.isArray(ids) && ids.every((id) => typeof id === "string"),
-  );
+  if (!isIdTable(candidate.discovered)) return false;
+  return candidate.interactions === undefined || isIdTable(candidate.interactions);
 }
 
 export function serialize(state: GameState): string {
@@ -21,7 +29,8 @@ export function deserialize(text: string | null): GameState {
   if (!text) return newGame();
   try {
     const parsed: unknown = JSON.parse(text);
-    return isGameState(parsed) ? parsed : newGame();
+    if (!isSavedGame(parsed)) return newGame();
+    return { ...parsed, interactions: parsed.interactions ?? {} };
   } catch {
     return newGame();
   }

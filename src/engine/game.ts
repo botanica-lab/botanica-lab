@@ -6,13 +6,27 @@ import {
   TOOL_THRESHOLDS,
   type Tool,
 } from "./rules";
-import type { BodySystem, Dose, Effect, Myth, Plant, Preparation } from "./types";
+import type { BodySystem, Dose, Effect, Interaction, Myth, Plant, Preparation } from "./types";
 
 /** Everything worth saving. Plain data, so it serializes as JSON. */
 export interface GameState {
   version: 1;
   /** Plant id -> ids of the effects and myths found so far. */
   discovered: Record<string, string[]>;
+  /** Plant id -> companions (drug classes or plant ids) whose interaction was found. */
+  interactions: Record<string, string[]>;
+}
+
+/** What the mixer found when the plant was given together with a companion. */
+export interface MixResult {
+  /** A drug class such as `anticoagulant`, or the id of another plant. */
+  companion: string;
+  /** `null` when the plant files record nothing for this pair. */
+  interaction: Interaction | null;
+  /** Id of the plant whose file holds the interaction. */
+  owner: string | null;
+  /** True when this experiment added the interaction to the encyclopedia. */
+  isNew: boolean;
 }
 
 export interface BodyChange {
@@ -22,7 +36,11 @@ export interface BodyChange {
   delta: number;
 }
 
-export type ExperimentFailure = "plant_locked" | "preparation_locked" | "dose_locked";
+export type ExperimentFailure =
+  | "plant_locked"
+  | "preparation_locked"
+  | "dose_locked"
+  | "mixer_locked";
 
 export type ExperimentResult =
   | { ok: false; reason: ExperimentFailure }
@@ -39,11 +57,13 @@ export type ExperimentResult =
       bodyShutDown: boolean;
       /** Tools this experiment unlocked. */
       newTools: Tool[];
+      /** Set when a companion was given along with the plant. */
+      mix: MixResult | null;
       state: GameState;
     };
 
 export function newGame(): GameState {
-  return { version: 1, discovered: {} };
+  return { version: 1, discovered: {}, interactions: {} };
 }
 
 /** A species counts as discovered once it has at least one entry. */
@@ -68,6 +88,74 @@ export function availablePreparations(state: GameState): Preparation[] {
 
 export function availableDoses(state: GameState): Dose[] {
   return unlockedTools(state).includes("doser") ? ["low", "normal", "high"] : ["normal"];
+}
+
+export function canMix(state: GameState): boolean {
+  return unlockedTools(state).includes("mixer");
+}
+
+/** Every drug class named in a plant file, in alphabetical order. */
+export function drugClasses(plants: Plant[]): string[] {
+  const plantIds = new Set(plants.map((plant) => plant.id));
+  const classes = new Set<string>();
+  for (const plant of plants) {
+    for (const interaction of plant.interactions) {
+      if (!plantIds.has(interaction.with)) classes.add(interaction.with);
+    }
+  }
+  return [...classes].sort();
+}
+
+/**
+ * Looks a pair up in both directions: an interaction between two plants is
+ * written in one file only, so either plant may hold it.
+ */
+export function findInteraction(
+  plants: Plant[],
+  plantId: string,
+  companion: string,
+): { owner: string; key: string; interaction: Interaction } | null {
+  const plant = plants.find((candidate) => candidate.id === plantId);
+  const direct = plant?.interactions.find((entry) => entry.with === companion);
+  if (direct) return { owner: plantId, key: companion, interaction: direct };
+
+  const other = plants.find((candidate) => candidate.id === companion);
+  const reverse = other?.interactions.find((entry) => entry.with === plantId);
+  if (reverse) return { owner: companion, key: plantId, interaction: reverse };
+
+  return null;
+}
+
+/**
+ * What the mixer offers for a plant: only companions with an interaction on
+ * file, from either side, and only plants that are already open. `known` is
+ * true once the player has found that interaction.
+ */
+export function companionsFor(
+  plants: Plant[],
+  state: GameState,
+  plantId: string,
+): { id: string; known: boolean }[] {
+  const plantIds = new Set(plants.map((plant) => plant.id));
+  const openIds = new Set(unlockedPlants(plants, state).map((plant) => plant.id));
+  const plant = plants.find((candidate) => candidate.id === plantId);
+
+  const candidates = [
+    ...(plant?.interactions.map((interaction) => interaction.with) ?? []),
+    ...plants
+      .filter((other) => other.interactions.some((interaction) => interaction.with === plantId))
+      .map((other) => other.id),
+  ];
+
+  const offered: { id: string; known: boolean }[] = [];
+  for (const id of candidates) {
+    if (id === plantId || offered.some((entry) => entry.id === id)) continue;
+    if (plantIds.has(id) && !openIds.has(id)) continue;
+    const found = findInteraction(plants, plantId, id);
+    if (!found) continue;
+    offered.push({ id, known: (state.interactions[found.owner] ?? []).includes(found.key) });
+  }
+  return offered;
 }
 
 /**
@@ -109,6 +197,9 @@ function summarize(effects: Effect[]): BodyChange[] {
  *
  * An effect registers when its preparation matches and the dose given is at
  * least the dose the effect needs, so a high dose also shows normal-dose effects.
+ *
+ * A companion never changes those effects: the mixer only reports whether the
+ * plant files record an interaction for the pair.
  */
 export function administer(
   state: GameState,
@@ -116,6 +207,8 @@ export function administer(
   plantId: string,
   preparation: Preparation,
   dose: Dose,
+  /** A drug class or another plant to give at the same time. Needs the mixer. */
+  companion?: string,
 ): ExperimentResult {
   const plant = unlockedPlants(plants, state).find((candidate) => candidate.id === plantId);
   if (!plant) return { ok: false, reason: "plant_locked" };
@@ -123,6 +216,16 @@ export function administer(
     return { ok: false, reason: "preparation_locked" };
   }
   if (!availableDoses(state).includes(dose)) return { ok: false, reason: "dose_locked" };
+  if (companion !== undefined) {
+    if (!canMix(state)) return { ok: false, reason: "mixer_locked" };
+    const companionIsPlant = plants.some((candidate) => candidate.id === companion);
+    const companionIsOpen = unlockedPlants(plants, state).some(
+      (candidate) => candidate.id === companion,
+    );
+    if (companion === plant.id || (companionIsPlant && !companionIsOpen)) {
+      return { ok: false, reason: "plant_locked" };
+    }
+  }
 
   const known = new Set(state.discovered[plant.id] ?? []);
 
@@ -138,6 +241,25 @@ export function administer(
     .map((entry) => entry.id)
     .filter((id) => !known.has(id));
 
+  let mix: MixResult | null = null;
+  let interactions = state.interactions;
+  if (companion !== undefined) {
+    const found = findInteraction(plants, plant.id, companion);
+    const alreadyKnown = found ? (interactions[found.owner] ?? []).includes(found.key) : false;
+    if (found && !alreadyKnown) {
+      interactions = {
+        ...interactions,
+        [found.owner]: [...(interactions[found.owner] ?? []), found.key],
+      };
+    }
+    mix = {
+      companion,
+      interaction: found?.interaction ?? null,
+      owner: found?.owner ?? null,
+      isNew: found !== null && !alreadyKnown,
+    };
+  }
+
   const toolsBefore = unlockedTools(state);
   const nextState: GameState = {
     version: 1,
@@ -145,6 +267,7 @@ export function administer(
       ...state.discovered,
       [plant.id]: [...known, ...newlyDiscovered],
     },
+    interactions,
   };
   if (nextState.discovered[plant.id].length === 0) delete nextState.discovered[plant.id];
 
@@ -158,6 +281,7 @@ export function administer(
       (effect) => effect.type === "adverse" && effect.magnitude >= SHUTDOWN_MAGNITUDE,
     ),
     newTools: unlockedTools(nextState).filter((tool) => !toolsBefore.includes(tool)),
+    mix,
     state: nextState,
   };
 }

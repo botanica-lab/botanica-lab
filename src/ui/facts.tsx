@@ -37,3 +37,10 @@ export function PlantFacts({ plant, language }: { plant: Plant; language: Langua
     </span>
   );
 }
+
+/** A companion is another plant or a drug class. */
+export function companionName(language: Language, companion: string, plants: Plant[]): string {
+  const plant = plants.find((candidate) => candidate.id === companion);
+  if (plant) return plant.name[language];
+  return t(language, `companion.${companion}` as UiKey) ?? companion;
+}

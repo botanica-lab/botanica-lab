@@ -8,8 +8,8 @@ export type Tool = "mortar" | "doser" | "extractor" | "mixer" | "patients";
 export const TOOL_THRESHOLDS: Record<Tool, number> = {
   mortar: 5,
   doser: 10,
-  extractor: 15,
-  mixer: 20,
+  extractor: 12,
+  mixer: 15,
   patients: 25,
 };
 
